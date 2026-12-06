@@ -1,0 +1,3219 @@
+{
+  "audited_at": "2026-12-07T05:34:34.271345+00:00",
+  "audit_method": "automated_html_keyword_screening_aid",
+  "total_startups": 35,
+  "records_with_field_sources": 34,
+  "founder_html_tokens_screened_count": 32,
+  "all_four_fields_html_tokens_screened_count": 17,
+  "records_url_only": 1,
+  "note": "Automated HTML keyword screening aid ONLY — does NOT constitute full claim verification. Requires word-bounded co-located name+role (<=250ch) for founder, BOTH city and exact stage for stage_and_location, word-bounded brand+>=2 stack/product terms, and >=3 hook keywords within one 280ch passage window. Verbatim excerpts are saved per field for manual review.",
+  "records": [
+    {
+      "id": "sarvam-ai",
+      "company": "Sarvam AI",
+      "founder": "Pratyush Kumar",
+      "verified_source_urls": [
+        "https://www.sarvam.ai",
+        "https://en.wikipedia.org/wiki/Sarvam_AI",
+        "https://www.sarvam.ai/about-us",
+        "https://www.peakxv.com/companies/sarvam-ai"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Sarvam_AI",
+            "https://www.peakxv.com/companies/sarvam-ai"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Sarvam_AI",
+            "https://www.peakxv.com/companies/sarvam-ai"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Pratyush Kumar",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Sarvam_AI",
+          "evidence_excerpt": "...vernment's IndiaAI Mission. [ 38 ] Sarvam co-founder Pratyush Kumar said Token Factory runs on GPUs procured wit..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Sarvam_AI",
+            "https://www.peakxv.com/companies/sarvam-ai"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Sarvam_AI",
+            "https://www.peakxv.com/companies/sarvam-ai"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "series b"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Sarvam_AI",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...years ago ( 2023-08 ) Founders Vivek Raghavan Pratyush Kumar Headquarters Bengaluru , Karnataka , India Area served India Products Large language models Speec... | [stage @ en.wikipedia.org] ...26, Sarvam AI became a unicorn after raising $234 million in its Series B round at a valuation of $1.5 billion. HCLTech invested $150 mill...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://en.wikipedia.org/wiki/Sarvam_AI",
+              "excerpt": "...years ago ( 2023-08 ) Founders Vivek Raghavan Pratyush Kumar Headquarters Bengaluru , Karnataka , India Area served India Products Large language models Speec..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series b",
+              "url": "https://en.wikipedia.org/wiki/Sarvam_AI",
+              "excerpt": "...26, Sarvam AI became a unicorn after raising $234 million in its Series B round at a valuation of $1.5 billion. HCLTech invested $150 mill..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.sarvam.ai",
+            "https://www.sarvam.ai/about-us"
+          ],
+          "http_ok_urls": [
+            "https://www.sarvam.ai",
+            "https://www.sarvam.ai/about-us"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "agents",
+            "voice",
+            "voice agents",
+            "models",
+            "sovereign"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.sarvam.ai",
+          "evidence_excerpt": "...lding products India can use. Conversational agents fluent in India's languages. Platforms that run enterprise workflows from start to finish. Voice Agents Content Studio Document AI Work Agents State-of-the-Art Models State-of-the-art models trained on sovereign data, delivering strong performance across Indian languages. Natural Voices Accurate Transcription Multilingual Translation Document Intelligence Infrastructure to Serve Models Efficiently A token factory..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.sarvam.ai",
+            "https://www.sarvam.ai/about-us"
+          ],
+          "http_ok_urls": [
+            "https://www.sarvam.ai",
+            "https://www.sarvam.ai/about-us"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "sovereign",
+            "agents",
+            "languages.",
+            "models"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.sarvam.ai",
+          "evidence_excerpt": "...-ready agents Get Started India's Full-Stack Sovereign AI Platform Population-scale Applications Building products India can use. Conversational agents fluent in India's languages. Platforms that run enterprise workflows from start to finish. Voice Agents Content Studio Document AI Work Agents State-of-the-Art Models State-of-the-art models trained on sovereign..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "composio",
+      "company": "Composio",
+      "founder": "Soham Ganatra",
+      "verified_source_urls": [
+        "https://composio.dev",
+        "https://github.com/ComposioHQ/composio",
+        "https://docs.composio.dev",
+        "https://www.elevationcapital.com/portfolio/composio",
+        "https://lsip.com/company/composio/",
+        "https://startupmap.in/startups/composio",
+        "https://composio.dev/blog"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.elevationcapital.com/portfolio/composio",
+            "https://lsip.com/company/composio/"
+          ],
+          "http_ok_urls": [
+            "https://www.elevationcapital.com/portfolio/composio",
+            "https://lsip.com/company/composio/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Soham Ganatra",
+            "co-founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://lsip.com/company/composio/",
+          "evidence_excerpt": "...tment Founded 2023 Status Private Leadership Soham Ganatra - Co-founder Karan Vaidya - Co-founder LSIP Investment 20..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://lsip.com/company/composio/",
+            "https://www.elevationcapital.com/portfolio/composio",
+            "https://composio.dev",
+            "https://startupmap.in/startups/composio"
+          ],
+          "http_ok_urls": [
+            "https://lsip.com/company/composio/",
+            "https://www.elevationcapital.com/portfolio/composio",
+            "https://composio.dev",
+            "https://startupmap.in/startups/composio"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "series a"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://startupmap.in/startups/composio | https://lsip.com/company/composio/",
+          "evidence_excerpt": "[city @ startupmap.in] Composio — AI / ML startup in Bengaluru | StartupMap.in Explore Submit Contact Sign in ← Map / Startups in Bengalu... | [stage @ lsip.com] ...er Karan Vaidya - Co-founder LSIP Investment 2025 Stage Invested Series A LSVP Investment 2025 Stage Invested Series A Lightspeed Team Rav...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://startupmap.in/startups/composio",
+              "excerpt": "Composio — AI / ML startup in Bengaluru | StartupMap.in Explore Submit Contact Sign in ← Map / Startups in Bengalu..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series a",
+              "url": "https://lsip.com/company/composio/",
+              "excerpt": "...er Karan Vaidya - Co-founder LSIP Investment 2025 Stage Invested Series A LSVP Investment 2025 Stage Invested Series A Lightspeed Team Rav..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://github.com/ComposioHQ/composio",
+            "https://docs.composio.dev"
+          ],
+          "http_ok_urls": [
+            "https://github.com/ComposioHQ/composio",
+            "https://docs.composio.dev"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "ai agents",
+            "agents",
+            "developer",
+            "mcp",
+            "python"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://github.com/ComposioHQ/composio",
+          "evidence_excerpt": "...and a sandboxed workbench to help you build AI agents that turn intent into action. docs.composio.dev Topics agentic-ai agents ai ai-agents aiagents developer-tools function-calling gpt-4 javascript js llm llmops mcp python remote-mcp-server sse typescript Resources Readme MIT license Code of conduct..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://github.com/ComposioHQ/composio",
+            "https://docs.composio.dev",
+            "https://composio.dev/blog"
+          ],
+          "http_ok_urls": [
+            "https://github.com/ComposioHQ/composio",
+            "https://docs.composio.dev",
+            "https://composio.dev/blog"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "agentic",
+            "developer-tools",
+            "function-calling",
+            "mcp",
+            "server"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://github.com/ComposioHQ/composio",
+          "evidence_excerpt": "...intent into action. docs.composio.dev Topics agentic-ai agents ai ai-agents aiagents developer-tools function-calling gpt-4 javascript js llm llmops mcp python remote-mcp-server sse typescript Resources Readme MIT license..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "truefoundry",
+      "company": "TrueFoundry",
+      "founder": "Nikunj Bajaj",
+      "verified_source_urls": [
+        "https://www.truefoundry.com",
+        "https://en.wikipedia.org/wiki/TrueFoundry",
+        "https://www.truefoundry.com/about",
+        "https://www.truefoundry.com/blog/creativity-ai-systems-and-truefoundry-with-nikunj-bajaj",
+        "https://entrackr.com/news/peak-xv-backed-truefoundry-secures-19-mn-in-series-a-funding-8697254",
+        "https://startupmap.in/startups/truefoundry"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/TrueFoundry",
+            "https://www.truefoundry.com/about",
+            "https://www.truefoundry.com/blog/creativity-ai-systems-and-truefoundry-with-nikunj-bajaj"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/TrueFoundry",
+            "https://www.truefoundry.com/about",
+            "https://www.truefoundry.com/blog/creativity-ai-systems-and-truefoundry-with-nikunj-bajaj"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Nikunj Bajaj",
+            "ceo"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.truefoundry.com/about",
+          "evidence_excerpt": "...up. He is an avid traveller and Loves Music! Nikunj Bajaj CEO, Co-Founder Nikunj holds a Master’s degree i..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/TrueFoundry",
+            "https://entrackr.com/news/peak-xv-backed-truefoundry-secures-19-mn-in-series-a-funding-8697254",
+            "https://startupmap.in/startups/truefoundry"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/TrueFoundry",
+            "https://entrackr.com/news/peak-xv-backed-truefoundry-secures-19-mn-in-series-a-funding-8697254",
+            "https://startupmap.in/startups/truefoundry"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "series a"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://entrackr.com/news/peak-xv-backed-truefoundry-secures-19-mn-in-series-a-funding-8697254 | https://en.wikipedia.org/wiki/TrueFoundry",
+          "evidence_excerpt": "[city @ entrackr.com] ...director at Intel Capital, will join TrueFoundry’s board of directors. The Bengaluru and San Francisco-based startup had previously raised $2.3 million in its... | [stage @ en.wikipedia.org] ...Foundry announced in February 2025 that the firm had completed a Series A financing round worth $19 million, which was led by Intel Capita...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://entrackr.com/news/peak-xv-backed-truefoundry-secures-19-mn-in-series-a-funding-8697254",
+              "excerpt": "...director at Intel Capital, will join TrueFoundry’s board of directors. The Bengaluru and San Francisco-based startup had previously raised $2.3 million in its..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series a",
+              "url": "https://en.wikipedia.org/wiki/TrueFoundry",
+              "excerpt": "...Foundry announced in February 2025 that the firm had completed a Series A financing round worth $19 million, which was led by Intel Capita..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.truefoundry.com",
+            "https://en.wikipedia.org/wiki/TrueFoundry"
+          ],
+          "http_ok_urls": [
+            "https://www.truefoundry.com",
+            "https://en.wikipedia.org/wiki/TrueFoundry"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "enterprise ai",
+            "gateway",
+            "llms"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.truefoundry.com",
+          "evidence_excerpt": "...cales AI agents across hundreds of users The Enterprise AI Gateway for LLMs, MCPs & Agents On-prem, VPC, hybrid, or public cloud Book Demo Start free No Credit Card Needed Experience TrueFoundry platform live! Start Product Tour Open-source agent harness, up to 75% cheaper than Claude Managed Agents Read the benchmark Trusted by the best teams! One Gateway for Your Entire AI Stack Orchestrate Agentic AI with AI Gateway Enable intelligent multi-step reasoning, too..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.truefoundry.com",
+            "https://www.truefoundry.com/about"
+          ],
+          "http_ok_urls": [
+            "https://www.truefoundry.com",
+            "https://www.truefoundry.com/about"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "gateway",
+            "model",
+            "unified",
+            "routing"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.truefoundry.com",
+          "evidence_excerpt": "...the benchmark Trusted by the best teams! One Gateway for Your Entire AI Stack Orchestrate Agentic AI with AI Gateway Enable intelligent multi-step reasoning, tool usage, and memory with full control and visibility across your AI agents and workflows. Try Now LLM Gateway Connect to any model through a unified gateway with routing, fallbacks, rate limits, cost controls, and..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "portkey",
+      "company": "Portkey",
+      "founder": "Rohit Agarwal",
+      "verified_source_urls": [
+        "https://portkey.ai",
+        "https://github.com/Portkey-AI/gateway",
+        "https://indianstartupnews.com/news/palo-alto-networks-to-acquire-bengaluru-based-portkey-to-boost-ai-security-for-autonomous-agents-11785227"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://github.com/Portkey-AI/gateway",
+            "https://indianstartupnews.com/news/palo-alto-networks-to-acquire-bengaluru-based-portkey-to-boost-ai-security-for-autonomous-agents-11785227"
+          ],
+          "http_ok_urls": [
+            "https://github.com/Portkey-AI/gateway",
+            "https://indianstartupnews.com/news/palo-alto-networks-to-acquire-bengaluru-based-portkey-to-boost-ai-security-for-autonomous-agents-11785227"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Rohit Agarwal",
+            "co-founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://indianstartupnews.com/news/palo-alto-networks-to-acquire-bengaluru-based-portkey-to-boost-ai-security-for-autonomous-agents-11785227",
+          "evidence_excerpt": "...itor and audit AI interactions in real time. Rohit Agarwal, co-founder and CEO of Portkey, said, “Scaling AI in pro..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://portkey.ai",
+            "https://github.com/Portkey-AI/gateway",
+            "https://indianstartupnews.com/news/palo-alto-networks-to-acquire-bengaluru-based-portkey-to-boost-ai-security-for-autonomous-agents-11785227"
+          ],
+          "http_ok_urls": [
+            "https://portkey.ai",
+            "https://github.com/Portkey-AI/gateway",
+            "https://indianstartupnews.com/news/palo-alto-networks-to-acquire-bengaluru-based-portkey-to-boost-ai-security-for-autonomous-agents-11785227"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "series a"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://indianstartupnews.com/news/palo-alto-networks-to-acquire-bengaluru-based-portkey-to-boost-ai-security-for-autonomous-agents-11785227 | https://github.com/Portkey-AI/gateway",
+          "evidence_excerpt": "[city @ indianstartupnews.com] Palo Alto Networks to acquire Bengaluru-based Portkey to boost AI security for autonomous agents Join The Indian D... | [stage @ github.com] ...ase branch here . Read more about what's next for Portkey in our Series A announcement . 🆕 Portkey Models - Open-source LLM pricing for 2,...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://indianstartupnews.com/news/palo-alto-networks-to-acquire-bengaluru-based-portkey-to-boost-ai-security-for-autonomous-agents-11785227",
+              "excerpt": "Palo Alto Networks to acquire Bengaluru-based Portkey to boost AI security for autonomous agents Join The Indian D..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series a",
+              "url": "https://github.com/Portkey-AI/gateway",
+              "excerpt": "...ase branch here . Read more about what's next for Portkey in our Series A announcement . 🆕 Portkey Models - Open-source LLM pricing for 2,..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://github.com/Portkey-AI/gateway",
+            "https://portkey.ai"
+          ],
+          "http_ok_urls": [
+            "https://github.com/Portkey-AI/gateway",
+            "https://portkey.ai"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "gateway",
+            "guardrails",
+            "llmops"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://github.com/Portkey-AI/gateway",
+          "evidence_excerpt": "...to star a repository About A blazing fast AI Gateway with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly API. portkey.ai/features/ai-gateway Topics ai-gateway gateway generative-ai hacktoberfest langchain llm llm-gateway llmops llms mcp mcp-client mcp-gateway mcp-servers model-router openai Resources Re..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://github.com/Portkey-AI/gateway",
+            "https://portkey.ai",
+            "https://indianstartupnews.com/news/palo-alto-networks-to-acquire-bengaluru-based-portkey-to-boost-ai-security-for-autonomous-agents-11785227"
+          ],
+          "http_ok_urls": [
+            "https://github.com/Portkey-AI/gateway",
+            "https://portkey.ai",
+            "https://indianstartupnews.com/news/palo-alto-networks-to-acquire-bengaluru-based-portkey-to-boost-ai-security-for-autonomous-agents-11785227"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "gateway",
+            "merging",
+            "open-source",
+            "announcement",
+            "models"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://github.com/Portkey-AI/gateway",
+          "evidence_excerpt": "...ty More items English | 中文 | 日本語 Important 🚀 Gateway 2.0 (Pre-Release) Portkey's core enterprise gateway is merging into open-source with our 2.0 release. You can try the pre-release branch here . Read more about what's next for Portkey in our Series A announcement . 🆕 Portkey Models - Open-source LLM pricing for 2,300+ models across 40+ providers. Explore → AI Gateway"
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "maxim-ai",
+      "company": "Maxim AI",
+      "founder": "Vaibhavi Gangwar",
+      "verified_source_urls": [
+        "https://www.getmaxim.ai",
+        "https://www.elevationcapital.com/portfolio/maxim",
+        "https://github.com/maximhq/bifrost",
+        "https://www.getmaxim.ai/blog/beyond-the-sdk-why-ai-teams-love-http-endpoint-based-evals/",
+        "https://www.getmaxim.ai/blog",
+        "https://startupmap.in/startups/maxim-ai"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.elevationcapital.com/portfolio/maxim",
+            "https://www.getmaxim.ai/blog/beyond-the-sdk-why-ai-teams-love-http-endpoint-based-evals/"
+          ],
+          "http_ok_urls": [
+            "https://www.elevationcapital.com/portfolio/maxim",
+            "https://www.getmaxim.ai/blog/beyond-the-sdk-why-ai-teams-love-http-endpoint-based-evals/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Vaibhavi Gangwar",
+            "co-founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.elevationcapital.com/portfolio/maxim",
+          "evidence_excerpt": "..., Razorpay, Media.net among others. Founders Vaibhavi Gangwar Co-founder & CEO LinkedIn Akshay Deo Co-founder & CTO L..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://www.elevationcapital.com/portfolio/maxim",
+            "https://startupmap.in/startups/maxim-ai"
+          ],
+          "http_ok_urls": [
+            "https://www.elevationcapital.com/portfolio/maxim",
+            "https://startupmap.in/startups/maxim-ai"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "seed"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://startupmap.in/startups/maxim-ai | https://www.elevationcapital.com/portfolio/maxim",
+          "evidence_excerpt": "[city @ startupmap.in] Maxim AI — AI / ML startup in Bengaluru | StartupMap.in Explore Submit Contact Sign in ← Map / Startups in Bengalu... | [stage @ elevationcapital.com] ...the Life It Wants Portfolio Team Follow Maxim AI Stage Invested Seed Visit Maxim AI Website Read Memo Maxim AI is a generative AI eva...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://startupmap.in/startups/maxim-ai",
+              "excerpt": "Maxim AI — AI / ML startup in Bengaluru | StartupMap.in Explore Submit Contact Sign in ← Map / Startups in Bengalu..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "seed",
+              "url": "https://www.elevationcapital.com/portfolio/maxim",
+              "excerpt": "...the Life It Wants Portfolio Team Follow Maxim AI Stage Invested Seed Visit Maxim AI Website Read Memo Maxim AI is a generative AI eva..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.getmaxim.ai",
+            "https://github.com/maximhq/bifrost",
+            "https://www.getmaxim.ai/blog"
+          ],
+          "http_ok_urls": [
+            "https://www.getmaxim.ai",
+            "https://github.com/maximhq/bifrost",
+            "https://www.getmaxim.ai/blog"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "ai agents",
+            "go",
+            "observability"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.getmaxim.ai/blog",
+          "evidence_excerpt": "...hli Mar 14, 2026 PostTrainBench: How Far Can AI Agents Go in Automating LLM Post-Training? Madhu Shantan Mar 14, 2026 Is AI Distillation Theft or Just How Knowledge Evolves? Vrinda Kohli Mar 7, 2026 Post-Training Doesn't Create Your Model's Character. It Inherits One Madhu Shantan Feb 28, 2026 Show more Maxim Updates Logging and observability overhaul, MCP gateway, Evals on file attachm..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.getmaxim.ai",
+            "https://github.com/maximhq/bifrost",
+            "https://www.getmaxim.ai/blog/beyond-the-sdk-why-ai-teams-love-http-endpoint-based-evals/"
+          ],
+          "http_ok_urls": [
+            "https://www.getmaxim.ai",
+            "https://github.com/maximhq/bifrost",
+            "https://www.getmaxim.ai/blog/beyond-the-sdk-why-ai-teams-love-http-endpoint-based-evals/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bifrost",
+            "open-source",
+            "gateway",
+            "mcp",
+            "gateway."
+          ],
+          "missing_components": [],
+          "evidence_url": "https://github.com/maximhq/bifrost",
+          "evidence_excerpt": "GitHub - maximhq/bifrost: Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and a..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "raga-ai",
+      "company": "RagaAI",
+      "founder": "Gaurav Agarwal",
+      "verified_source_urls": [
+        "https://raga.ai",
+        "https://github.com/raga-ai-hub/RagaAI-Catalyst",
+        "https://www.piventures.in/portfolio/raga-ai",
+        "https://raga.ai/about"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.piventures.in/portfolio/raga-ai"
+          ],
+          "http_ok_urls": [
+            "https://www.piventures.in/portfolio/raga-ai"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Gaurav Agarwal",
+            "founded"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.piventures.in/portfolio/raga-ai",
+          "evidence_excerpt": "...ntions for continuous improvements. founders Gaurav Agarwal founded 2022 year of investment Jan 2024 \" why we in..."
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://github.com/raga-ai-hub/RagaAI-Catalyst",
+            "https://raga.ai"
+          ],
+          "http_ok_urls": [
+            "https://github.com/raga-ai-hub/RagaAI-Catalyst",
+            "https://raga.ai"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "python",
+            "agent",
+            "evaluation",
+            "debugging"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://github.com/raga-ai-hub/RagaAI-Catalyst",
+          "evidence_excerpt": "GitHub - raga-ai-hub/RagaAI-Catalyst: Python SDK for Agent AI Observability, Monitoring and Evaluation Framework. Includes features like agent, llm and tools tracing, debugging multi-agentic system, self-hosted dashboard..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://github.com/raga-ai-hub/RagaAI-Catalyst"
+          ],
+          "http_ok_urls": [
+            "https://github.com/raga-ai-hub/RagaAI-Catalyst"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "ragaai",
+            "catalyst",
+            "tracing",
+            "execution"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://github.com/raga-ai-hub/RagaAI-Catalyst",
+          "evidence_excerpt": "GitHub - raga-ai-hub/RagaAI-Catalyst: Python SDK for Agent AI Observability, Monitoring and Evaluation Framework. Includes features like agent, llm and tools tracing, debugging multi-agentic system, self-hosted dashboard and advanced analytics with timeline and execution graph view · GitHub Skip to content Navigati..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "signoz",
+      "company": "SigNoz",
+      "founder": "Pranay Prateek",
+      "verified_source_urls": [
+        "https://signoz.io",
+        "https://github.com/SigNoz/signoz",
+        "https://www.ycombinator.com/companies/signoz",
+        "https://signoz.io/blog/genesis-of-signoz/",
+        "https://signoz.io/blog/why-are-we-building-signoz/",
+        "https://signoz.io/blog/signoz-funding/",
+        "https://startupmap.in/startups/signoz"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.ycombinator.com/companies/signoz",
+            "https://signoz.io/blog/genesis-of-signoz/",
+            "https://signoz.io/blog/signoz-funding/"
+          ],
+          "http_ok_urls": [
+            "https://www.ycombinator.com/companies/signoz",
+            "https://signoz.io/blog/genesis-of-signoz/",
+            "https://signoz.io/blog/signoz-funding/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Pranay Prateek",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.ycombinator.com/companies/signoz",
+          "evidence_excerpt": "...ng (APM) & Observability too Active Founders Pranay Prateek Founder Co-founder at SigNoz, Open source DataDog. e..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://signoz.io/blog/genesis-of-signoz/",
+            "https://www.ycombinator.com/companies/signoz",
+            "https://startupmap.in/startups/signoz"
+          ],
+          "http_ok_urls": [
+            "https://signoz.io/blog/genesis-of-signoz/",
+            "https://www.ycombinator.com/companies/signoz",
+            "https://startupmap.in/startups/signoz"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bangalore",
+            "seed"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://signoz.io/blog/genesis-of-signoz/ | https://startupmap.in/startups/signoz",
+          "evidence_excerpt": "[city @ signoz.io] ...s from today? Pranay: Hey Jonah, thanks for inviting me! I am currently in Bangalore, pretty cool weather here. Jonah: Nice! Great! Awesome to see. I've spent... | [stage @ startupmap.in] ...Map / Startups in Bengaluru SigNoz Bengaluru, Bengaluru · SaaS · Seed Website ↗ Open-source observability platform built on OpenTeleme...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bangalore",
+              "url": "https://signoz.io/blog/genesis-of-signoz/",
+              "excerpt": "...s from today? Pranay: Hey Jonah, thanks for inviting me! I am currently in Bangalore, pretty cool weather here. Jonah: Nice! Great! Awesome to see. I've spent..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "seed",
+              "url": "https://startupmap.in/startups/signoz",
+              "excerpt": "...Map / Startups in Bengaluru SigNoz Bengaluru, Bengaluru · SaaS · Seed Website ↗ Open-source observability platform built on OpenTeleme..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://github.com/SigNoz/signoz",
+            "https://signoz.io"
+          ],
+          "http_ok_urls": [
+            "https://github.com/SigNoz/signoz",
+            "https://signoz.io"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "go",
+            "open-source",
+            "observability",
+            "opentelemetry",
+            "alternative"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://github.com/SigNoz/signoz",
+          "evidence_excerpt": "...Y.md SECURITY.md context7.json context7.json go.mod go.mod go.sum go.sum View all files Repository files navigation README Code of conduct Contributing License Security More items 中文 · Deutsch · Português SigNoz is an open-source observability platform built on OpenTelemetry. We’re building an enterprise-grade alternative to fragmented monitoring stacks, with logs, metrics, traces, alerts, and dashboards in one place. Choose..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://github.com/SigNoz/signoz",
+            "https://signoz.io",
+            "https://signoz.io/blog/signoz-funding/"
+          ],
+          "http_ok_urls": [
+            "https://github.com/SigNoz/signoz",
+            "https://signoz.io",
+            "https://signoz.io/blog/signoz-funding/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "community",
+            "open-source",
+            "opentelemetry"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://github.com/SigNoz/signoz",
+          "evidence_excerpt": "...? Just ping us on #contributing in our slack community . As always, thanks to our amazing contributors! About SigNoz is an open-source, OpenTelemetry-native observability platform for your team..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "appsmith",
+      "company": "Appsmith",
+      "founder": "Abhishek Nayak",
+      "verified_source_urls": [
+        "https://www.appsmith.com",
+        "https://github.com/appsmithorg/appsmith",
+        "https://www.appsmith.com/about",
+        "https://www.appsmith.com/team",
+        "https://words.sandhillroad.io/2022/10/29/shipping-open-source-low-code-internal-tools-with-appsmith-founder-abhishek-nayak/",
+        "https://www.appsmith.com/blog/series-b-funding"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.appsmith.com/about",
+            "https://github.com/appsmithorg/appsmith",
+            "https://www.appsmith.com/team",
+            "https://words.sandhillroad.io/2022/10/29/shipping-open-source-low-code-internal-tools-with-appsmith-founder-abhishek-nayak/"
+          ],
+          "http_ok_urls": [
+            "https://www.appsmith.com/about",
+            "https://github.com/appsmithorg/appsmith",
+            "https://www.appsmith.com/team",
+            "https://words.sandhillroad.io/2022/10/29/shipping-open-source-low-code-internal-tools-with-appsmith-founder-abhishek-nayak/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Abhishek Nayak",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://words.sandhillroad.io/2022/10/29/shipping-open-source-low-code-internal-tools-with-appsmith-founder-abhishek-nayak/",
+          "evidence_excerpt": "...ource, low code internal tools with Appsmith founder Abhishek Nayak – Sand Hill Road Skip to content Sand Hill R..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://www.appsmith.com/about",
+            "https://words.sandhillroad.io/2022/10/29/shipping-open-source-low-code-internal-tools-with-appsmith-founder-abhishek-nayak/",
+            "https://www.appsmith.com/blog/series-b-funding"
+          ],
+          "http_ok_urls": [
+            "https://www.appsmith.com/about",
+            "https://words.sandhillroad.io/2022/10/29/shipping-open-source-low-code-internal-tools-with-appsmith-founder-abhishek-nayak/",
+            "https://www.appsmith.com/blog/series-b-funding"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bangalore",
+            "series b"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://words.sandhillroad.io/2022/10/29/shipping-open-source-low-code-internal-tools-with-appsmith-founder-abhishek-nayak/",
+          "evidence_excerpt": "[city @ words.sandhillroad.io] ...about apps map and open source and are funding experience. So I’m based in Bangalore, India, and I’m right now doing the call from my home in Bangalore. Erasmu... | [stage @ words.sandhillroad.io] ...t come on, and Bessemer. And most recently, you had a 41 million Series B announced led by inside partners. But most importantly, it’s an...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bangalore",
+              "url": "https://words.sandhillroad.io/2022/10/29/shipping-open-source-low-code-internal-tools-with-appsmith-founder-abhishek-nayak/",
+              "excerpt": "...about apps map and open source and are funding experience. So I’m based in Bangalore, India, and I’m right now doing the call from my home in Bangalore. Erasmu..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series b",
+              "url": "https://words.sandhillroad.io/2022/10/29/shipping-open-source-low-code-internal-tools-with-appsmith-founder-abhishek-nayak/",
+              "excerpt": "...t come on, and Bessemer. And most recently, you had a 41 million Series B announced led by inside partners. But most importantly, it’s an..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://github.com/appsmithorg/appsmith",
+            "https://www.appsmith.com"
+          ],
+          "http_ok_urls": [
+            "https://github.com/appsmithorg/appsmith",
+            "https://www.appsmith.com"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "admin",
+            "panels",
+            "internal",
+            "internal tools",
+            "dashboards"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://github.com/appsmithorg/appsmith",
+          "evidence_excerpt": "...to star a repository About Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API. www.appsmith.com Topics admin-dashboard admin-panels app-builder automation crud custom-internal developer-tools gui"
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.appsmith.com",
+            "https://github.com/appsmithorg/appsmith",
+            "https://www.appsmith.com/blog/series-b-funding",
+            "https://words.sandhillroad.io/2022/10/29/shipping-open-source-low-code-internal-tools-with-appsmith-founder-abhishek-nayak/"
+          ],
+          "http_ok_urls": [
+            "https://www.appsmith.com",
+            "https://github.com/appsmithorg/appsmith",
+            "https://www.appsmith.com/blog/series-b-funding",
+            "https://words.sandhillroad.io/2022/10/29/shipping-open-source-low-code-internal-tools-with-appsmith-founder-abhishek-nayak/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "appsmith",
+            "developer-first",
+            "automation",
+            "open-source",
+            "internal"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.appsmith.com/blog/series-b-funding",
+          "evidence_excerpt": "...Wells Devon Wells Jun 02, 2025 Announcement Appsmith Launch Week: New year, New Applications, New Appsmith! Dessire Ugarte Dessire Ugarte Jan 12, 2025 Announcement Announcing Appsmith Workflows: A Developer-First Workflow Automation Solution Akhil Varma Akhil Varma Oct 30, 2024 Footer Open-source internal tool builder sales@appsmith.com Use Cases All use cases A..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "smallest-ai",
+      "company": "Smallest.ai",
+      "founder": "Sudarshan Kamath",
+      "verified_source_urls": [
+        "https://smallest.ai",
+        "https://smallest.ai/about",
+        "https://github.com/smallest-inc",
+        "https://smallest.ai/blog/series-a-funding-13m-next-generation-voice-ai",
+        "https://startupmap.in/startups/smallest-ai"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://smallest.ai/about",
+            "https://smallest.ai/blog/series-a-funding-13m-next-generation-voice-ai"
+          ],
+          "http_ok_urls": [
+            "https://smallest.ai/about",
+            "https://smallest.ai/blog/series-a-funding-13m-next-generation-voice-ai"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Sudarshan Kamath",
+            "co-founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://smallest.ai/about",
+          "evidence_excerpt": "...ithout trading away quality. Hence the name. Sudarshan Kamath Co-founder & CEO, Smallest Building the future of voice..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://smallest.ai/about",
+            "https://smallest.ai",
+            "https://startupmap.in/startups/smallest-ai",
+            "https://smallest.ai/blog/series-a-funding-13m-next-generation-voice-ai"
+          ],
+          "http_ok_urls": [
+            "https://smallest.ai/about",
+            "https://smallest.ai",
+            "https://startupmap.in/startups/smallest-ai",
+            "https://smallest.ai/blog/series-a-funding-13m-next-generation-voice-ai"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "pune",
+            "series a"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://startupmap.in/startups/smallest-ai",
+          "evidence_excerpt": "[city @ startupmap.in] Smallest.ai — DeepTech startup in Pune | StartupMap.in Explore Submit Contact Sign in ← Map / Startups in Pune S... | [stage @ startupmap.in] ...← Map / Startups in Pune S Smallest.ai Wakad, Pune · DeepTech · Series A Website ↗ Next-generation lightning-fast Voice AI platform provi...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "pune",
+              "url": "https://startupmap.in/startups/smallest-ai",
+              "excerpt": "Smallest.ai — DeepTech startup in Pune | StartupMap.in Explore Submit Contact Sign in ← Map / Startups in Pune S..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series a",
+              "url": "https://startupmap.in/startups/smallest-ai",
+              "excerpt": "...← Map / Startups in Pune S Smallest.ai Wakad, Pune · DeepTech · Series A Website ↗ Next-generation lightning-fast Voice AI platform provi..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://smallest.ai",
+            "https://github.com/smallest-inc"
+          ],
+          "http_ok_urls": [
+            "https://smallest.ai",
+            "https://github.com/smallest-inc"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "voice",
+            "voice ai",
+            "ai",
+            "agents",
+            "speech"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://smallest.ai",
+          "evidence_excerpt": "Voice AI Platform - TTS, STT & Voice Agents | Smallest AI Smallest Models Agents Solutions Resources Pricing Sign up Contact sales Realtime voice AI suite built for enterprise scale Contact sales Sign up Voice Agents Agents that keep the conversation going. Any language. Any channel. Hospital Receptionist Call agent Pulse Real-time speech to text transcription across 38+ languages &..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://smallest.ai",
+            "https://smallest.ai/about",
+            "https://smallest.ai/blog/series-a-funding-13m-next-generation-voice-ai"
+          ],
+          "http_ok_urls": [
+            "https://smallest.ai",
+            "https://smallest.ai/about",
+            "https://smallest.ai/blog/series-a-funding-13m-next-generation-voice-ai"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "voice",
+            "stt",
+            "llm",
+            "tts",
+            "conversational"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://smallest.ai/about",
+          "evidence_excerpt": "...live between the models, not inside them. 02 Voice 4.0 We believe the next generation of voice AI won't be defined by the best standalone STT, LLM or TTS, but by how well they work as one conversational system. So we build them together, and tune..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "limechat",
+      "company": "LimeChat",
+      "founder": "Aniket Bajpai",
+      "verified_source_urls": [
+        "https://www.limechat.ai",
+        "https://www.limechat.ai/about",
+        "https://www.stellarisvp.com/portfolio/limechat/",
+        "https://www.livemint.com/companies/start-ups/limechat-raises-seed-funding-led-by-pi-ventures-stellaris-11618316361949.html"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.stellarisvp.com/portfolio/limechat/",
+            "https://www.limechat.ai/about"
+          ],
+          "http_ok_urls": [
+            "https://www.stellarisvp.com/portfolio/limechat/",
+            "https://www.limechat.ai/about"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Aniket Bajpai",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.stellarisvp.com/portfolio/limechat/",
+          "evidence_excerpt": "...mmerce solution for D2C brands and eCommerce Founder Aniket Bajpai Nikhil Gupta Aniket Bajpai Nikhil Gupta PART..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://www.stellarisvp.com/portfolio/limechat/",
+            "https://www.livemint.com/companies/start-ups/limechat-raises-seed-funding-led-by-pi-ventures-stellaris-11618316361949.html"
+          ],
+          "http_ok_urls": [
+            "https://www.stellarisvp.com/portfolio/limechat/",
+            "https://www.livemint.com/companies/start-ups/limechat-raises-seed-funding-led-by-pi-ventures-stellaris-11618316361949.html"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "seed"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.livemint.com/companies/start-ups/limechat-raises-seed-funding-led-by-pi-ventures-stellaris-11618316361949.html | https://www.stellarisvp.com/portfolio/limechat/",
+          "evidence_excerpt": "[city @ livemint.com] ...op its product, strengthen its team and scale its go-to-market operations. Bengaluru: Artificial intelligence (AI)-based chatbot startup, LimeChat, on Tuesday... | [stage @ stellarisvp.com] ...khil Gupta Aniket Bajpai Nikhil Gupta PARTNERED 2022 entry STAGE Seed CO-INVESTOR Pi Ventures Titan Capital STELLARIS TEAM Alok Goyal...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://www.livemint.com/companies/start-ups/limechat-raises-seed-funding-led-by-pi-ventures-stellaris-11618316361949.html",
+              "excerpt": "...op its product, strengthen its team and scale its go-to-market operations. Bengaluru: Artificial intelligence (AI)-based chatbot startup, LimeChat, on Tuesday..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "seed",
+              "url": "https://www.stellarisvp.com/portfolio/limechat/",
+              "excerpt": "...khil Gupta Aniket Bajpai Nikhil Gupta PARTNERED 2022 entry STAGE Seed CO-INVESTOR Pi Ventures Titan Capital STELLARIS TEAM Alok Goyal..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.limechat.ai",
+            "https://www.stellarisvp.com/portfolio/limechat/"
+          ],
+          "http_ok_urls": [
+            "https://www.limechat.ai",
+            "https://www.stellarisvp.com/portfolio/limechat/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "whatsapp",
+            "agents",
+            "support",
+            "level-3"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.limechat.ai",
+          "evidence_excerpt": "LimeChat | WhatsApp + Chat + Voice AI Agents for Enterprise Products Growth AI Agent for Growth Conversion Flows Post-Purchase Flows Campaigns and Broadcasts Customer Segments Click-to-WhatsApp Ads WhatsApp Commerce Bot RTO Reduction Flows SUpport AI Agent for Support Support Chatbot OmniChannel CRM Agent CRM with AI Copilot Level-3 AI Intelligent CSAT AI Copilot Support Analytics Retail Channel Partner Support Pri..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.limechat.ai",
+            "https://www.limechat.ai/about"
+          ],
+          "http_ok_urls": [
+            "https://www.limechat.ai",
+            "https://www.limechat.ai/about"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "whatsapp",
+            "agents",
+            "commerce"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.limechat.ai",
+          "evidence_excerpt": "LimeChat | WhatsApp + Chat + Voice AI Agents for Enterprise Products Growth AI Agent for Growth Conversion Flows Post-Purchase Flows Campaigns and Broadcasts Customer Segments Click-to-WhatsApp Ads WhatsApp Commerce Bot RTO Reduction Flows SUpport AI Agent for..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "sprinto",
+      "company": "Sprinto",
+      "founder": "Girish Redekar",
+      "verified_source_urls": [
+        "https://www.elevationcapital.com/investment/sprinto/",
+        "https://startupmap.in/startups/sprinto"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.elevationcapital.com/investment/sprinto/",
+            "https://startupmap.in/startups/sprinto"
+          ],
+          "http_ok_urls": [
+            "https://www.elevationcapital.com/investment/sprinto/",
+            "https://startupmap.in/startups/sprinto"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Girish Redekar",
+            "founded"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://startupmap.in/startups/sprinto",
+          "evidence_excerpt": "...GDPR and HIPAA, replacing manual audit prep. Girish Redekar and Raghuveer Kancherla founded it in 2020. It raised a $20M Series B led by..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://www.elevationcapital.com/investment/sprinto/",
+            "https://startupmap.in/startups/sprinto"
+          ],
+          "http_ok_urls": [
+            "https://www.elevationcapital.com/investment/sprinto/",
+            "https://startupmap.in/startups/sprinto"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "series b"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://startupmap.in/startups/sprinto",
+          "evidence_excerpt": "[city @ startupmap.in] Sprinto — Cybersecurity startup in Bengaluru | StartupMap.in Explore Submit Contact Sign in ← Map / Startups in Bengalu... | [stage @ startupmap.in] ...ups in Bengaluru Sprinto HSR Layout, Bengaluru · Cybersecurity · Series B Website ↗ Security compliance automation for cloud and SaaS comp...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://startupmap.in/startups/sprinto",
+              "excerpt": "Sprinto — Cybersecurity startup in Bengaluru | StartupMap.in Explore Submit Contact Sign in ← Map / Startups in Bengalu..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series b",
+              "url": "https://startupmap.in/startups/sprinto",
+              "excerpt": "...ups in Bengaluru Sprinto HSR Layout, Bengaluru · Cybersecurity · Series B Website ↗ Security compliance automation for cloud and SaaS comp..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.elevationcapital.com/investment/sprinto/"
+          ],
+          "http_ok_urls": [
+            "https://www.elevationcapital.com/investment/sprinto/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "compliance",
+            "companies",
+            "gdpr",
+            "security"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.elevationcapital.com/investment/sprinto/",
+          "evidence_excerpt": "...ted Series A Visit Sprinto Site Sprinto is a compliance automation platform that helps fast growing SaaS companies obtain compliances such as SOC 2, ISO27001, GDPR, HIPAA etc., in a quick and hassle-free manner. Obtaining these certifications helps close enterprise deals and pass vendor security assessments easily and Sprinto helps it cust..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.elevationcapital.com/investment/sprinto/"
+          ],
+          "http_ok_urls": [
+            "https://www.elevationcapital.com/investment/sprinto/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "saas",
+            "vendor",
+            "security"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.elevationcapital.com/investment/sprinto/",
+          "evidence_excerpt": "...automation platform that helps fast growing SaaS companies obtain compliances such as SOC 2, ISO27001, GDPR, HIPAA etc., in a quick and hassle-free manner. Obtaining these certifications helps close enterprise deals and pass vendor security assessments easily and Sprinto helps it cust..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "last9",
+      "company": "Last9",
+      "founder": "Nishant Modak",
+      "verified_source_urls": [
+        "https://last9.io",
+        "https://last9.io/about",
+        "https://last9.io/about-us"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://last9.io/about"
+          ],
+          "http_ok_urls": [
+            "https://last9.io/about"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Nishant Modak",
+            "co-founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://last9.io/about",
+          "evidence_excerpt": "...a better way, so we built Last9 to find it. Nishant Modak Co-founder, CEO 3x founder CEO. 18 years of leadership..."
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://last9.io/about",
+            "https://last9.io"
+          ],
+          "http_ok_urls": [
+            "https://last9.io/about",
+            "https://last9.io"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "high-cardinality",
+            "large-scale",
+            "opentelemetry",
+            "observability",
+            "systems"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://last9.io/about",
+          "evidence_excerpt": "...on & performance for GPU fleets Alerting For high-cardinality environments Resources Guides Comprehensive docs for engineers building large-scale applications OpenTelemetry High Cardinality Prometheus LogQL Blog Stories, guides, and lessons from the world of observability Events SRE & DevOps sharing meets Changelog Updates and improvements Customers Docs Book demo Running systems at scale made fun—and embarrassingly easy In..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://last9.io"
+          ],
+          "http_ok_urls": [
+            "https://last9.io"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "cloud",
+            "costs.",
+            "pipelines",
+            "metrics",
+            "storage"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://last9.io",
+          "evidence_excerpt": "...ogs, traces, and profiles. Run Last9 in your cloud with control over telemetry costs. Book demo Last9 platform use cases Control plane A single control plane to manage telemetry pipelines across logs, metrics, and traces — route, transform, and apply cost controls before data hits storage. Agentic DX An AI-native developer experienc..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "atlan",
+      "company": "Atlan",
+      "founder": "Prukalpa Sankar",
+      "verified_source_urls": [
+        "https://atlan.com",
+        "https://atlan.com/about",
+        "https://atlan.com/about-us",
+        "https://www.peakxv.com/companies/atlan"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.peakxv.com/companies/atlan"
+          ],
+          "http_ok_urls": [
+            "https://www.peakxv.com/companies/atlan"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Prukalpa Sankar",
+            "founded"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.peakxv.com/companies/atlan",
+          "evidence_excerpt": ".../ social media LinkedIn sector AI Enterprise Founded 2019 Partnered 2020 current Stage Growth investment stage Seed ; Growth ; region India Founders Prukalpa Sankar Varun Banka For media inquiries, please emai..."
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://atlan.com"
+          ],
+          "http_ok_urls": [
+            "https://atlan.com"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "metadata",
+            "governance",
+            "data",
+            "context",
+            "agents."
+          ],
+          "missing_components": [],
+          "evidence_url": "https://atlan.com",
+          "evidence_excerpt": "...egister AI models and applications, and what metadata to put in place to meet the transparency requirements that [AI Governance] legislation asks for.” Sherri Adame Data Governance Lead Watch General Motors’ story → See All Customer Stories The Observation Enterprise AI fails not because of the model, but because of missing context We've spent years studying how enterprises deploy AI agents. The pattern is consistent: teams build impre..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://atlan.com"
+          ],
+          "http_ok_urls": [
+            "https://atlan.com"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "context",
+            "graphs",
+            "layer",
+            "semantic"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://atlan.com",
+          "evidence_excerpt": "...O2 CME Group DigiKey Blog The CIO's Guide to Context Graphs Context Engineering for AI Analysts Context Layer vs Semantic Layer Implementing a Context Layer Context Layer 101 Semantic Views for AI Analysts Subscribe to Context & Chaos The weekly newsletter on what broke, what worked, and what's next in enterprise AI — context engineering from the practitioners actually..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "hasura",
+      "company": "Hasura",
+      "founder": "Tanmai Gopal",
+      "verified_source_urls": [
+        "https://hasura.io",
+        "https://github.com/hasura/graphql-engine"
+      ],
+      "field_checks": {
+        "product_and_stack": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "product_and_stack": {
+          "urls": [
+            "https://github.com/hasura/graphql-engine"
+          ],
+          "http_ok_urls": [
+            "https://github.com/hasura/graphql-engine"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "graphql",
+            "engine",
+            "open source",
+            "access",
+            "data"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://github.com/hasura/graphql-engine",
+          "evidence_excerpt": "...cense MIT license Security More items Hasura GraphQL Engine The Hasura engine is an open source project which supercharges the building of modern applications by providing access to data via a single, composable, secure API endpoint. Hasura V3 The future of data delivery is GA: Supporting PostgreSQL (and its flavors), MongoDB, ClickHouse, and MS SQL Server. Also supports writing custom business logic using the Typescript, Python, and Go Connector SDKs. Here is the..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 1/1 fields (founder unmapped; 2026-12-07)"
+    },
+    {
+      "id": "convin",
+      "company": "Convin",
+      "founder": "Ashish Santhalia",
+      "verified_source_urls": [
+        "https://convin.ai",
+        "https://convin.ai/about-us",
+        "https://kalaari.com/portfolio/convin"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "http_ok_partial_match"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://kalaari.com/portfolio/convin"
+          ],
+          "http_ok_urls": [
+            "https://kalaari.com/portfolio/convin"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Ashish Santhalia",
+            "co-founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://kalaari.com/portfolio/convin",
+          "evidence_excerpt": "...ness interactions with customers. Leadership Ashish Santhalia Co-founder & CEO Linkedin Bharat Patidar Co-founder Lin..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://convin.ai/about-us",
+            "https://kalaari.com/portfolio/convin"
+          ],
+          "http_ok_urls": [
+            "https://convin.ai/about-us",
+            "https://kalaari.com/portfolio/convin"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "series a"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://convin.ai/about-us",
+          "evidence_excerpt": "[city @ convin.ai] ...in India. Read more October , 2024 Convin named one of the Top Startups in Bengaluru by LinkedIn. Read more Awarded the Best Conversation Analytics company at... | [stage @ convin.ai] ...s: Grand Opening of Our Bengaluru Office Convin Secures $6.5M in Series A Funding to Revolutionize Call Center Customer Interactions Convi...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://convin.ai/about-us",
+              "excerpt": "...in India. Read more October , 2024 Convin named one of the Top Startups in Bengaluru by LinkedIn. Read more Awarded the Best Conversation Analytics company at..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series a",
+              "url": "https://convin.ai/about-us",
+              "excerpt": "...s: Grand Opening of Our Bengaluru Office Convin Secures $6.5M in Series A Funding to Revolutionize Call Center Customer Interactions Convi..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://convin.ai/about-us",
+            "https://kalaari.com/portfolio/convin"
+          ],
+          "http_ok_urls": [
+            "https://convin.ai/about-us",
+            "https://kalaari.com/portfolio/convin"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "intelligence",
+            "conversation",
+            "voicebot",
+            "sales"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://convin.ai/about-us",
+          "evidence_excerpt": "...MER Convin Insights Collect 100% of customer intelligence. PLATFORM Quality Management Software Free Collect 100% of customer intelligence. Conversation Behaviour Analysis Collect 100% of customer intelligence. Conversation Intelligence Collect 100% of customer intelligence. Products AI Phone Call Human-like AI Voicebot AI SMS Smart AI text conversations AI Website Widget Real-time AI chat & voice Solutions Use cases Sales Sell at the speed your buyers decide. Suppor..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://convin.ai/about-us"
+          ],
+          "http_ok_urls": [
+            "https://convin.ai/about-us"
+          ],
+          "status": "http_ok_partial_match",
+          "matched_tokens": [
+            "healthcare",
+            "edtech"
+          ],
+          "missing_components": [
+            "need_3_hook_tokens_in_280ch_window"
+          ],
+          "evidence_url": "https://convin.ai/about-us",
+          "evidence_excerpt": "...omer before the discount is needed. Industry Healthcare Deliver patient-first experience. Banking & Finance Drive faster debt collection. BPO Get a competitive edge with unique insights. Insurance Close deals and improve policy renewals. Edtech Improve student admissions. Real Estate AI t..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 3/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "observe-ai",
+      "company": "Observe.AI",
+      "founder": "Swapnil Jain",
+      "verified_source_urls": [
+        "https://www.observe.ai",
+        "https://www.ycombinator.com/companies/observe-ai",
+        "https://www.observe.ai/about-us"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "http_ok_partial_match",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.ycombinator.com/companies/observe-ai"
+          ],
+          "http_ok_urls": [
+            "https://www.ycombinator.com/companies/observe-ai"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Swapnil Jain",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.ycombinator.com/companies/observe-ai",
+          "evidence_excerpt": "...tus: Active Location: San Francisco Founders Swapnil Jain Founder/CEO Swapnil Jain Founder/CEO Footer Y Combin..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://www.ycombinator.com/companies/observe-ai"
+          ],
+          "http_ok_urls": [
+            "https://www.ycombinator.com/companies/observe-ai"
+          ],
+          "status": "http_ok_partial_match",
+          "matched_tokens": [
+            "bangalore"
+          ],
+          "missing_components": [
+            "stage:Series C"
+          ],
+          "evidence_url": "https://www.ycombinator.com/companies/observe-ai",
+          "evidence_excerpt": "...ombinator, Observe.AI’s headquarters is in San Francisco with an office in Bangalore, India. For more information, visit www.observe.ai. Latest News Observe.ai...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bangalore",
+              "url": "https://www.ycombinator.com/companies/observe-ai",
+              "excerpt": "...ombinator, Observe.AI’s headquarters is in San Francisco with an office in Bangalore, India. For more information, visit www.observe.ai. Latest News Observe.ai..."
+            },
+            "stage": {
+              "matched": false,
+              "token": "",
+              "url": "",
+              "excerpt": ""
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.ycombinator.com/companies/observe-ai",
+            "https://www.observe.ai/about-us"
+          ],
+          "http_ok_urls": [
+            "https://www.ycombinator.com/companies/observe-ai",
+            "https://www.observe.ai/about-us"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "contact",
+            "center",
+            "customer",
+            "workflows."
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.ycombinator.com/companies/observe-ai",
+          "evidence_excerpt": "...ply Home › Companies › Observe.AI Observe.AI Contact center AI platform. Winter 2018 Active SaaS Customer Service AI San Francisco Company Jobs 0 News https://observe.ai Contact center AI platform. Observe.AI, a leader in Contact Center AI, transforms customer experiences and improves agent performance by helping top brands analyze 100% of calls and streamline quality assurance workflows. With Observe.AI, businesses transcribe every..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.observe.ai/about-us",
+            "https://www.ycombinator.com/companies/observe-ai"
+          ],
+          "http_ok_urls": [
+            "https://www.observe.ai/about-us",
+            "https://www.ycombinator.com/companies/observe-ai"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "agentic",
+            "voice",
+            "real-time"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.observe.ai/about-us",
+          "evidence_excerpt": "Discover the Future of Agentic Customer Experience - Observe.AI AI Agents For customers AI Agents That Handle Customer Support End-to-End Voice AI Autonomous voice resolution Chat AI Digital & messaging resolution Frontline AI Agent That Empowers Every Frontline Employee companion Agent Real-time assist for live agents Headless Agent Embedd..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 3/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "murf-ai",
+      "company": "Murf AI",
+      "founder": "Ankur Edkie",
+      "verified_source_urls": [
+        "https://murf.ai",
+        "https://murf.ai/about",
+        "https://murf.ai/about-us"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://murf.ai/about"
+          ],
+          "http_ok_urls": [
+            "https://murf.ai/about"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Ankur Edkie",
+            "started"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://murf.ai/about",
+          "evidence_excerpt": "...actors and we protect their data rigorously. Ankur Edkie & Sneha Roy Watch the full episode Our Scale Today What started with one customer's belief in us has grown i..."
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://murf.ai",
+            "https://murf.ai/about"
+          ],
+          "http_ok_urls": [
+            "https://murf.ai",
+            "https://murf.ai/about"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "dubbing",
+            "voice",
+            "product"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://murf.ai",
+          "evidence_excerpt": "...t, Accurate Video Translation With Murf’s AI Dubbing , localize videos instantly into multiple languages while preserving the original voice, meaning, and tone. Try Dubbing Learn More USE CASES Educational content Filmmaking & TV Marketing & promos YouTube videos Corporate Communication Product Demos English Spanish French Italian German Instant Dubbing in 40+ Languages High Translation Accuracy E..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://murf.ai"
+          ],
+          "http_ok_urls": [
+            "https://murf.ai"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "apis",
+            "dubbing",
+            "text-to-speech"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://murf.ai",
+          "evidence_excerpt": "...and Localization Teams From production-grade APIs to studio-quality voiceovers and dubbing, our solutions plug seamlessly into every workflow. The Fastest Text-to-Speech API. Ranked Among the Most Natural. With Mur..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "hoppscotch",
+      "company": "Hoppscotch",
+      "founder": "Liyas Thomas",
+      "verified_source_urls": [
+        "https://hoppscotch.io",
+        "https://github.com/hoppscotch/hoppscotch",
+        "https://hoppscotch.io/about",
+        "https://dev.to/liyasthomas"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://dev.to/liyasthomas"
+          ],
+          "http_ok_urls": [
+            "https://dev.to/liyasthomas"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Liyas Thomas",
+            "ceo"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://dev.to/liyasthomas",
+          "evidence_excerpt": "...a Log in Create account DEV Community Follow Liyas Thomas Titles don't mean anything. That's why I removed mine. I do what I love. Have a vision and everything is possible. Space ✨ Joined on Aug 7, 2018 liyascthomas@gmail.com https://liyasthomas.com Education Computer Science Engineering Work CEO, Hoppscotch Eight Year Club This badge celeb..."
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://github.com/hoppscotch/hoppscotch"
+          ],
+          "http_ok_urls": [
+            "https://github.com/hoppscotch/hoppscotch"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "open-source",
+            "development",
+            "ecosystem",
+            "desktop",
+            "alternative"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://github.com/hoppscotch/hoppscotch",
+          "evidence_excerpt": "...must be signed in to star a repository About Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia hoppscotch.io Topics api api-client api-rest api-testing developer-tools graphql http http-client pwa rest rest-api spa testing testing-tools tools vue vuejs websocket Resources Readme MIT license..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://github.com/hoppscotch/hoppscotch"
+          ],
+          "http_ok_urls": [
+            "https://github.com/hoppscotch/hoppscotch"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "desktop",
+            "cli",
+            "agent"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://github.com/hoppscotch/hoppscotch",
+          "evidence_excerpt": "...pscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Buil..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "100ms",
+      "company": "100ms",
+      "founder": "Kshitij Gupta",
+      "verified_source_urls": [
+        "https://www.100ms.live",
+        "https://www.100ms.live/about"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.100ms.live/about"
+          ],
+          "http_ok_urls": [
+            "https://www.100ms.live/about"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Kshitij Gupta",
+            "chief executive"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.100ms.live/about",
+          "evidence_excerpt": "...ng Product Customer Success People Ops Sales Kshitij Gupta Chief Executive Officer Kshitij has spent 20 years in video...."
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.100ms.live/about",
+            "https://www.100ms.live"
+          ],
+          "http_ok_urls": [
+            "https://www.100ms.live/about",
+            "https://www.100ms.live"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "live",
+            "video",
+            "video infrastructure",
+            "infrastructure",
+            "sdks"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.100ms.live/about",
+          "evidence_excerpt": "...e podcast Come work with us Help us create a live video infrastructure for a video-first world. We are always looking for passionate individuals to join our 100% remote and global team. See open positions Video infrastructure for a video-first world. Easy-to-integrate SDKs and interactivity APIs to help you create high quality audio/video experiences within your applications. We are building AI Agents for healthcare operations at 100ms.ai Compan..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.100ms.live"
+          ],
+          "http_ok_urls": [
+            "https://www.100ms.live"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "video",
+            "audio",
+            "interactive"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.100ms.live",
+          "evidence_excerpt": "...astructure for the world Solutions Use Cases Video Conferencing Customizable video experiences Live Streaming High-performance live events Virtual Classrooms Engaging remote learning Audio Rooms Seamless audio chat rooms Virtual Events Immersive virtual events Video KYC Frictionless video onboarding Industry EdTech Interactive online learning Fitness At-home fitness solu..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "emergent",
+      "company": "Emergent",
+      "founder": "Mukund Jha",
+      "verified_source_urls": [
+        "https://emergent.sh",
+        "https://www.ycombinator.com/companies/emergent",
+        "https://emergent.sh/about-us"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.ycombinator.com/companies/emergent"
+          ],
+          "http_ok_urls": [
+            "https://www.ycombinator.com/companies/emergent"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Mukund Jha",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.ycombinator.com/companies/emergent",
+          "evidence_excerpt": "...ther Fund, and Y Combinator. Active Founders Mukund Jha Founder/CEO Emergent (Autonomous Coding Agents) , Ex..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://www.ycombinator.com/companies/emergent"
+          ],
+          "http_ok_urls": [
+            "https://www.ycombinator.com/companies/emergent"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "series c"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.ycombinator.com/companies/emergent",
+          "evidence_excerpt": "[city @ ycombinator.com] ...hers enjoy spending time with family and friends in both San Francisco and Bengaluru. xoxo Team Emergent 🫡 Jobs at Emergent View all jobs Senior Software Engin... | [stage @ ycombinator.com] ...s Indian AI coding startup Emergent becomes a unicorn with $130M Series C | TechCrunch Jul 15, 2026 Emergent: The AI App Builder for Every...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://www.ycombinator.com/companies/emergent",
+              "excerpt": "...hers enjoy spending time with family and friends in both San Francisco and Bengaluru. xoxo Team Emergent 🫡 Jobs at Emergent View all jobs Senior Software Engin..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series c",
+              "url": "https://www.ycombinator.com/companies/emergent",
+              "excerpt": "...s Indian AI coding startup Emergent becomes a unicorn with $130M Series C | TechCrunch Jul 15, 2026 Emergent: The AI App Builder for Every..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://emergent.sh",
+            "https://www.ycombinator.com/companies/emergent"
+          ],
+          "http_ok_urls": [
+            "https://emergent.sh",
+            "https://www.ycombinator.com/companies/emergent"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "apps",
+            "through",
+            "ai agents",
+            "deploy"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://emergent.sh",
+          "evidence_excerpt": "...today Start Building Build production-ready apps through conversation. Chat with AI agents that design, code, and deploy your application from start to finish. Produ..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.ycombinator.com/companies/emergent",
+            "https://emergent.sh"
+          ],
+          "http_ok_urls": [
+            "https://www.ycombinator.com/companies/emergent",
+            "https://emergent.sh"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "autonomous",
+            "agents",
+            "plan",
+            "apps.",
+            "ship"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.ycombinator.com/companies/emergent",
+          "evidence_excerpt": "...chitecture, logic, and implementation. Fully Autonomous End-to-End Development: Our agents plan, build, test, and debug apps fully autonomously to produce shippable apps. Built-in deployment: Ship fast and learn faster. Emergent manages the..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "gushwork",
+      "company": "Gushwork",
+      "founder": "Nayrhit Bhattacharya",
+      "verified_source_urls": [
+        "https://www.gushwork.ai",
+        "https://lsip.com/company/gushwork/",
+        "https://www.gushwork.ai/blog",
+        "https://www.gushwork.ai/about-us"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://lsip.com/company/gushwork/",
+            "https://www.gushwork.ai/blog"
+          ],
+          "http_ok_urls": [
+            "https://lsip.com/company/gushwork/",
+            "https://www.gushwork.ai/blog"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Nayrhit Bhattacharya",
+            "co-founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://lsip.com/company/gushwork/",
+          "evidence_excerpt": "...hwork Founded 2023 Status Private Leadership Nayrhit Bhattacharya - Co-founder & CEO Adithya Venkatesh - Co-founder & CPO L..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://lsip.com/company/gushwork/",
+            "https://www.gushwork.ai"
+          ],
+          "http_ok_urls": [
+            "https://lsip.com/company/gushwork/",
+            "https://www.gushwork.ai"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "seed"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.gushwork.ai | https://lsip.com/company/gushwork/",
+          "evidence_excerpt": "[city @ gushwork.ai] ...States Delfin Technologies India Pvt Ltd, 578, 9th A Main Rd, Indiranagar, Bengaluru, Karnataka 560038, India +1 (888) 451 5522 growth@gushwork.ai Privacy Poli... | [stage @ lsip.com] ...Venkatesh - Co-founder & CPO LSIP Investment 2023 Stage Invested Seed Lightspeed Team Rahul Taneja - Partner // Advisor Romit Mehta -...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://www.gushwork.ai",
+              "excerpt": "...States Delfin Technologies India Pvt Ltd, 578, 9th A Main Rd, Indiranagar, Bengaluru, Karnataka 560038, India +1 (888) 451 5522 growth@gushwork.ai Privacy Poli..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "seed",
+              "url": "https://lsip.com/company/gushwork/",
+              "excerpt": "...Venkatesh - Co-founder & CPO LSIP Investment 2023 Stage Invested Seed Lightspeed Team Rahul Taneja - Partner // Advisor Romit Mehta -..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.gushwork.ai"
+          ],
+          "http_ok_urls": [
+            "https://www.gushwork.ai"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "search",
+            "engines.",
+            "leads",
+            "ai agents",
+            "agents"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.gushwork.ai",
+          "evidence_excerpt": "...utions AI Search Get qualified leads from AI search engines. Lead Conversion Turn more visitors into qualified conversations. Paid Boost Generate qualified leads from paid campaigns. Pricing Customers Book a demo AI Agents that Help Businesses Get More Qualified Leads Gushwork’s AI agents help your business get discovered by your buyers, across AI search, Google, and paid channels, then turn that interest into marketing-qualified leads. Book a demo 1000+ companies..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.gushwork.ai"
+          ],
+          "http_ok_urls": [
+            "https://www.gushwork.ai"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "agents.",
+            "lead",
+            "content"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.gushwork.ai",
+          "evidence_excerpt": "...Your Buyer The Solution One system. Multiple agents. Built to run the work. Gushwork is a single AI growth system with specialized agents that work together in the background, so you do not need to manage every task, channel, or workflow. Research Agent Authority Agent Design Agent Developer Agent Lead Conversion Agent Content Agent “The first deal more than paid for the..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "nurix-ai",
+      "company": "NuPlay AI (formerly Nurix AI)",
+      "founder": "Mukesh Bansal",
+      "verified_source_urls": [
+        "https://www.nuplay.ai",
+        "https://www.nuplay.ai/recognitions/gartner-names-nuplay-ai-in-its-2026-emerging-tech-impact-radar-india",
+        "https://en.wikipedia.org/wiki/Mukesh_Bansal"
+      ],
+      "field_checks": {
+        "founder": "http_ok_partial_match",
+        "stage_and_location": "http_ok_token_not_found",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Mukesh_Bansal"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Mukesh_Bansal"
+          ],
+          "status": "http_ok_partial_match",
+          "matched_tokens": [
+            "Mukesh Bansal"
+          ],
+          "missing_components": [
+            "founder_role_near_name"
+          ],
+          "evidence_url": "https://en.wikipedia.org/wiki/Mukesh_Bansal",
+          "evidence_excerpt": "Mukesh Bansal - Wikipedia Jump to content Main menu Main menu move to sidebar hide..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://www.nuplay.ai"
+          ],
+          "http_ok_urls": [
+            "https://www.nuplay.ai"
+          ],
+          "status": "http_ok_token_not_found",
+          "matched_tokens": [],
+          "missing_components": [
+            "city:Bengaluru",
+            "stage:Seed"
+          ],
+          "evidence_url": "",
+          "evidence_excerpt": "",
+          "components": {
+            "city": {
+              "matched": false,
+              "token": "",
+              "url": "",
+              "excerpt": ""
+            },
+            "stage": {
+              "matched": false,
+              "token": "",
+              "url": "",
+              "excerpt": ""
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.nuplay.ai",
+            "https://www.nuplay.ai/recognitions/gartner-names-nuplay-ai-in-its-2026-emerging-tech-impact-radar-india"
+          ],
+          "http_ok_urls": [
+            "https://www.nuplay.ai",
+            "https://www.nuplay.ai/recognitions/gartner-names-nuplay-ai-in-its-2026-emerging-tech-impact-radar-india"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "enterprise ai",
+            "agents",
+            "workflows.",
+            "support",
+            "automate"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.nuplay.ai",
+          "evidence_excerpt": "NuPlay AI | Enterprise AI Transformation with Self-Improving Agents Introducing Axon , AI built for enterprise workflows. our family of purpose built AI models for enterprise workflow. Learn more → Your browser does not support the video tag. Platform Solutions Industry Resources Platform Platform Overview Automate. Orchestrate. Improve. Learn more What you can build Build Agents Reason, plan, and execute. Build Application..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.nuplay.ai/recognitions/gartner-names-nuplay-ai-in-its-2026-emerging-tech-impact-radar-india"
+          ],
+          "http_ok_urls": [
+            "https://www.nuplay.ai/recognitions/gartner-names-nuplay-ai-in-its-2026-emerging-tech-impact-radar-india"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "voice",
+            "nuplay",
+            "agents",
+            "2026"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.nuplay.ai/recognitions/gartner-names-nuplay-ai-in-its-2026-emerging-tech-impact-radar-india",
+          "evidence_excerpt": "...every independent analysis of the enterprise voice AI space. NuPlay AI profiled in Everest Group's Voice AI Agents spotlight. NuPlay AI named in the CMP Research Prism for Conversational IVR / Voicebot 2025. NuPlay AI named in the CMP Research Prism for Conversational IVR / Voicebot 2025. Everest Group 2026 What Everest Group research says about us in..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 2/4 fields (founder name only (role token missing nearby); 2026-12-07)"
+    },
+    {
+      "id": "neysa",
+      "company": "Neysa",
+      "founder": "Sharad Sanghi",
+      "verified_source_urls": [
+        "https://neysa.ai",
+        "https://neysa.ai/about",
+        "https://neysa.ai/about-us"
+      ],
+      "field_checks": {},
+      "field_evidence": {},
+      "last_verified": "URL reachability checked 2026-12-07 (claims unmapped)"
+    },
+    {
+      "id": "setu",
+      "company": "Setu",
+      "founder": "Sahil Kini",
+      "verified_source_urls": [
+        "https://setu.co",
+        "https://setu.co/about",
+        "https://setu.co/team",
+        "https://lsip.com/company/setu/"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://lsip.com/company/setu/"
+          ],
+          "http_ok_urls": [
+            "https://lsip.com/company/setu/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Sahil Kini",
+            "co-founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://lsip.com/company/setu/",
+          "evidence_excerpt": "...uired by Pine Labs Leadership Nikhil Kumar - Co-founder Sahil Kini - Co-founder LSIP Investment 2022 Stage Inve..."
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://setu.co/about"
+          ],
+          "http_ok_urls": [
+            "https://setu.co/about"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "stack",
+            "fintech",
+            "financial",
+            "infrastructure",
+            "account"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://setu.co/about",
+          "evidence_excerpt": "...pen roles See open roles See open roles Full-stack fintech that bridges every financial journey CREDIT INFRASTRUCTURE Identity verification & onboarding Switchboard Bank account verification Aadhaar app based verification eSign + eStamp Credit intelligence Account Aggregator SignalIQ REAL-TIME PAYMENTS Real-time payments UPI Accept payments Automate collections Verify payment identity..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://setu.co/about"
+          ],
+          "http_ok_urls": [
+            "https://setu.co/about"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "account",
+            "aggregator",
+            "consent"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://setu.co/about",
+          "evidence_excerpt": "...ia’s market needs and myriad use cases. Data Account Aggregator Access financial data with user consent Explore Account Aggregator Signal IQ AI-powered Bank Statement Analyser..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "ultrahuman",
+      "company": "Ultrahuman",
+      "founder": "Mohit Kumar",
+      "verified_source_urls": [
+        "https://www.ultrahuman.com",
+        "https://en.wikipedia.org/wiki/Ultrahuman"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "http_ok_partial_match",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Ultrahuman"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Ultrahuman"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Mohit Kumar",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Ultrahuman",
+          "evidence_excerpt": "...remove this message ) Ultrahuman Healthcare Founder Mohit Kumar Vatsal Singhal Headquarters Bengaluru, India..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://www.ultrahuman.com",
+            "https://en.wikipedia.org/wiki/Ultrahuman"
+          ],
+          "http_ok_urls": [
+            "https://www.ultrahuman.com",
+            "https://en.wikipedia.org/wiki/Ultrahuman"
+          ],
+          "status": "http_ok_partial_match",
+          "matched_tokens": [
+            "bengaluru"
+          ],
+          "missing_components": [
+            "stage:Series C"
+          ],
+          "evidence_url": "https://www.ultrahuman.com",
+          "evidence_excerpt": "...lp you rest better. Buy now Performance Lab Train, test and recover at our Bengaluru facility. Explore Protocols designed for longevity & athletic performance....",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://www.ultrahuman.com",
+              "excerpt": "...lp you rest better. Buy now Performance Lab Train, test and recover at our Bengaluru facility. Explore Protocols designed for longevity & athletic performance...."
+            },
+            "stage": {
+              "matched": false,
+              "token": "",
+              "url": "",
+              "excerpt": ""
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.ultrahuman.com",
+            "https://en.wikipedia.org/wiki/Ultrahuman"
+          ],
+          "http_ok_urls": [
+            "https://www.ultrahuman.com",
+            "https://en.wikipedia.org/wiki/Ultrahuman"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "ring",
+            "intelligence",
+            "health",
+            "continuous",
+            "glucose"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.ultrahuman.com",
+          "evidence_excerpt": "...ct cities, 11 AM to 7 PM Shop now Ultrahuman Ring Advanced Markers Performance Lab Gift Cards Buy Ring PRO IN Buy Ring PRO Ultrahuman Ring Choose the ring built for you. Ring PRO Engineered to add more intelligence and power for your every adventure. Buy now Explore Ring AIR Health tracking with an incredibly compact form that's 11x lighter than a typical smartwatch. Buy now Explore Continuous Glucose Monitoring An accurate sensor to track real-..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.ultrahuman.com",
+            "https://en.wikipedia.org/wiki/Ultrahuman"
+          ],
+          "http_ok_urls": [
+            "https://www.ultrahuman.com",
+            "https://en.wikipedia.org/wiki/Ultrahuman"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "sleep",
+            "recovery",
+            "shipping",
+            "ring"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.ultrahuman.com",
+          "evidence_excerpt": "...Ultrasignal UltraWork Ultrahuman: Real-time sleep and recovery tracking Christmas Special Our holiday offer is here Save up to ₹8,500. Ends on 14th December. Shop the offer Free shipping, free returns* Ring PRO Power Moves. The biggest leap in power a..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 3/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "plum",
+      "company": "Plum",
+      "founder": "Abhishek Poddar",
+      "verified_source_urls": [
+        "https://www.plumhq.com",
+        "https://www.plumhq.com/about",
+        "https://www.plumhq.com/team"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.plumhq.com/about"
+          ],
+          "http_ok_urls": [
+            "https://www.plumhq.com/about"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Abhishek Poddar",
+            "co-founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.plumhq.com/about",
+          "evidence_excerpt": "...a sense of humanity, empathy and community. Abhishek Poddar Co-Founder , Plum Saurabh Arora Co-Founder , Plum Plum..."
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.plumhq.com",
+            "https://www.plumhq.com/about"
+          ],
+          "http_ok_urls": [
+            "https://www.plumhq.com",
+            "https://www.plumhq.com/about"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "employee",
+            "health",
+            "insurance",
+            "telehealth",
+            "care"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.plumhq.com",
+          "evidence_excerpt": "Employee Health Benefits & Insurance Platform | Plum HR Partner Directory Product Employee insurance Group Health Insurance Group Term Life Insurance Group Personal Accident Insurance FlexCare Healthcare for teams Health Checkups MindCare TeleHealth Care Program Personal insurance Personal Health Insurance Personal Term Life Insurance Super Top-Up Business insurance Cyber Insurance Directors and Officers Insurance Errors and..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.plumhq.com"
+          ],
+          "http_ok_urls": [
+            "https://www.plumhq.com"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "care",
+            "health",
+            "claims"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.plumhq.com",
+          "evidence_excerpt": "...your team to live healthier, happier lives. Care Programs TeleHealth Health Checkups Mental Health Tech that turns benefits into breakthroughs Made for the modern HR Made for the modern HR Designed to delight talent Designed to delight talent Benefits management Seamless endorsements of your team and their loved ones. Claims analytics Real-time claims tracking and anal..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "scapia",
+      "company": "Scapia",
+      "founder": "Anil Goteti",
+      "verified_source_urls": [
+        "https://www.peakxv.com/companies/scapia",
+        "https://www.elevationcapital.com/investment/scapia",
+        "https://startupmap.in/startups/scapia"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.peakxv.com/companies/scapia",
+            "https://www.elevationcapital.com/investment/scapia"
+          ],
+          "http_ok_urls": [
+            "https://www.peakxv.com/companies/scapia",
+            "https://www.elevationcapital.com/investment/scapia"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Anil Goteti",
+            "founded"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.peakxv.com/companies/scapia",
+          "evidence_excerpt": "...a.cards social media LinkedIn sector FinTech Founded 2022 Partnered 2025 current Stage Growth investment stage Growth ; region India Founders Anil Goteti For media inquiries, please email: pr@peakxv..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://www.peakxv.com/companies/scapia",
+            "https://startupmap.in/startups/scapia"
+          ],
+          "http_ok_urls": [
+            "https://www.peakxv.com/companies/scapia",
+            "https://startupmap.in/startups/scapia"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "series c"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://startupmap.in/startups/scapia",
+          "evidence_excerpt": "[city @ startupmap.in] Scapia — FinTech startup in Bengaluru | StartupMap.in Explore Submit Contact Sign in ← Map / Startups in Bengalu... | [stage @ startupmap.in] .../ Startups in Bengaluru Scapia Bellandur, Bengaluru · FinTech · Series C Website ↗ Travel credit card and booking app for frequent travel...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://startupmap.in/startups/scapia",
+              "excerpt": "Scapia — FinTech startup in Bengaluru | StartupMap.in Explore Submit Contact Sign in ← Map / Startups in Bengalu..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series c",
+              "url": "https://startupmap.in/startups/scapia",
+              "excerpt": ".../ Startups in Bengaluru Scapia Bellandur, Bengaluru · FinTech · Series C Website ↗ Travel credit card and booking app for frequent travel..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.peakxv.com/companies/scapia",
+            "https://www.elevationcapital.com/investment/scapia"
+          ],
+          "http_ok_urls": [
+            "https://www.peakxv.com/companies/scapia",
+            "https://www.elevationcapital.com/investment/scapia"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "travel",
+            "rewards",
+            "fintech",
+            "co-branded",
+            "credit"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.peakxv.com/companies/scapia",
+          "evidence_excerpt": "...s & Insights About ← Back Scapia India-based travel-rewards fintech issuing co-branded credit cards (with Federal Bank, BOBCard) where everyday spend earns \"Scapia coins\" redeemable on flights, hotels, trains, and buses — zero joining, annual, and forex fees. Website https://www.scapia.cards social media LinkedIn sector FinTech Founded 2022 Partnered 2025 current Stage Gr..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.peakxv.com/companies/scapia"
+          ],
+          "http_ok_urls": [
+            "https://www.peakxv.com/companies/scapia"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "travel",
+            "rewards",
+            "fintech",
+            "cards"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.peakxv.com/companies/scapia",
+          "evidence_excerpt": "...s & Insights About ← Back Scapia India-based travel-rewards fintech issuing co-branded credit cards (with Federal Bank, BOBCard) where everyday spend earns \"Scapia coins\" redeemable on flights, hotels, trains, and buses — zero joining, annual, and forex fees. Website https://www.scapia.cards social media LinkedIn sector FinTech Founded 2022 Partnered 2025 current Stage Gr..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "jar",
+      "company": "Jar",
+      "founder": "Nishchay AG",
+      "verified_source_urls": [
+        "https://www.myjar.app",
+        "https://www.myjar.app/about",
+        "https://www.myjar.app/about-us"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.myjar.app/about"
+          ],
+          "http_ok_urls": [
+            "https://www.myjar.app/about"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Nishchay AG",
+            "chief executive"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.myjar.app/about",
+          "evidence_excerpt": "...Co-founder & Chief Product Officer LINKEDIN Nishchay AG Co-founder & Chief Executive Officer LINKEDIN Akashdeep Singal VP, Market..."
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.myjar.app"
+          ],
+          "http_ok_urls": [
+            "https://www.myjar.app"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "millions",
+            "fintech",
+            "bharat",
+            "daily"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.myjar.app",
+          "evidence_excerpt": "...By India’s Top Insurance Provider Backed by Millions. Recognised by Leaders. Global Fintech Awards Best WealthTech Startup INDIAA Awards Winner Banking And Finance Pride Of India Brands The Best Of Bharat The MOMMYS The Best Copywriting Savings Made Simple in 3 Steps! 1 Select Your Amount. Choose an amount you want to save. 2 Choose Savings Option. Select Daily, Weekly, or Monthly Savings. 3 Enjoy Savings..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 2/2 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "dukaan",
+      "company": "Dukaan",
+      "founder": "Suumit Shah",
+      "verified_source_urls": [
+        "https://mydukaan.io",
+        "https://mydukaan.io/about",
+        "https://mydukaan.io/company"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://mydukaan.io/about"
+          ],
+          "http_ok_urls": [
+            "https://mydukaan.io/about"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Suumit Shah",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://mydukaan.io/about",
+          "evidence_excerpt": "...n merchants online — and keeping them there. Suumit Shah Founder & CEO Subhash Choudhary Co-founder & CTO Piy..."
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://mydukaan.io/about"
+          ],
+          "http_ok_urls": [
+            "https://mydukaan.io/about"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "storefront",
+            "ai support",
+            "support"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://mydukaan.io/about",
+          "evidence_excerpt": "...seconds No code. No fees. No gatekeepers. A storefront that loads in milliseconds on a 2G phone in a tier-3 town. Free to start, free to stay. 02 In progress Give the chai stall a Fortune-500 arsenal UPI & cards, COD, logistics, one-tap checkout, 99 plugins and AI support — the same firepower a $1B brand has, at cha..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 2/2 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "qure-ai",
+      "company": "Qure.ai",
+      "founder": "Prashant Warier",
+      "verified_source_urls": [
+        "https://www.qure.ai",
+        "https://www.qure.ai/about-us"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.qure.ai/about-us"
+          ],
+          "http_ok_urls": [
+            "https://www.qure.ai/about-us"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Prashant Warier",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.qure.ai/about-us",
+          "evidence_excerpt": "...to achieve shared goals. Board of Directors Prashant Warier Founder & CEO Amit Kakar Senior Partner, Head of Nov..."
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.qure.ai/about-us"
+          ],
+          "http_ok_urls": [
+            "https://www.qure.ai/about-us"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "healthcare",
+            "deep learning",
+            "worldwide."
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.qure.ai/about-us",
+          "evidence_excerpt": "...out to us Global Qure.ai’s vision is to make healthcare more equitable through AI. About Qure.ai Qure.ai is a health tech company that uses deep learning and artificial intelligence to make healthcare more equitable for patients worldwide. Our solutions – backed by multiple FDA clear..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 2/2 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "pixxel",
+      "company": "Pixxel",
+      "founder": "Awais Ahmed",
+      "verified_source_urls": [
+        "https://www.pixxel.space",
+        "https://en.wikipedia.org/wiki/Pixxel",
+        "https://www.pixxel.space/about-us"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Pixxel"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Pixxel"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Awais Ahmed",
+            "ceo"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Pixxel",
+          "evidence_excerpt": "...g six satellites in 2024, 18 by 2025: Pixxel CEO Awais Ahmed\" . The Economic Times . ISSN 0013-0389 . Ret..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Pixxel",
+            "https://www.pixxel.space"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Pixxel",
+            "https://www.pixxel.space"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "series c"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Pixxel",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...when to remove this message ) Pixxel Spacecraft Manufacturing Facility in Bengaluru , India Type Private Industry Space Founded February 2019 ; 7 years ago (... | [stage @ en.wikipedia.org] ...[ 21 ] [ 22 ] In September 2026, Pixxel raised $100 million in a Series C funding round co-led by Temasek and Seraphim Capital. The fundin...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://en.wikipedia.org/wiki/Pixxel",
+              "excerpt": "...when to remove this message ) Pixxel Spacecraft Manufacturing Facility in Bengaluru , India Type Private Industry Space Founded February 2019 ; 7 years ago (..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series c",
+              "url": "https://en.wikipedia.org/wiki/Pixxel",
+              "excerpt": "...[ 21 ] [ 22 ] In September 2026, Pixxel raised $100 million in a Series C funding round co-led by Temasek and Seraphim Capital. The fundin..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Pixxel",
+            "https://www.pixxel.space"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Pixxel",
+            "https://www.pixxel.space"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "earth-observation",
+            "geospatial",
+            "hyperspectral",
+            "satellite"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Pixxel",
+          "evidence_excerpt": "...xxel partners with multiple firms to advance earth-observation aims | Imaging and Machine Vision Europe\" . imveurope.com . Retrieved 11 January 2025 . ↑ \"Agri Ministry inks MoU with Pixxel Space to develop geospatial solutions\" . CNBC TV18 . 26 June 2023 . Retrieved 11 January 2025 . ↑ \"Pixxel signs MoU with SIIS to introduce hyperspectral satellite data in Korea\" . BusinessLine . 7 January 20..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.pixxel.space",
+            "https://en.wikipedia.org/wiki/Pixxel"
+          ],
+          "http_ok_urls": [
+            "https://www.pixxel.space",
+            "https://en.wikipedia.org/wiki/Pixxel"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "aurora",
+            "analytics",
+            "geospatial",
+            "satellites"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.pixxel.space",
+          "evidence_excerpt": "...fireflies Unlocking Earth Intelligence with Aurora by Pixxel Aurora combines satellite imagery, AI-powered analytics, and intuitive geospatial workflows in a single platform, enabling organisations to seamlessly task satellites, access imagery, and turn complex Earth obse..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "postman",
+      "company": "Postman",
+      "founder": "Abhinav Asthana",
+      "verified_source_urls": [
+        "https://www.postman.com",
+        "https://www.postman.com/company/about-postman/",
+        "https://en.wikipedia.org/wiki/Postman_(software)"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.postman.com/company/about-postman/",
+            "https://en.wikipedia.org/wiki/Postman_(software)"
+          ],
+          "http_ok_urls": [
+            "https://www.postman.com/company/about-postman/",
+            "https://en.wikipedia.org/wiki/Postman_(software)"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Abhinav Asthana",
+            "ceo"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.postman.com/company/about-postman/",
+          "evidence_excerpt": "...a side project to solve a specific problem: Abhinav Asthana, Postman's CEO and co-founder, set out to create a tool tha..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://www.postman.com/company/about-postman/",
+            "https://en.wikipedia.org/wiki/Postman_(software)"
+          ],
+          "http_ok_urls": [
+            "https://www.postman.com/company/about-postman/",
+            "https://en.wikipedia.org/wiki/Postman_(software)"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bangalore",
+            "series d"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.postman.com/company/about-postman/",
+          "evidence_excerpt": "[city @ postman.com] ...ices We're a global company headquartered in San Francisco—with offices in Bangalore (where the company was founded) and Japan—and distributed team members on... | [stage @ postman.com] ...mer Stories The investors Postman recently closed a $225 million Series D investment round led by existing investor Insight Partners, and...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bangalore",
+              "url": "https://www.postman.com/company/about-postman/",
+              "excerpt": "...ices We're a global company headquartered in San Francisco—with offices in Bangalore (where the company was founded) and Japan—and distributed team members on..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series d",
+              "url": "https://www.postman.com/company/about-postman/",
+              "excerpt": "...mer Stories The investors Postman recently closed a $225 million Series D investment round led by existing investor Insight Partners, and..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.postman.com",
+            "https://en.wikipedia.org/wiki/Postman_(software)"
+          ],
+          "http_ok_urls": [
+            "https://www.postman.com",
+            "https://en.wikipedia.org/wiki/Postman_(software)"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "design",
+            "mock",
+            "servers",
+            "testing",
+            "agent"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.postman.com",
+          "evidence_excerpt": "...etwork MCP Server Catalog Download Postman → Design & Build Spec Hub Workspaces Native Git Documents Mock Servers Simulator Flows Test & Validate API Client Collection Runner Performance Testing Monitors Webhook Testing Functional Testing Data-Driven Testing Manage & Operate API Catalog Insights Application Inventory Context Graph AI Engineer Scale velocity with agents. Keep quality and security. Agent Mode Automate API workflows with native AI P..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.postman.com",
+            "https://www.postman.com/company/about-postman/"
+          ],
+          "http_ok_urls": [
+            "https://www.postman.com",
+            "https://www.postman.com/company/about-postman/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "testing",
+            "api",
+            "agents.",
+            "mcp"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.postman.com",
+          "evidence_excerpt": "...Testing Monitors Webhook Testing Functional Testing Data-Driven Testing Manage & Operate API Catalog Insights Application Inventory Context Graph AI Engineer Scale velocity with agents. Keep quality and security. Agent Mode Automate API workflows with native AI Postman CLI Equip your agents with pre-built skills Postman MCP Server Give API context to your AI agents Mo..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "browserstack",
+      "company": "BrowserStack",
+      "founder": "Ritesh Arora",
+      "verified_source_urls": [
+        "https://www.browserstack.com",
+        "https://en.wikipedia.org/wiki/BrowserStack",
+        "https://www.browserstack.com/company"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/BrowserStack"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/BrowserStack"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Ritesh Arora",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/BrowserStack",
+          "evidence_excerpt": "...ise software , Software testing Founded 2011 Founder Ritesh Arora, Nakul Aggarwal Headquarters Mumbai , India..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/BrowserStack"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/BrowserStack"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "mumbai",
+            "unicorn"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/BrowserStack",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...are testing Founded 2011 Founder Ritesh Arora, Nakul Aggarwal Headquarters Mumbai , India Area served Worldwide Key people Ritesh Arora (Co-founder & CEO) N... | [stage @ en.wikipedia.org] ...was described as one of several Indian SaaS companies to achieve unicorn status. [ 11 ] The company adopted a remote-first work model in...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "mumbai",
+              "url": "https://en.wikipedia.org/wiki/BrowserStack",
+              "excerpt": "...are testing Founded 2011 Founder Ritesh Arora, Nakul Aggarwal Headquarters Mumbai , India Area served Worldwide Key people Ritesh Arora (Co-founder & CEO) N..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "unicorn",
+              "url": "https://en.wikipedia.org/wiki/BrowserStack",
+              "excerpt": "...was described as one of several Indian SaaS companies to achieve unicorn status. [ 11 ] The company adopted a remote-first work model in..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.browserstack.com/company",
+            "https://en.wikipedia.org/wiki/BrowserStack"
+          ],
+          "http_ok_urls": [
+            "https://www.browserstack.com/company",
+            "https://en.wikipedia.org/wiki/BrowserStack"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "testing",
+            "running",
+            "javascript",
+            "selenium",
+            "cloud"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.browserstack.com/company",
+          "evidence_excerpt": "...alone. The struggle with cross-compatibility testing was universal. This realization gave birth to BrowserStack. 2011 🎉 BrowserStack comes out of Beta and becomes available to all 2012 🙌 We got our first 1000 paying customers within 6 months! 2013 ⛅️ Launched Automate for running Javascript and Selenium tests on the cloud 2014 📈 Reached the milestone of 50 employees 2015 ⛅️ Launched global device cloud 2017 📱Launched App Testing products—App Live and App Automate 2018 💸 Ra..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/BrowserStack",
+            "https://www.browserstack.com/company"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/BrowserStack",
+            "https://www.browserstack.com/company"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "test",
+            "execution",
+            "pipelines.",
+            "playwright"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/BrowserStack",
+          "evidence_excerpt": "...e, App Automate and Percy. Launched in 2023, Test Observability is a test analytics platform for tracking execution data across CI pipelines. [ 20 ] [ 21 ] The platform integrates with other software testing frameworks such as Selenium IDE , Testim, Katalon and Playwright , and is used in 135 countries [ 22 ] and th..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "devrev",
+      "company": "DevRev",
+      "founder": "Dheeraj Pandey",
+      "verified_source_urls": [
+        "https://github.com/devrev",
+        "https://developer.devrev.ai/",
+        "https://en.wikipedia.org/wiki/Dheeraj_Pandey",
+        "https://startupmap.in/startups/devrev"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Dheeraj_Pandey",
+            "https://startupmap.in/startups/devrev"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Dheeraj_Pandey",
+            "https://startupmap.in/startups/devrev"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Dheeraj Pandey",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://startupmap.in/startups/devrev",
+          "evidence_excerpt": "...d route issues to the right team. Nutanix co-founder Dheeraj Pandey and Manoj Agarwal started it in 2020. A $100..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Dheeraj_Pandey",
+            "https://startupmap.in/startups/devrev"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Dheeraj_Pandey",
+            "https://startupmap.in/startups/devrev"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "series a"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Dheeraj_Pandey | https://startupmap.in/startups/devrev",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...from the original on 2017-11-17 . Retrieved 2017-11-17 . 1 2 \"Nutanix buys Bengaluru-based Minjar\" . The Times of India . March 3, 2018 . Retrieved 17 March 20... | [stage @ startupmap.in] ...p / Startups in Bengaluru DevRev Indiranagar, Bengaluru · SaaS · Series A Website ↗ AI platform linking customer support, product and engi...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://en.wikipedia.org/wiki/Dheeraj_Pandey",
+              "excerpt": "...from the original on 2017-11-17 . Retrieved 2017-11-17 . 1 2 \"Nutanix buys Bengaluru-based Minjar\" . The Times of India . March 3, 2018 . Retrieved 17 March 20..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series a",
+              "url": "https://startupmap.in/startups/devrev",
+              "excerpt": "...p / Startups in Bengaluru DevRev Indiranagar, Bengaluru · SaaS · Series A Website ↗ AI platform linking customer support, product and engi..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://github.com/devrev",
+            "https://developer.devrev.ai/"
+          ],
+          "http_ok_urls": [
+            "https://github.com/devrev",
+            "https://developer.devrev.ai/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "enterprise ai",
+            "ai agents",
+            "python",
+            "typescript"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://github.com/devrev",
+          "evidence_excerpt": "...h enterprise-bench Public Open benchmark for enterprise AI agents. Python 103 51 meerkat meerkat Public TypeScript 60 4 snap-in-examples snap-in-examples Public Examples which will help you develop your own snap-ins. TypeScript 11 21 devrev-search-bench devrev-search-benc..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://developer.devrev.ai/",
+            "https://startupmap.in/startups/devrev"
+          ],
+          "http_ok_urls": [
+            "https://developer.devrev.ai/",
+            "https://startupmap.in/startups/devrev"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "customer",
+            "support",
+            "product",
+            "engineering",
+            "tickets"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://startupmap.in/startups/devrev",
+          "evidence_excerpt": "...aaS · Series A Website ↗ AI platform linking customer support, product and engineering DevRev is a SaaS startup in Indiranagar, Bengaluru. Founded in 2020. Series A stage. Team of 501–1,000 people. About DevRev DevRev puts customer support tickets, product backlogs and engineering work on one shared knowledge graph, with AI agents that answer customers and ro..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "razorpay",
+      "company": "Razorpay",
+      "founder": "Harshil Mathur",
+      "verified_source_urls": [
+        "https://razorpay.com",
+        "https://www.ycombinator.com/companies/razorpay",
+        "https://razorpay.com/about",
+        "https://www.peakxv.com/companies/razorpay"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "http_ok_partial_match"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.ycombinator.com/companies/razorpay"
+          ],
+          "http_ok_urls": [
+            "https://www.ycombinator.com/companies/razorpay"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Harshil Mathur",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.ycombinator.com/companies/razorpay",
+          "evidence_excerpt": "..., India Primary Partner: Brad Flora Founders Harshil Mathur Founder/CEO Harshil Mathur Founder/CEO Shashank Kuma..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://www.ycombinator.com/companies/razorpay",
+            "https://www.peakxv.com/companies/razorpay"
+          ],
+          "http_ok_urls": [
+            "https://www.ycombinator.com/companies/razorpay",
+            "https://www.peakxv.com/companies/razorpay"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "series f"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.ycombinator.com/companies/razorpay",
+          "evidence_excerpt": "[city @ ycombinator.com] ...al Engineers bangalore 6+ years Apply Now › Senior Infrastructure Engineer Bengaluru 6+ years Apply Now › Senior/Principal Engineer/Manager, Frontend Engineeri... | [stage @ ycombinator.com] ...Series A, B, C, D, E and F funding. The last financing round of Series F led the company’s valuation to $7.5 Billion signaling one of the...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://www.ycombinator.com/companies/razorpay",
+              "excerpt": "...al Engineers bangalore 6+ years Apply Now › Senior Infrastructure Engineer Bengaluru 6+ years Apply Now › Senior/Principal Engineer/Manager, Frontend Engineeri..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series f",
+              "url": "https://www.ycombinator.com/companies/razorpay",
+              "excerpt": "...Series A, B, C, D, E and F funding. The last financing round of Series F led the company’s valuation to $7.5 Billion signaling one of the..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.ycombinator.com/companies/razorpay",
+            "https://razorpay.com"
+          ],
+          "http_ok_urls": [
+            "https://www.ycombinator.com/companies/razorpay",
+            "https://razorpay.com"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "startups",
+            "full-stack",
+            "banking",
+            "fintech",
+            "payments"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.ycombinator.com/companies/razorpay",
+          "evidence_excerpt": "...urces Startup School Newsletter Requests for Startups For Investors Verify Founders Hacker News Bookface SAFE Find a Co-Founder Events Startup Jobs Log in Apply Home › Companies › Razorpay Razorpay India's only full-stack financial solutions company for businesses. Winter 2015 Active Banking as a Service Fintech Payments India Company Jobs 3 News https://razorpay.com India's only full-stack financial solutions company for businesses...."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://razorpay.com/about",
+            "https://www.ycombinator.com/companies/razorpay"
+          ],
+          "http_ok_urls": [
+            "https://razorpay.com/about",
+            "https://www.ycombinator.com/companies/razorpay"
+          ],
+          "status": "http_ok_partial_match",
+          "matched_tokens": [
+            "checkout",
+            "payments."
+          ],
+          "missing_components": [
+            "need_3_hook_tokens_in_280ch_window"
+          ],
+          "evidence_url": "https://razorpay.com/about",
+          "evidence_excerpt": "...f payments and offer your customers the best checkout experience. Quick onboarding Access to entire product suite API access 24x7 support Sign Up Now A comprehensive payments suite in India designed to help businesses seamlessly accept, process, and disburse payments. It gives you access to all payment modes inc..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 3/4 fields (founder+role co-located; 2026-12-07)"
+    }
+  ]
+}

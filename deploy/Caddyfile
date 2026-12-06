@@ -1,0 +1,4 @@
+vatsal-reachmap.13-205-173-135.sslip.io {
+	encode gzip
+	reverse_proxy 127.0.0.1:7860
+}

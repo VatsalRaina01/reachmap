@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    background-color: #fafbfd;
+    color: #0f172a;
+  }
+}
+
+.aura-backdrop {
+  background: radial-gradient(
+      900px 500px at 15% 15%,
+      rgba(165, 198, 255, 0.42) 0%,
+      rgba(220, 232, 250, 0.18) 45%,
+      transparent 75%
+    ),
+    radial-gradient(
+      850px 520px at 88% 82%,
+      rgba(251, 210, 185, 0.44) 0%,
+      rgba(246, 229, 216, 0.18) 50%,
+      transparent 78%
+    ),
+    #fafbfd;
+}
+
+.mapped-underline {
+  text-decoration: underline;
+  text-decoration-color: #2563eb;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  background-color: rgba(219, 234, 254, 0.45);
+  border-radius: 3px;
+  padding: 0 2px;
+}

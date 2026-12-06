@@ -1,0 +1,3560 @@
+[
+  {
+    "id": "sarvam-ai",
+    "company": "Sarvam AI",
+    "domain": "sarvam.ai",
+    "website": "https://www.sarvam.ai",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru",
+      "Chennai"
+    ],
+    "remote_friendly": false,
+    "stage": "Series B",
+    "sector": "Foundation Models & Indic AI",
+    "one_liner": "Full-stack generative AI platform building sovereign foundation models, voice agents, and Indic language infrastructure for India.",
+    "why_work_here": "Rare chance in India to work on pre-training, multilingual speech/LLM inference, and population-scale AI deployments.",
+    "tech_stack": [
+      "Python",
+      "PyTorch",
+      "LLMs",
+      "Voice AI",
+      "Multilingual NLP",
+      "Distributed Training",
+      "FastAPI",
+      "Kubernetes"
+    ],
+    "domain_tags": [
+      "AI Infrastructure",
+      "Indic AI",
+      "Multilingual",
+      "Voice Agents",
+      "Research"
+    ],
+    "recent_hook": "Scaling sovereign Indian foundation models and voice-first enterprise AI agents across Indic languages.",
+    "source_notes": "Public founder bios, AI4Bharat heritage, and company site (sarvam.ai)",
+    "founder": {
+      "name": "Pratyush Kumar",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Vivek Raghavan"
+      ],
+      "education": "B.Tech Electrical Engineering, IIT Bombay; Ph.D. Computer Engineering, ETH Zurich",
+      "university_short": "IIT Bombay / ETH Zurich",
+      "past_companies": [
+        "Microsoft Research India",
+        "IBM Research",
+        "AI4Bharat",
+        "IIT Madras"
+      ],
+      "bio": "Researcher and builder behind AI4Bharat and One Fourth Labs before co-founding Sarvam AI to build India-first foundation models.",
+      "interests": [
+        "Multilingual AI",
+        "AI for India",
+        "Vernacular Voice",
+        "Open Research",
+        "Systems"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "p***@sarvam.ai",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Sarvam AI",
+          "period": "2023 - Present",
+          "location": "Bengaluru"
+        },
+        {
+          "title": "Co-Founder",
+          "org": "AI4Bharat & One Fourth Labs",
+          "period": "2019 - 2023",
+          "location": "Chennai"
+        },
+        {
+          "title": "Principal Researcher",
+          "org": "Microsoft Research India",
+          "period": "2018 - 2023",
+          "location": "Bengaluru"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.sarvam.ai",
+      "https://en.wikipedia.org/wiki/Sarvam_AI",
+      "https://www.sarvam.ai/about-us",
+      "https://www.peakxv.com/companies/sarvam-ai"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/Sarvam_AI",
+        "https://www.peakxv.com/companies/sarvam-ai"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/Sarvam_AI",
+        "https://www.peakxv.com/companies/sarvam-ai"
+      ],
+      "product_and_stack": [
+        "https://www.sarvam.ai",
+        "https://www.sarvam.ai/about-us"
+      ],
+      "recent_hook": [
+        "https://www.sarvam.ai",
+        "https://www.sarvam.ai/about-us"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "composio",
+    "company": "Composio",
+    "domain": "composio.dev",
+    "website": "https://composio.dev",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": true,
+    "stage": "Series A",
+    "sector": "AI Agents & Developer Tools",
+    "one_liner": "Developer infrastructure and tool-calling platform giving AI agents authenticated, reliable integrations across 250+ apps.",
+    "why_work_here": "Core infrastructure for agentic tool use, OAuth/auth sandboxing, and evals used globally by AI engineers.",
+    "tech_stack": [
+      "Python",
+      "TypeScript",
+      "AI Agents",
+      "Tool Calling",
+      "LangChain",
+      "LangGraph",
+      "REST APIs",
+      "MCP",
+      "Docker"
+    ],
+    "domain_tags": [
+      "AI Agents",
+      "DevTools",
+      "Open Source",
+      "SDKs",
+      "Automation"
+    ],
+    "recent_hook": "Building agentic developer-tools, function-calling integrations, and managed MCP server endpoints for AI agents.",
+    "source_notes": "Company site (composio.dev) and public YC/startup announcements",
+    "founder": {
+      "name": "Soham Ganatra",
+      "role": "Co-Founder",
+      "co_founders": [
+        "Karan Vaidya"
+      ],
+      "education": "B.Tech, IIT Bombay",
+      "university_short": "IIT Bombay",
+      "past_companies": [
+        "Developer Tooling & Enterprise SaaS"
+      ],
+      "bio": "IIT Bombay alumnus building developer-first integration infrastructure so autonomous AI agents work reliably with real tools.",
+      "interests": [
+        "Agentic Systems",
+        "Developer Experience",
+        "Open Source",
+        "APIs"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "s***@composio.dev",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder",
+          "org": "Composio",
+          "period": "2023 - Present",
+          "location": "Bengaluru / SF"
+        },
+        {
+          "title": "Software & Product Builder",
+          "org": "Enterprise SaaS & DevTools",
+          "period": "Prior",
+          "location": "India"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://composio.dev",
+      "https://github.com/ComposioHQ/composio",
+      "https://docs.composio.dev",
+      "https://www.elevationcapital.com/portfolio/composio",
+      "https://lsip.com/company/composio/",
+      "https://startupmap.in/startups/composio",
+      "https://composio.dev/blog"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://www.elevationcapital.com/portfolio/composio",
+        "https://lsip.com/company/composio/"
+      ],
+      "stage_and_location": [
+        "https://lsip.com/company/composio/",
+        "https://www.elevationcapital.com/portfolio/composio",
+        "https://composio.dev",
+        "https://startupmap.in/startups/composio"
+      ],
+      "product_and_stack": [
+        "https://github.com/ComposioHQ/composio",
+        "https://docs.composio.dev"
+      ],
+      "recent_hook": [
+        "https://github.com/ComposioHQ/composio",
+        "https://docs.composio.dev",
+        "https://composio.dev/blog"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "truefoundry",
+    "company": "TrueFoundry",
+    "domain": "truefoundry.com",
+    "website": "https://www.truefoundry.com",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": true,
+    "stage": "Series A",
+    "sector": "AI Infrastructure & LLMOps",
+    "one_liner": "Enterprise AI gateway and ML deployment platform helping teams ship LLMs, RAG pipelines, and microservices securely on any cloud.",
+    "why_work_here": "Deep systems and ML infrastructure engineering led by ex-Meta ML and IIT Kharagpur/UC Berkeley founders.",
+    "tech_stack": [
+      "Python",
+      "FastAPI",
+      "Docker",
+      "Kubernetes",
+      "PyTorch",
+      "LLM Gateway",
+      "RAG",
+      "PostgreSQL"
+    ],
+    "domain_tags": [
+      "LLMOps",
+      "Cloud Infrastructure",
+      "ML Deployment",
+      "Enterprise AI"
+    ],
+    "recent_hook": "Scaling enterprise AI Gateway with unified guardrails, latency routing, and VPC model deployments.",
+    "source_notes": "Company site (truefoundry.com) and public founder profiles",
+    "founder": {
+      "name": "Nikunj Bajaj",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Abhishek Choudhary",
+        "Anuraag Gutgutia"
+      ],
+      "education": "B.Tech Instrumentation, IIT Kharagpur; MS Computer Science, UC Berkeley",
+      "university_short": "IIT Kharagpur / UC Berkeley",
+      "past_companies": [
+        "Meta (Facebook)",
+        "Reflektion"
+      ],
+      "bio": "Former Meta ML Tech Lead working on conversational AI and on-device ML before building TrueFoundry's cloud-agnostic ML/LLM platform.",
+      "interests": [
+        "ML Infrastructure",
+        "AI Gateways",
+        "Distributed Systems",
+        "Developer Tools"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "n***@truefoundry.com",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "TrueFoundry",
+          "period": "2021 - Present",
+          "location": "Bengaluru / SF"
+        },
+        {
+          "title": "ML Tech Lead",
+          "org": "Meta",
+          "period": "Prior",
+          "location": "Menlo Park"
+        },
+        {
+          "title": "ML Engineer",
+          "org": "Reflektion",
+          "period": "Prior",
+          "location": "San Mateo"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.truefoundry.com",
+      "https://en.wikipedia.org/wiki/TrueFoundry",
+      "https://www.truefoundry.com/about",
+      "https://www.truefoundry.com/blog/creativity-ai-systems-and-truefoundry-with-nikunj-bajaj",
+      "https://entrackr.com/news/peak-xv-backed-truefoundry-secures-19-mn-in-series-a-funding-8697254",
+      "https://startupmap.in/startups/truefoundry"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/TrueFoundry",
+        "https://www.truefoundry.com/about",
+        "https://www.truefoundry.com/blog/creativity-ai-systems-and-truefoundry-with-nikunj-bajaj"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/TrueFoundry",
+        "https://entrackr.com/news/peak-xv-backed-truefoundry-secures-19-mn-in-series-a-funding-8697254",
+        "https://startupmap.in/startups/truefoundry"
+      ],
+      "product_and_stack": [
+        "https://www.truefoundry.com",
+        "https://en.wikipedia.org/wiki/TrueFoundry"
+      ],
+      "recent_hook": [
+        "https://www.truefoundry.com",
+        "https://www.truefoundry.com/about"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "portkey",
+    "company": "Portkey",
+    "domain": "portkey.ai",
+    "website": "https://portkey.ai",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": true,
+    "stage": "Series A",
+    "sector": "AI Infrastructure & LLMOps",
+    "one_liner": "Full-stack AI gateway, observability, prompt management, and guardrails control plane for production LLM apps.",
+    "why_work_here": "Fast-shipping Bengaluru AI infra team solving real production problems: fallback routing, PII guardrails, and trace observability.",
+    "tech_stack": [
+      "TypeScript",
+      "Node.js",
+      "Python",
+      "LLM Gateway",
+      "Guardrails",
+      "Observability",
+      "REST APIs",
+      "Redis"
+    ],
+    "domain_tags": [
+      "LLMOps",
+      "AI Reliability",
+      "Guardrails",
+      "Open Source",
+      "DevTools"
+    ],
+    "recent_hook": "Merging enterprise AI gateway 2.0 into open-source across 2,300+ LLM models (alongside Palo Alto Networks Prisma AIRS acquisition announcement).",
+    "source_notes": "Company site (portkey.ai) and public Series A coverage",
+    "founder": {
+      "name": "Rohit Agarwal",
+      "role": "Co-Founder",
+      "co_founders": [
+        "Ayush Garg"
+      ],
+      "education": "Engineering Graduate, India",
+      "university_short": "India Engineering",
+      "past_companies": [
+        "Pepper Content"
+      ],
+      "bio": "Experienced LLM reliability pain points firsthand scaling AI products at Pepper Content, then co-founded Portkey to standardize AI gateways.",
+      "interests": [
+        "AI Reliability",
+        "Guardrails",
+        "Latency Optimization",
+        "Open Source"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "r***@portkey.ai",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder",
+          "org": "Portkey",
+          "period": "2023 - Present",
+          "location": "Bengaluru"
+        },
+        {
+          "title": "Product & Tech Leadership",
+          "org": "Pepper Content",
+          "period": "Prior",
+          "location": "India"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://portkey.ai",
+      "https://github.com/Portkey-AI/gateway",
+      "https://indianstartupnews.com/news/palo-alto-networks-to-acquire-bengaluru-based-portkey-to-boost-ai-security-for-autonomous-agents-11785227"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://github.com/Portkey-AI/gateway",
+        "https://indianstartupnews.com/news/palo-alto-networks-to-acquire-bengaluru-based-portkey-to-boost-ai-security-for-autonomous-agents-11785227"
+      ],
+      "stage_and_location": [
+        "https://portkey.ai",
+        "https://github.com/Portkey-AI/gateway",
+        "https://indianstartupnews.com/news/palo-alto-networks-to-acquire-bengaluru-based-portkey-to-boost-ai-security-for-autonomous-agents-11785227"
+      ],
+      "product_and_stack": [
+        "https://github.com/Portkey-AI/gateway",
+        "https://portkey.ai"
+      ],
+      "recent_hook": [
+        "https://github.com/Portkey-AI/gateway",
+        "https://portkey.ai",
+        "https://indianstartupnews.com/news/palo-alto-networks-to-acquire-bengaluru-based-portkey-to-boost-ai-security-for-autonomous-agents-11785227"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "maxim-ai",
+    "company": "Maxim AI",
+    "domain": "getmaxim.ai",
+    "website": "https://www.getmaxim.ai",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": true,
+    "stage": "Seed",
+    "sector": "AI Evaluation & Observability",
+    "one_liner": "End-to-end simulation, evaluation, and observability platform for shipping reliable multi-agent and RAG applications.",
+    "why_work_here": "Small, intense Seed team led by ex-Google/Postman builders tackling the exact LLM-as-judge and agent eval problem.",
+    "tech_stack": [
+      "Python",
+      "TypeScript",
+      "Go",
+      "React.js",
+      "LLM Evals",
+      "LLM-as-Judge",
+      "AI Gateway",
+      "AI Agents",
+      "RAG",
+      "PostgreSQL"
+    ],
+    "domain_tags": [
+      "AI Evaluation",
+      "AI Agents",
+      "Observability",
+      "DevTools",
+      "Early-Stage"
+    ],
+    "recent_hook": "Building multi-agent eval/observability pipelines alongside the open-source Bifrost AI/MCP Gateway.",
+    "source_notes": "Official site (getmaxim.ai), Elevation Capital portfolio profile, Vaibhavi Gangwar engineering blog post, and maximhq/bifrost GitHub repo",
+    "founder": {
+      "name": "Vaibhavi Gangwar",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Akshay Deo"
+      ],
+      "education": "B.Tech, IIT Delhi; MBA, Wharton School",
+      "university_short": "IIT Delhi / Wharton",
+      "past_companies": [
+        "Google",
+        "Milaap",
+        "GE Global Research"
+      ],
+      "bio": "Worked on Google Assistant NLP and developer platforms before co-founding Maxim AI alongside ex-Postman engineering leader Akshay Deo.",
+      "interests": [
+        "LLM Evaluation",
+        "Agent Simulation",
+        "Developer Platforms",
+        "NLP"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "v***@getmaxim.ai",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Maxim AI",
+          "period": "2024 - Present",
+          "location": "Bengaluru / Mountain View"
+        },
+        {
+          "title": "Product Manager (Assistant NLP)",
+          "org": "Google",
+          "period": "Prior",
+          "location": "US / India"
+        },
+        {
+          "title": "Senior PM",
+          "org": "Milaap",
+          "period": "Prior",
+          "location": "Bengaluru"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.getmaxim.ai",
+      "https://www.elevationcapital.com/portfolio/maxim",
+      "https://github.com/maximhq/bifrost",
+      "https://www.getmaxim.ai/blog/beyond-the-sdk-why-ai-teams-love-http-endpoint-based-evals/",
+      "https://www.getmaxim.ai/blog",
+      "https://startupmap.in/startups/maxim-ai"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://www.elevationcapital.com/portfolio/maxim",
+        "https://www.getmaxim.ai/blog/beyond-the-sdk-why-ai-teams-love-http-endpoint-based-evals/"
+      ],
+      "stage_and_location": [
+        "https://www.elevationcapital.com/portfolio/maxim",
+        "https://startupmap.in/startups/maxim-ai"
+      ],
+      "product_and_stack": [
+        "https://www.getmaxim.ai",
+        "https://github.com/maximhq/bifrost",
+        "https://www.getmaxim.ai/blog"
+      ],
+      "recent_hook": [
+        "https://www.getmaxim.ai",
+        "https://github.com/maximhq/bifrost",
+        "https://www.getmaxim.ai/blog/beyond-the-sdk-why-ai-teams-love-http-endpoint-based-evals/"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "raga-ai",
+    "company": "RagaAI",
+    "domain": "raga.ai",
+    "website": "https://raga.ai",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": true,
+    "stage": "Seed",
+    "sector": "AI Testing & Safety",
+    "one_liner": "Automated AI testing, agent debugging, and safety evaluation platform that catches hallucinations, data drift, and failure modes.",
+    "why_work_here": "Direct overlap for engineers interested in agentic failure analysis, automated regression suites, and multimodal AI QA.",
+    "tech_stack": [
+      "Python",
+      "PyTorch",
+      "FastAPI",
+      "React.js",
+      "LLM Evals",
+      "AI Agents",
+      "RAG",
+      "Docker"
+    ],
+    "domain_tags": [
+      "AI Testing",
+      "AI Safety",
+      "Agent Reliability",
+      "Evaluation",
+      "Seed"
+    ],
+    "recent_hook": "Launched RagaAI Catalyst for tracing multi-agent execution graphs and catching tool-call regressions.",
+    "source_notes": "Company site (raga.ai) and public seed round coverage",
+    "founder": {
+      "name": "Gaurav Agarwal",
+      "role": "Founder & CEO",
+      "co_founders": [],
+      "education": "B.Tech, IIT Kanpur; MBA, UT Austin McCombs",
+      "university_short": "IIT Kanpur",
+      "past_companies": [
+        "NVIDIA",
+        "Ola Electric",
+        "Texas Instruments"
+      ],
+      "bio": "Built deep-learning perception and AI safety systems at NVIDIA and Ola Electric before founding RagaAI to automate AI reliability.",
+      "interests": [
+        "AI Safety",
+        "Agent Tracing",
+        "Computer Vision",
+        "Model Evaluation"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "g***@raga.ai",
+      "experience_timeline": [
+        {
+          "title": "Founder & CEO",
+          "org": "RagaAI",
+          "period": "2022 - Present",
+          "location": "Bengaluru / SF"
+        },
+        {
+          "title": "AI / ML Leadership",
+          "org": "Ola Electric",
+          "period": "Prior",
+          "location": "Bengaluru"
+        },
+        {
+          "title": "Deep Learning Engineering",
+          "org": "NVIDIA",
+          "period": "Prior",
+          "location": "Bengaluru"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://raga.ai",
+      "https://github.com/raga-ai-hub/RagaAI-Catalyst",
+      "https://www.piventures.in/portfolio/raga-ai",
+      "https://raga.ai/about"
+    ],
+    "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://www.piventures.in/portfolio/raga-ai"
+      ],
+      "product_and_stack": [
+        "https://github.com/raga-ai-hub/RagaAI-Catalyst",
+        "https://raga.ai"
+      ],
+      "recent_hook": [
+        "https://github.com/raga-ai-hub/RagaAI-Catalyst"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "signoz",
+    "company": "SigNoz",
+    "domain": "signoz.io",
+    "website": "https://signoz.io",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": true,
+    "stage": "Seed",
+    "sector": "Open-Source Observability",
+    "one_liner": "Open-source, OpenTelemetry-native APM, logs, traces, and metrics platform built as a modern alternative to Datadog.",
+    "why_work_here": "Thriving open-source engineering culture in India building high-performance telemetry ingestion and React dashboards.",
+    "tech_stack": [
+      "Go",
+      "React.js",
+      "TypeScript",
+      "ClickHouse",
+      "OpenTelemetry",
+      "Docker",
+      "Kubernetes",
+      "CI/CD"
+    ],
+    "domain_tags": [
+      "Open Source",
+      "Observability",
+      "DevTools",
+      "Distributed Systems",
+      "Early-Stage"
+    ],
+    "recent_hook": "Rapidly growing open-source OpenTelemetry community with high-volume trace/log correlation on ClickHouse.",
+    "source_notes": "Company site (signoz.io) and public YC/Seed announcements",
+    "founder": {
+      "name": "Pranay Prateek",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Ankit Nayan"
+      ],
+      "education": "Dual Degree (B.Tech + M.Tech), IIT Madras; MBA, IIM Ahmedabad",
+      "university_short": "IIT Madras / IIM Ahmedabad",
+      "past_companies": [
+        "Microsoft",
+        "DocsApp (MediBuddy)",
+        "TapDiscover"
+      ],
+      "bio": "Ex-Microsoft PM and IIT Madras alumnus who co-founded SigNoz with distributed-systems engineer Ankit Nayan.",
+      "interests": [
+        "Open Source",
+        "Developer Tools",
+        "Observability",
+        "Product Engineering"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "p***@signoz.io",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "SigNoz",
+          "period": "2020 - Present",
+          "location": "Bengaluru / SF"
+        },
+        {
+          "title": "Lead Product Manager",
+          "org": "DocsApp / MediBuddy",
+          "period": "Prior",
+          "location": "Bengaluru"
+        },
+        {
+          "title": "Product Manager",
+          "org": "Microsoft",
+          "period": "Prior",
+          "location": "India"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://signoz.io",
+      "https://github.com/SigNoz/signoz",
+      "https://www.ycombinator.com/companies/signoz",
+      "https://signoz.io/blog/genesis-of-signoz/",
+      "https://signoz.io/blog/why-are-we-building-signoz/",
+      "https://signoz.io/blog/signoz-funding/",
+      "https://startupmap.in/startups/signoz"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://www.ycombinator.com/companies/signoz",
+        "https://signoz.io/blog/genesis-of-signoz/",
+        "https://signoz.io/blog/signoz-funding/"
+      ],
+      "stage_and_location": [
+        "https://signoz.io/blog/genesis-of-signoz/",
+        "https://www.ycombinator.com/companies/signoz",
+        "https://startupmap.in/startups/signoz"
+      ],
+      "product_and_stack": [
+        "https://github.com/SigNoz/signoz",
+        "https://signoz.io"
+      ],
+      "recent_hook": [
+        "https://github.com/SigNoz/signoz",
+        "https://signoz.io",
+        "https://signoz.io/blog/signoz-funding/"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "appsmith",
+    "company": "Appsmith",
+    "domain": "appsmith.com",
+    "website": "https://www.appsmith.com",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": true,
+    "stage": "Series B",
+    "sector": "Open-Source Developer Tools",
+    "one_liner": "Open-source low-code platform enabling engineering teams to build custom internal dashboards, admin panels, and AI workflows.",
+    "why_work_here": "Remote-friendly Bengaluru engineering powerhouse with deep open-source DNA and strong full-stack craft.",
+    "tech_stack": [
+      "React.js",
+      "TypeScript",
+      "Java",
+      "REST APIs",
+      "PostgreSQL",
+      "Docker",
+      "GitHub Actions",
+      "AI Workflows"
+    ],
+    "domain_tags": [
+      "Open Source",
+      "Full-Stack",
+      "DevTools",
+      "Internal Tools",
+      "Remote"
+    ],
+    "recent_hook": "Launched developer-first Appsmith Workflows automation alongside open-source internal tool builder and Git sync.",
+    "source_notes": "Company site (appsmith.com) and public founder profiles",
+    "founder": {
+      "name": "Abhishek Nayak",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Arpit Mohan",
+        "Nikhil Nandagopal"
+      ],
+      "education": "M.Sc., BITS Pilani",
+      "university_short": "BITS Pilani",
+      "past_companies": [
+        "Bicycle AI (YC W17)",
+        "Ezetap",
+        "GharPay",
+        "Accel EIR"
+      ],
+      "bio": "Serial founder (GharPay, Bicycle AI) who built Appsmith from Bengaluru into one of India's flagship open-source developer companies.",
+      "interests": [
+        "Open Source",
+        "Developer Productivity",
+        "Full-Stack Craft",
+        "Remote Teams"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "a***@appsmith.com",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Appsmith",
+          "period": "2019 - Present",
+          "location": "Bengaluru"
+        },
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Bicycle AI (YC W17)",
+          "period": "2016 - 2018",
+          "location": "San Francisco"
+        },
+        {
+          "title": "Director of Product",
+          "org": "Ezetap",
+          "period": "2013 - 2016",
+          "location": "Bengaluru"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.appsmith.com",
+      "https://github.com/appsmithorg/appsmith",
+      "https://www.appsmith.com/about",
+      "https://www.appsmith.com/team",
+      "https://words.sandhillroad.io/2022/10/29/shipping-open-source-low-code-internal-tools-with-appsmith-founder-abhishek-nayak/",
+      "https://www.appsmith.com/blog/series-b-funding"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://www.appsmith.com/about",
+        "https://github.com/appsmithorg/appsmith",
+        "https://www.appsmith.com/team",
+        "https://words.sandhillroad.io/2022/10/29/shipping-open-source-low-code-internal-tools-with-appsmith-founder-abhishek-nayak/"
+      ],
+      "stage_and_location": [
+        "https://www.appsmith.com/about",
+        "https://words.sandhillroad.io/2022/10/29/shipping-open-source-low-code-internal-tools-with-appsmith-founder-abhishek-nayak/",
+        "https://www.appsmith.com/blog/series-b-funding"
+      ],
+      "product_and_stack": [
+        "https://github.com/appsmithorg/appsmith",
+        "https://www.appsmith.com"
+      ],
+      "recent_hook": [
+        "https://www.appsmith.com",
+        "https://github.com/appsmithorg/appsmith",
+        "https://www.appsmith.com/blog/series-b-funding",
+        "https://words.sandhillroad.io/2022/10/29/shipping-open-source-low-code-internal-tools-with-appsmith-founder-abhishek-nayak/"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "smallest-ai",
+    "company": "Smallest.ai",
+    "domain": "smallest.ai",
+    "website": "https://smallest.ai",
+    "hq_city": "Pune",
+    "india_hubs": [
+      "Pune",
+      "Bengaluru"
+    ],
+    "remote_friendly": true,
+    "stage": "Series A",
+    "sector": "Voice AI & Speech Models",
+    "one_liner": "Ultra-low-latency text-to-speech and enterprise voice AI agents built on proprietary compact speech models.",
+    "why_work_here": "Focused on shaving milliseconds off real-time speech inference and streaming conversational pipelines.",
+    "tech_stack": [
+      "Python",
+      "PyTorch",
+      "FastAPI",
+      "Voice AI",
+      "Streaming APIs",
+      "WebSockets",
+      "Docker",
+      "C++"
+    ],
+    "domain_tags": [
+      "Voice AI",
+      "Model Optimization",
+      "Low Latency",
+      "Inference",
+      "AI"
+    ],
+    "recent_hook": "Announced $13M Series A and Voice 4.0 conversational architecture uniting real-time STT, LLM, and speech-to-speech TTS.",
+    "source_notes": "Company site (smallest.ai) and public funding announcements",
+    "founder": {
+      "name": "Sudarshan Kamath",
+      "role": "Founder & CEO",
+      "co_founders": [
+        "Akshat Mandloi"
+      ],
+      "education": "B.Tech Mechanical Engineering, IIT Guwahati",
+      "university_short": "IIT Guwahati",
+      "past_companies": [
+        "Bosch",
+        "Samsung Electronics",
+        "Vakilsearch",
+        "Toppr"
+      ],
+      "bio": "Former Bosch Lead Data Scientist and Samsung CV Research Engineer building ultra-compact, low-latency voice foundation models.",
+      "interests": [
+        "Voice Synthesis",
+        "Inference Latency",
+        "Deep Learning",
+        "Edge Efficiency"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "s***@smallest.ai",
+      "experience_timeline": [
+        {
+          "title": "Founder & CEO",
+          "org": "Smallest.ai",
+          "period": "2023 - Present",
+          "location": "India / SF"
+        },
+        {
+          "title": "Lead Data Scientist",
+          "org": "Bosch",
+          "period": "Prior",
+          "location": "India"
+        },
+        {
+          "title": "CV Research Engineer",
+          "org": "Samsung Electronics",
+          "period": "Prior",
+          "location": "India"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://smallest.ai",
+      "https://smallest.ai/about",
+      "https://github.com/smallest-inc",
+      "https://smallest.ai/blog/series-a-funding-13m-next-generation-voice-ai",
+      "https://startupmap.in/startups/smallest-ai"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://smallest.ai/about",
+        "https://smallest.ai/blog/series-a-funding-13m-next-generation-voice-ai"
+      ],
+      "stage_and_location": [
+        "https://smallest.ai/about",
+        "https://smallest.ai",
+        "https://startupmap.in/startups/smallest-ai",
+        "https://smallest.ai/blog/series-a-funding-13m-next-generation-voice-ai"
+      ],
+      "product_and_stack": [
+        "https://smallest.ai",
+        "https://github.com/smallest-inc"
+      ],
+      "recent_hook": [
+        "https://smallest.ai",
+        "https://smallest.ai/about",
+        "https://smallest.ai/blog/series-a-funding-13m-next-generation-voice-ai"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "limechat",
+    "company": "LimeChat",
+    "domain": "limechat.ai",
+    "website": "https://www.limechat.ai",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": false,
+    "stage": "Seed",
+    "sector": "Conversational AI & Commerce",
+    "one_liner": "Level-3 conversational AI shopping and support agents powering WhatsApp and web workflows for D2C brands in India.",
+    "why_work_here": "High-ownership Seed-stage Bengaluru team shipping multi-turn LLM agents directly into live Indian D2C commerce.",
+    "tech_stack": [
+      "Python",
+      "FastAPI",
+      "React.js",
+      "LLMs",
+      "RAG",
+      "PostgreSQL",
+      "REST APIs",
+      "Docker"
+    ],
+    "domain_tags": [
+      "Consumer AI",
+      "Conversational Agents",
+      "D2C Commerce",
+      "Early-Stage"
+    ],
+    "recent_hook": "Scaling autonomous WhatsApp commerce agents handling end-to-end recommendations and order support.",
+    "source_notes": "Company site (limechat.ai) and public founder profiles",
+    "founder": {
+      "name": "Aniket Bajpai",
+      "role": "Co-Founder",
+      "co_founders": [
+        "Nikhil Gupta"
+      ],
+      "education": "B.Tech CSE, IIT Delhi (Research visits at MIT & USC)",
+      "university_short": "IIT Delhi",
+      "past_companies": [
+        "Konscience"
+      ],
+      "bio": "IIT Delhi CS graduate with research exposure at MIT and USC building agentic conversational commerce for Indian brands.",
+      "interests": [
+        "Conversational AI",
+        "NLP",
+        "D2C Tech",
+        "Applied Agents"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "a***@limechat.ai",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder",
+          "org": "LimeChat",
+          "period": "2020 - Present",
+          "location": "Bengaluru"
+        },
+        {
+          "title": "Research Visitor",
+          "org": "MIT / USC",
+          "period": "Prior",
+          "location": "US"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.limechat.ai",
+      "https://www.limechat.ai/about",
+      "https://www.stellarisvp.com/portfolio/limechat/",
+      "https://www.livemint.com/companies/start-ups/limechat-raises-seed-funding-led-by-pi-ventures-stellaris-11618316361949.html"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://www.stellarisvp.com/portfolio/limechat/",
+        "https://www.limechat.ai/about"
+      ],
+      "stage_and_location": [
+        "https://www.stellarisvp.com/portfolio/limechat/",
+        "https://www.livemint.com/companies/start-ups/limechat-raises-seed-funding-led-by-pi-ventures-stellaris-11618316361949.html"
+      ],
+      "product_and_stack": [
+        "https://www.limechat.ai",
+        "https://www.stellarisvp.com/portfolio/limechat/"
+      ],
+      "recent_hook": [
+        "https://www.limechat.ai",
+        "https://www.limechat.ai/about"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "sprinto",
+    "company": "Sprinto",
+    "domain": "sprinto.com",
+    "website": "https://sprinto.com",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": true,
+    "stage": "Series B",
+    "sector": "Security & Compliance SaaS",
+    "one_liner": "Automated security compliance platform helping cloud companies achieve SOC 2, ISO 27001, and GDPR readiness continuously.",
+    "why_work_here": "Proven repeat founders building clean automated API checks, policy engines, and high-reliability B2B SaaS.",
+    "tech_stack": [
+      "Node.js",
+      "TypeScript",
+      "React.js",
+      "Python",
+      "PostgreSQL",
+      "REST APIs",
+      "AWS",
+      "Docker"
+    ],
+    "domain_tags": [
+      "B2B SaaS",
+      "Security Automation",
+      "Cloud Compliance",
+      "Integrations"
+    ],
+    "recent_hook": "Automating continuous security posture checks and AI-assisted vendor risk workflows for SaaS teams.",
+    "source_notes": "Company site (sprinto.com) and Accel/Elevation Series B releases",
+    "founder": {
+      "name": "Girish Redekar",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Raghuveer Kancherla"
+      ],
+      "education": "Dual Degree (B.Tech + M.Tech), IIT Madras",
+      "university_short": "IIT Madras",
+      "past_companies": [
+        "Recruiterbox (Co-Founder, acquired)",
+        "ZS Associates",
+        "HSBC"
+      ],
+      "bio": "Repeat founder who bootstrapped and sold Recruiterbox before building Sprinto to automate SaaS security compliance.",
+      "interests": [
+        "B2B SaaS",
+        "Workflow Automation",
+        "Security",
+        "API Integrations"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "g***@sprinto.com",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Sprinto",
+          "period": "2020 - Present",
+          "location": "Bengaluru / SF"
+        },
+        {
+          "title": "Co-Founder",
+          "org": "Recruiterbox",
+          "period": "2011 - 2018",
+          "location": "Bengaluru"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.elevationcapital.com/investment/sprinto/",
+      "https://startupmap.in/startups/sprinto"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://www.elevationcapital.com/investment/sprinto/",
+        "https://startupmap.in/startups/sprinto"
+      ],
+      "stage_and_location": [
+        "https://www.elevationcapital.com/investment/sprinto/",
+        "https://startupmap.in/startups/sprinto"
+      ],
+      "product_and_stack": [
+        "https://www.elevationcapital.com/investment/sprinto/"
+      ],
+      "recent_hook": [
+        "https://www.elevationcapital.com/investment/sprinto/"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "last9",
+    "company": "Last9",
+    "domain": "last9.io",
+    "website": "https://last9.io",
+    "hq_city": "Pune",
+    "india_hubs": [
+      "Pune",
+      "Bengaluru"
+    ],
+    "remote_friendly": true,
+    "stage": "Series A",
+    "sector": "Observability & Reliability",
+    "one_liner": "High-cardinality telemetry and reliability platform built for large-scale distributed systems and AI workloads.",
+    "why_work_here": "Deep systems-engineering DNA solving streaming cardinality explosion and latency telemetry.",
+    "tech_stack": [
+      "Go",
+      "Python",
+      "OpenTelemetry",
+      "PostgreSQL",
+      "ClickHouse",
+      "Docker",
+      "Linux",
+      "Distributed Systems"
+    ],
+    "domain_tags": [
+      "Systems Engineering",
+      "Observability",
+      "Telemetry",
+      "Reliability"
+    ],
+    "recent_hook": "Streaming high-cardinality metrics and OpenTelemetry pipelines with predictable cloud storage costs.",
+    "source_notes": "Company site (last9.io) and Peak XV Surge profile",
+    "founder": {
+      "name": "Nishant Modak",
+      "role": "Founder & CEO",
+      "co_founders": [
+        "Piyush Verma"
+      ],
+      "education": "B.E., Pune Institute of Computer Technology (PICT)",
+      "university_short": "PICT Pune",
+      "past_companies": [
+        "Trusting Social",
+        "IBM",
+        "Persistent Systems"
+      ],
+      "bio": "Systems-focused founder who led engineering at Trusting Social before building Last9 for high-scale telemetry and SRE teams.",
+      "interests": [
+        "Distributed Systems",
+        "Telemetry",
+        "Latency Engineering",
+        "Linux"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "n***@last9.io",
+      "experience_timeline": [
+        {
+          "title": "Founder & CEO",
+          "org": "Last9",
+          "period": "2020 - Present",
+          "location": "Pune / Sunnyvale"
+        },
+        {
+          "title": "Director of Engineering",
+          "org": "Trusting Social",
+          "period": "Prior",
+          "location": "India"
+        },
+        {
+          "title": "Senior System Engineer",
+          "org": "IBM",
+          "period": "Prior",
+          "location": "India"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://last9.io",
+      "https://last9.io/about",
+      "https://last9.io/about-us"
+    ],
+    "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://last9.io/about"
+      ],
+      "product_and_stack": [
+        "https://last9.io/about",
+        "https://last9.io"
+      ],
+      "recent_hook": [
+        "https://last9.io"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "atlan",
+    "company": "Atlan",
+    "domain": "atlan.com",
+    "website": "https://atlan.com",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru",
+      "Mumbai"
+    ],
+    "remote_friendly": true,
+    "stage": "Series C",
+    "sector": "Data & AI Context Infrastructure",
+    "one_liner": "Active metadata and data governance control plane serving as the context layer for enterprise data teams and AI agents.",
+    "why_work_here": "Global-first culture started in India (by SocialCops founders) combining React UX craft with deep metadata pipelines.",
+    "tech_stack": [
+      "Python",
+      "Go",
+      "React.js",
+      "TypeScript",
+      "PostgreSQL",
+      "Kafka",
+      "Docker",
+      "LLMs"
+    ],
+    "domain_tags": [
+      "Data Engineering",
+      "AI Context",
+      "Enterprise SaaS",
+      "Remote"
+    ],
+    "recent_hook": "Positioning active metadata graphs as the trusted semantic context layer for enterprise AI agents.",
+    "source_notes": "Company site (atlan.com) and Series C announcements",
+    "founder": {
+      "name": "Prukalpa Sankar",
+      "role": "Co-Founder & Co-CEO",
+      "co_founders": [
+        "Varun Banka"
+      ],
+      "education": "B.E., Nanyang Technological University (NTU), Singapore",
+      "university_short": "NTU Singapore",
+      "past_companies": [
+        "SocialCops",
+        "Goldman Sachs",
+        "ExxonMobil"
+      ],
+      "bio": "Built India's National Data Platform at SocialCops before spinning out Atlan into a global metadata and AI context leader.",
+      "interests": [
+        "Data Systems",
+        "AI Context",
+        "Remote Culture",
+        "Civic Data"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "p***@atlan.com",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & Co-CEO",
+          "org": "Atlan",
+          "period": "2018 - Present",
+          "location": "Global / India"
+        },
+        {
+          "title": "Co-Founder",
+          "org": "SocialCops",
+          "period": "2013 - 2018",
+          "location": "New Delhi"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://atlan.com",
+      "https://atlan.com/about",
+      "https://atlan.com/about-us",
+      "https://www.peakxv.com/companies/atlan"
+    ],
+    "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://www.peakxv.com/companies/atlan"
+      ],
+      "product_and_stack": [
+        "https://atlan.com"
+      ],
+      "recent_hook": [
+        "https://atlan.com"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "hasura",
+    "company": "Hasura",
+    "domain": "hasura.io",
+    "website": "https://hasura.io",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": true,
+    "stage": "Series C",
+    "sector": "Data Access & AI Query Engines",
+    "one_liner": "Instant GraphQL/API data access engine and PromptQL platform for connecting AI agents accurately to enterprise databases.",
+    "why_work_here": "Legendary Bengaluru developer-tools engineering team working on compilers, Postgres optimization, and deterministic AI query plans.",
+    "tech_stack": [
+      "Haskell",
+      "Rust",
+      "TypeScript",
+      "Python",
+      "PostgreSQL",
+      "GraphQL",
+      "Docker",
+      "AI Agents"
+    ],
+    "domain_tags": [
+      "DevTools",
+      "Databases",
+      "Open Source",
+      "PromptQL",
+      "Compilers"
+    ],
+    "recent_hook": "Pioneering PromptQL to execute accurate natural-language queries over complex relational schemas without hallucinations.",
+    "source_notes": "Official Hasura site (hasura.io redirects to promptql.io for PromptQL) and GitHub graphql-engine repo",
+    "founder": {
+      "name": "Tanmai Gopal",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Rajoshi Ghosh"
+      ],
+      "education": "B.Tech, IIT Madras",
+      "university_short": "IIT Madras",
+      "past_companies": [
+        "34 Cross",
+        "iMAD"
+      ],
+      "bio": "IIT Madras graduate and open-source creator behind Hasura GraphQL Engine and PromptQL.",
+      "interests": [
+        "Databases",
+        "Open Source",
+        "Query Planning",
+        "AI Reliability"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "t***@hasura.io",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Hasura",
+          "period": "2017 - Present",
+          "location": "Bengaluru / SF"
+        },
+        {
+          "title": "Founder",
+          "org": "34 Cross",
+          "period": "Prior",
+          "location": "Chennai"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://hasura.io",
+      "https://github.com/hasura/graphql-engine"
+    ],
+    "last_verified": "Automated HTML screening: 1/1 fields (founder unmapped; 2026-12-07)",
+    "field_sources": {
+      "product_and_stack": [
+        "https://github.com/hasura/graphql-engine"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "product_and_stack": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "convin",
+    "company": "Convin",
+    "domain": "convin.ai",
+    "website": "https://convin.ai",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": false,
+    "stage": "Series A",
+    "sector": "Conversation Intelligence & Voicebots",
+    "one_liner": "AI conversation intelligence and automated voicebot/chatbot platform built by IIT Delhi alumni for enterprise sales and CX.",
+    "why_work_here": "Strong Bengaluru Python/backend and speech-AI team processing millions of real-world Indian enterprise conversations.",
+    "tech_stack": [
+      "Python",
+      "FastAPI",
+      "Django",
+      "PostgreSQL",
+      "Docker",
+      "LLMs",
+      "Speech AI",
+      "REST APIs"
+    ],
+    "domain_tags": [
+      "Conversational AI",
+      "Backend",
+      "Voicebots",
+      "Enterprise SaaS"
+    ],
+    "recent_hook": "Scaling AI phonebots and automated QA pipelines across Indian fintech, edtech, and healthcare enterprises.",
+    "source_notes": "Company site (convin.ai) and Series A announcements",
+    "founder": {
+      "name": "Ashish Santhalia",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Bharat Patidar",
+        "Atul Shree",
+        "Durgesh Choudhary"
+      ],
+      "education": "IIT Delhi",
+      "university_short": "IIT Delhi",
+      "past_companies": [
+        "BYJU'S",
+        "LimeTray"
+      ],
+      "bio": "IIT Delhi alumnus and former PM who co-founded Convin in Bengaluru to bring AI coaching and automation to contact centers.",
+      "interests": [
+        "Speech Analytics",
+        "Backend Systems",
+        "Sales Tech",
+        "Applied AI"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "a***@convin.ai",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Convin",
+          "period": "2021 - Present",
+          "location": "Bengaluru"
+        },
+        {
+          "title": "Product Manager",
+          "org": "BYJU'S",
+          "period": "Prior",
+          "location": "Bengaluru"
+        },
+        {
+          "title": "Product",
+          "org": "LimeTray",
+          "period": "Prior",
+          "location": "Delhi NCR"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://convin.ai",
+      "https://convin.ai/about-us",
+      "https://kalaari.com/portfolio/convin"
+    ],
+    "last_verified": "Automated HTML screening: 3/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://kalaari.com/portfolio/convin"
+      ],
+      "stage_and_location": [
+        "https://convin.ai/about-us",
+        "https://kalaari.com/portfolio/convin"
+      ],
+      "product_and_stack": [
+        "https://convin.ai/about-us",
+        "https://kalaari.com/portfolio/convin"
+      ],
+      "recent_hook": [
+        "https://convin.ai/about-us"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "http_ok_partial_match"
+    }
+  },
+  {
+    "id": "observe-ai",
+    "company": "Observe.AI",
+    "domain": "observe.ai",
+    "website": "https://www.observe.ai",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": false,
+    "stage": "Series C",
+    "sector": "Agentic CX & Speech AI",
+    "one_liner": "Agentic contact center AI platform combining domain-tuned LLMs, ASR, and automated customer workflows.",
+    "why_work_here": "Large-scale ASR + LLM evaluation engineering hub in Bengaluru led by ex-Twitter India engineer Swapnil Jain.",
+    "tech_stack": [
+      "Python",
+      "PyTorch",
+      "FastAPI",
+      "React.js",
+      "LLMs",
+      "NLP",
+      "Docker",
+      "Microservices"
+    ],
+    "domain_tags": [
+      "Voice AI",
+      "NLP",
+      "Agentic CX",
+      "Enterprise AI"
+    ],
+    "recent_hook": "Deploying real-time agentic voice copilots and automated quality-scoring models for enterprise contact centers.",
+    "source_notes": "Company site (observe.ai) and public founder profiles",
+    "founder": {
+      "name": "Swapnil Jain",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Akash Singh",
+        "Sharath Keshava Narayana",
+        "Jithendra Vepa"
+      ],
+      "education": "B.Tech Computer Science, IIT Delhi",
+      "university_short": "IIT Delhi",
+      "past_companies": [
+        "Twitter (first India engineer)",
+        "Google (Intern)"
+      ],
+      "bio": "IIT Delhi CS grad and Twitter's first engineer in India before co-founding Observe.AI.",
+      "interests": [
+        "Speech Recognition",
+        "Enterprise AI",
+        "Distributed Backend",
+        "Product Scale"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "s***@observe.ai",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Observe.AI",
+          "period": "2017 - Present",
+          "location": "SF / Bengaluru"
+        },
+        {
+          "title": "Software Engineer",
+          "org": "Twitter",
+          "period": "Prior",
+          "location": "Bengaluru / SF"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.observe.ai",
+      "https://www.ycombinator.com/companies/observe-ai",
+      "https://www.observe.ai/about-us"
+    ],
+    "last_verified": "Automated HTML screening: 3/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://www.ycombinator.com/companies/observe-ai"
+      ],
+      "stage_and_location": [
+        "https://www.ycombinator.com/companies/observe-ai"
+      ],
+      "product_and_stack": [
+        "https://www.ycombinator.com/companies/observe-ai",
+        "https://www.observe.ai/about-us"
+      ],
+      "recent_hook": [
+        "https://www.observe.ai/about-us",
+        "https://www.ycombinator.com/companies/observe-ai"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "http_ok_partial_match",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "murf-ai",
+    "company": "Murf AI",
+    "domain": "murf.ai",
+    "website": "https://murf.ai",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": true,
+    "stage": "Series A",
+    "sector": "Generative Voice & Audio AI",
+    "one_liner": "Studio-grade AI voice synthesis and dubbing platform used by product teams, educators, and global enterprises.",
+    "why_work_here": "IIT Kharagpur founding team combining deep audio synthesis research with slick browser-based creator UX.",
+    "tech_stack": [
+      "Python",
+      "PyTorch",
+      "React.js",
+      "Audio AI",
+      "FastAPI",
+      "Docker",
+      "REST APIs"
+    ],
+    "domain_tags": [
+      "Generative AI",
+      "Voice Synthesis",
+      "Creator Tools",
+      "API Platform"
+    ],
+    "recent_hook": "Expanding multilingual AI dubbing and developer text-to-speech APIs with fine-grained prosody control.",
+    "source_notes": "Company site (murf.ai) and public founder profiles",
+    "founder": {
+      "name": "Ankur Edkie",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Divyanshu Pandey",
+        "Sneha Roy"
+      ],
+      "education": "IIT Kharagpur",
+      "university_short": "IIT Kharagpur",
+      "past_companies": [
+        "Goldman Sachs",
+        "Sabre Holdings"
+      ],
+      "bio": "Former VP of AI & Blockchain Technology at Goldman Sachs who co-founded Murf AI with fellow IIT Kharagpur alumni.",
+      "interests": [
+        "Speech Synthesis",
+        "Creator UX",
+        "Multilingual Dubbing",
+        "Deep Learning"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "a***@murf.ai",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Murf AI",
+          "period": "2020 - Present",
+          "location": "Bengaluru / Utah"
+        },
+        {
+          "title": "VP - AI & Blockchain Tech",
+          "org": "Goldman Sachs",
+          "period": "Prior",
+          "location": "Bengaluru"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://murf.ai",
+      "https://murf.ai/about",
+      "https://murf.ai/about-us"
+    ],
+    "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://murf.ai/about"
+      ],
+      "product_and_stack": [
+        "https://murf.ai",
+        "https://murf.ai/about"
+      ],
+      "recent_hook": [
+        "https://murf.ai"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "hoppscotch",
+    "company": "Hoppscotch",
+    "domain": "hoppscotch.io",
+    "website": "https://hoppscotch.io",
+    "hq_city": "Thrissur",
+    "india_hubs": [
+      "Thrissur",
+      "Remote India"
+    ],
+    "remote_friendly": true,
+    "stage": "Seed",
+    "sector": "Open-Source API Tooling",
+    "one_liner": "Open-source, blazing-fast API development ecosystem and lightweight browser/desktop alternative to Postman.",
+    "why_work_here": "One of India's most loved open-source dev tools (~65k+ GitHub stars) built with extreme attention to UI speed and DX.",
+    "tech_stack": [
+      "TypeScript",
+      "Vue",
+      "React.js",
+      "Rust",
+      "REST APIs",
+      "GraphQL",
+      "Docker",
+      "Open Source"
+    ],
+    "domain_tags": [
+      "Open Source",
+      "DevTools",
+      "API Testing",
+      "Remote",
+      "Early-Stage"
+    ],
+    "recent_hook": "Shipping self-hosted enterprise workspaces, CLI test runners, and desktop agent support completely open-source.",
+    "source_notes": "GitHub (hoppscotch/hoppscotch) and company site (hoppscotch.io)",
+    "founder": {
+      "name": "Liyas Thomas",
+      "role": "Founder & CEO",
+      "co_founders": [
+        "Andrew Bastin"
+      ],
+      "education": "Computer Science & Engineering, India",
+      "university_short": "CSE India",
+      "past_companies": [
+        "Frontend & Developer Tools Engineering"
+      ],
+      "bio": "Started Hoppscotch (formerly Postwoman) out of Kerala as a lightweight open-source API client that went viral globally.",
+      "interests": [
+        "Open Source",
+        "API Developer Tools",
+        "Frontend Performance",
+        "Self-Hosted Software"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "l***@hoppscotch.io",
+      "experience_timeline": [
+        {
+          "title": "Founder & CEO",
+          "org": "Hoppscotch",
+          "period": "2019 - Present",
+          "location": "Kerala / Remote"
+        },
+        {
+          "title": "Frontend & Software Engineer",
+          "org": "Early-Stage Tech Teams",
+          "period": "Prior",
+          "location": "India"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://hoppscotch.io",
+      "https://github.com/hoppscotch/hoppscotch",
+      "https://hoppscotch.io/about",
+      "https://dev.to/liyasthomas"
+    ],
+    "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://dev.to/liyasthomas"
+      ],
+      "product_and_stack": [
+        "https://github.com/hoppscotch/hoppscotch"
+      ],
+      "recent_hook": [
+        "https://github.com/hoppscotch/hoppscotch"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "100ms",
+    "company": "100ms",
+    "domain": "100ms.live",
+    "website": "https://www.100ms.live",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": true,
+    "stage": "Series A",
+    "sector": "Real-Time Video & Voice Infra",
+    "one_liner": "Developer-first SDKs and cloud infrastructure for embedding live video, audio rooms, and AI voice/video agents in apps.",
+    "why_work_here": "Built by ex-Hotstar & Meta live-streaming engineers tackling WebRTC latency and real-time multimodal AI streams.",
+    "tech_stack": [
+      "Go",
+      "Python",
+      "TypeScript",
+      "React.js",
+      "Flutter",
+      "WebRTC",
+      "REST APIs",
+      "Docker"
+    ],
+    "domain_tags": [
+      "Video Infrastructure",
+      "DevTools",
+      "Mobile SDKs",
+      "Real-Time"
+    ],
+    "recent_hook": "Powering real-time WebRTC video/audio pipelines for interactive apps and multimodal AI agents.",
+    "source_notes": "Company site (100ms.live) and public engineering blogs",
+    "founder": {
+      "name": "Kshitij Gupta",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Aniket Behera",
+        "Sarvesh Dwivedi"
+      ],
+      "education": "Engineering, India",
+      "university_short": "India Engineering",
+      "past_companies": [
+        "Disney+ Hotstar",
+        "Meta (Facebook)"
+      ],
+      "bio": "Previously built live video at Disney+ Hotstar and Meta before co-founding 100ms to abstract WebRTC complexity for developers.",
+      "interests": [
+        "Live Video",
+        "Developer SDKs",
+        "Low-Latency Streaming",
+        "Mobile"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "k***@100ms.live",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "100ms",
+          "period": "2020 - Present",
+          "location": "Bengaluru / SF"
+        },
+        {
+          "title": "Engineering Leadership",
+          "org": "Disney+ Hotstar",
+          "period": "Prior",
+          "location": "Bengaluru"
+        },
+        {
+          "title": "Software Engineer",
+          "org": "Meta",
+          "period": "Prior",
+          "location": "US"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.100ms.live",
+      "https://www.100ms.live/about"
+    ],
+    "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://www.100ms.live/about"
+      ],
+      "product_and_stack": [
+        "https://www.100ms.live/about",
+        "https://www.100ms.live"
+      ],
+      "recent_hook": [
+        "https://www.100ms.live"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "emergent",
+    "company": "Emergent",
+    "domain": "emergent.sh",
+    "website": "https://emergent.sh",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": false,
+    "stage": "Series C",
+    "sector": "Agentic Software Development",
+    "one_liner": "Autonomous AI software engineering platform letting users build, test, and deploy full-stack web apps through agentic workflows.",
+    "why_work_here": "One of India's fastest-growing agentic coding companies tackling multi-agent code generation, sandboxes, and verification.",
+    "tech_stack": [
+      "Python",
+      "TypeScript",
+      "React.js",
+      "FastAPI",
+      "Docker",
+      "AI Agents",
+      "Sandboxes",
+      "LLMs"
+    ],
+    "domain_tags": [
+      "AI Coding Agents",
+      "Full-Stack",
+      "Sandboxes",
+      "Agentic AI"
+    ],
+    "recent_hook": "Scaling autonomous coding agents that plan, build, verify, and ship full-stack production apps.",
+    "source_notes": "Company site (emergent.sh) and YC / venture announcements",
+    "founder": {
+      "name": "Mukund Jha",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Madhav Jha"
+      ],
+      "education": "B.Tech, MNNIT Allahabad; MS, Columbia University",
+      "university_short": "MNNIT / Columbia",
+      "past_companies": [
+        "Dunzo (Co-Founder & CTO)",
+        "Google"
+      ],
+      "bio": "Former Google engineer and Dunzo Co-Founder/CTO now building autonomous full-stack AI coding agents out of Bengaluru.",
+      "interests": [
+        "Autonomous Coding",
+        "Multi-Agent Systems",
+        "Full-Stack Infra",
+        "Developer Tools"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "m***@emergent.sh",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Emergent",
+          "period": "2024 - Present",
+          "location": "Bengaluru"
+        },
+        {
+          "title": "Co-Founder & CTO",
+          "org": "Dunzo",
+          "period": "2015 - 2023",
+          "location": "Bengaluru"
+        },
+        {
+          "title": "Software Engineer",
+          "org": "Google",
+          "period": "Prior",
+          "location": "US"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://emergent.sh",
+      "https://www.ycombinator.com/companies/emergent",
+      "https://emergent.sh/about-us"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://www.ycombinator.com/companies/emergent"
+      ],
+      "stage_and_location": [
+        "https://www.ycombinator.com/companies/emergent"
+      ],
+      "product_and_stack": [
+        "https://emergent.sh",
+        "https://www.ycombinator.com/companies/emergent"
+      ],
+      "recent_hook": [
+        "https://www.ycombinator.com/companies/emergent",
+        "https://emergent.sh"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "gushwork",
+    "company": "Gushwork",
+    "domain": "gushwork.ai",
+    "website": "https://www.gushwork.ai",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": true,
+    "stage": "Seed",
+    "sector": "AI Agents for B2B Growth",
+    "one_liner": "Autonomous AI marketing and search-visibility agents helping B2B companies capture leads across AI search engines.",
+    "why_work_here": "Early-stage Bengaluru team shipping applied multi-agent workflows, web crawlers, and retrieval pipelines.",
+    "tech_stack": [
+      "Python",
+      "FastAPI",
+      "React.js",
+      "Playwright",
+      "RAG",
+      "AI Agents",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "domain_tags": [
+      "AI Agents",
+      "Web Crawling",
+      "B2B Automation",
+      "Early-Stage"
+    ],
+    "recent_hook": "Building automated AI-search visibility and multi-step content/lead execution agents.",
+    "source_notes": "Company site (gushwork.ai) and Lightspeed/B Capital announcements",
+    "founder": {
+      "name": "Nayrhit Bhattacharya",
+      "role": "Co-Founder",
+      "co_founders": [
+        "Adithya Venkatesh"
+      ],
+      "education": "IIT Kharagpur; MBA, Chicago Booth",
+      "university_short": "IIT Kharagpur / Booth",
+      "past_companies": [
+        "Prodigal",
+        "Chiratae Ventures",
+        "American Express"
+      ],
+      "bio": "IIT Kharagpur alumnus with product and fintech experience at American Express and Prodigal before building Gushwork.",
+      "interests": [
+        "Applied AI Agents",
+        "B2B Workflows",
+        "Search & Retrieval",
+        "Growth Automation"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "n***@gushwork.ai",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder",
+          "org": "Gushwork",
+          "period": "2023 - Present",
+          "location": "Bengaluru"
+        },
+        {
+          "title": "Product / Strategy",
+          "org": "Prodigal",
+          "period": "Prior",
+          "location": "US / India"
+        },
+        {
+          "title": "Analyst / Associate",
+          "org": "American Express",
+          "period": "Prior",
+          "location": "India"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.gushwork.ai",
+      "https://lsip.com/company/gushwork/",
+      "https://www.gushwork.ai/blog",
+      "https://www.gushwork.ai/about-us"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://lsip.com/company/gushwork/",
+        "https://www.gushwork.ai/blog"
+      ],
+      "stage_and_location": [
+        "https://lsip.com/company/gushwork/",
+        "https://www.gushwork.ai"
+      ],
+      "product_and_stack": [
+        "https://www.gushwork.ai"
+      ],
+      "recent_hook": [
+        "https://www.gushwork.ai"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "nurix-ai",
+    "company": "NuPlay AI (formerly Nurix AI)",
+    "domain": "nuplay.ai",
+    "website": "https://www.nuplay.ai",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": false,
+    "stage": "Seed",
+    "sector": "Enterprise AI & Voice Agents",
+    "one_liner": "Custom enterprise AI and human-like voice agents designed to automate complex sales, support, and ops workflows.",
+    "why_work_here": "Early engineering team backed by seasoned Bengaluru company builder Mukesh Bansal (Myntra, Cult.fit).",
+    "tech_stack": [
+      "Python",
+      "FastAPI",
+      "LLMs",
+      "Voice AI",
+      "AI Agents",
+      "RAG",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "domain_tags": [
+      "Enterprise AI",
+      "Voice Agents",
+      "Workflow Automation",
+      "Early-Stage"
+    ],
+    "recent_hook": "Rebranded from Nurix AI to NuPlay AI (Aug 2026), scaling enterprise voice/chat AI agents and Verloop.io integration.",
+    "source_notes": "Official NuPlay AI site (nuplay.ai; former nurix.ai redirects to nuplay.ai), Gartner 2026 recognition release, and Mukesh Bansal Wikipedia profile",
+    "founder": {
+      "name": "Mukesh Bansal",
+      "role": "Founder & CEO",
+      "co_founders": [],
+      "education": "B.Tech CSE, IIT Kanpur",
+      "university_short": "IIT Kanpur",
+      "past_companies": [
+        "Myntra (Co-Founder)",
+        "Cure.fit / Cult.fit (Co-Founder)",
+        "Flipkart",
+        "Tata Digital"
+      ],
+      "bio": "IIT Kanpur CS alumnus and founder of Myntra and Cult.fit, now building enterprise AI agents at Nurix AI.",
+      "interests": [
+        "Consumer & Enterprise AI",
+        "Voice Workflows",
+        "0-to-1 Product Building"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "m***@nurix.ai",
+      "experience_timeline": [
+        {
+          "title": "Founder & CEO",
+          "org": "Nurix AI",
+          "period": "2024 - Present",
+          "location": "Bengaluru"
+        },
+        {
+          "title": "Co-Founder",
+          "org": "Cure.fit (Cult.fit)",
+          "period": "2016 - 2023",
+          "location": "Bengaluru"
+        },
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Myntra",
+          "period": "2007 - 2016",
+          "location": "Bengaluru"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.nuplay.ai",
+      "https://www.nuplay.ai/recognitions/gartner-names-nuplay-ai-in-its-2026-emerging-tech-impact-radar-india",
+      "https://en.wikipedia.org/wiki/Mukesh_Bansal"
+    ],
+    "last_verified": "Automated HTML screening: 2/4 fields (founder name only (role token missing nearby); 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/Mukesh_Bansal"
+      ],
+      "stage_and_location": [
+        "https://www.nuplay.ai"
+      ],
+      "product_and_stack": [
+        "https://www.nuplay.ai",
+        "https://www.nuplay.ai/recognitions/gartner-names-nuplay-ai-in-its-2026-emerging-tech-impact-radar-india"
+      ],
+      "recent_hook": [
+        "https://www.nuplay.ai/recognitions/gartner-names-nuplay-ai-in-its-2026-emerging-tech-impact-radar-india"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "http_ok_partial_match",
+      "stage_and_location": "http_ok_token_not_found",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "neysa",
+    "company": "Neysa",
+    "domain": "neysa.ai",
+    "website": "https://neysa.ai",
+    "hq_city": "Mumbai",
+    "india_hubs": [
+      "Mumbai",
+      "Bengaluru"
+    ],
+    "remote_friendly": false,
+    "stage": "Seed",
+    "sector": "AI Cloud & GPU Infrastructure",
+    "one_liner": "Sovereign AI acceleration cloud providing managed GPU clusters, inference stacks, and observability for AI teams in India.",
+    "why_work_here": "Rare chance to build core AI cloud orchestration, inference serving, and GPU infra from Mumbai.",
+    "tech_stack": [
+      "Python",
+      "Kubernetes",
+      "Docker",
+      "Linux",
+      "PyTorch",
+      "Inference Serving",
+      "FastAPI",
+      "Networking"
+    ],
+    "domain_tags": [
+      "AI Cloud",
+      "GPU Infrastructure",
+      "Linux",
+      "Systems"
+    ],
+    "recent_hook": "Deploying India-hosted GPU acceleration clouds and managed inference pipelines for enterprise AI.",
+    "source_notes": "Company site (neysa.ai) and public founder bios",
+    "founder": {
+      "name": "Sharad Sanghi",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Anindya Das"
+      ],
+      "education": "B.Tech Electrical Engineering, IIT Bombay; MS, Columbia University",
+      "university_short": "IIT Bombay / Columbia",
+      "past_companies": [
+        "Netmagic Solutions (Founder, acquired by NTT)",
+        "NTT Ltd.",
+        "AT&T Bell Labs"
+      ],
+      "bio": "Founded Netmagic (acquired by NTT) and previously worked at AT&T Bell Labs before launching Neysa for AI cloud infrastructure.",
+      "interests": [
+        "Cloud Infrastructure",
+        "GPU Clusters",
+        "Systems Reliability",
+        "AI Hosting"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "s***@neysa.ai",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Neysa",
+          "period": "2023 - Present",
+          "location": "Mumbai"
+        },
+        {
+          "title": "CEO Global Data Centers (India)",
+          "org": "NTT Ltd.",
+          "period": "2012 - 2023",
+          "location": "Mumbai"
+        },
+        {
+          "title": "Founder & CEO",
+          "org": "Netmagic Solutions",
+          "period": "1998 - 2012",
+          "location": "Mumbai"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://neysa.ai",
+      "https://neysa.ai/about",
+      "https://neysa.ai/about-us"
+    ],
+    "last_verified": "URL reachability checked 2026-12-07 (claims unmapped)",
+    "field_sources": {},
+    "last_checked": "2026-12-07",
+    "field_checks": {}
+  },
+  {
+    "id": "setu",
+    "company": "Setu",
+    "domain": "setu.co",
+    "website": "https://setu.co",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": false,
+    "stage": "Growth",
+    "sector": "FinTech & API Infrastructure",
+    "one_liner": "API infrastructure powering India Stack integrations—UPI payments, Account Aggregator, BBPS, and financial data pipes.",
+    "why_work_here": "Clean developer-first fintech API engineering in Bengaluru with deep ties to Aadhaar/India Stack builders.",
+    "tech_stack": [
+      "Go",
+      "Python",
+      "PostgreSQL",
+      "REST APIs",
+      "Docker",
+      "Microservices",
+      "Security",
+      "React.js"
+    ],
+    "domain_tags": [
+      "FinTech",
+      "API Infrastructure",
+      "India Stack",
+      "Backend"
+    ],
+    "recent_hook": "Expanding Account Aggregator consent pipes and developer-first banking APIs across India.",
+    "source_notes": "Company site (setu.co) and founder public bios",
+    "founder": {
+      "name": "Sahil Kini",
+      "role": "Co-Founder",
+      "co_founders": [
+        "Nikhil Kumar"
+      ],
+      "education": "B.Tech, IIT Madras",
+      "university_short": "IIT Madras",
+      "past_companies": [
+        "iSPIRT",
+        "UIDAI (Aadhaar)",
+        "Ezetap",
+        "McKinsey"
+      ],
+      "bio": "IIT Madras graduate and iSPIRT/UIDAI India Stack evangelist who built Setu to make financial APIs effortless for developers.",
+      "interests": [
+        "FinTech APIs",
+        "India Stack",
+        "Developer Experience",
+        "Payments"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "s***@setu.co",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder",
+          "org": "Setu",
+          "period": "2018 - Present",
+          "location": "Bengaluru"
+        },
+        {
+          "title": "Product Manager",
+          "org": "Ezetap",
+          "period": "Prior",
+          "location": "Bengaluru"
+        },
+        {
+          "title": "India Stack Evangelist",
+          "org": "iSPIRT / UIDAI",
+          "period": "Prior",
+          "location": "Bengaluru"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://setu.co",
+      "https://setu.co/about",
+      "https://setu.co/team",
+      "https://lsip.com/company/setu/"
+    ],
+    "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://lsip.com/company/setu/"
+      ],
+      "product_and_stack": [
+        "https://setu.co/about"
+      ],
+      "recent_hook": [
+        "https://setu.co/about"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "ultrahuman",
+    "company": "Ultrahuman",
+    "domain": "ultrahuman.com",
+    "website": "https://www.ultrahuman.com",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": false,
+    "stage": "Series C",
+    "sector": "HealthTech & Wearable AI",
+    "one_liner": "Metabolic health wearable and biomarker intelligence platform (Ring AIR + continuous glucose & recovery analytics).",
+    "why_work_here": "Rare Bengaluru consumer hardware + mobile + AI biomarker engineering company competing globally.",
+    "tech_stack": [
+      "Kotlin",
+      "Android",
+      "Python",
+      "ML",
+      "Time-Series",
+      "Offline-First Mobile",
+      "FastAPI",
+      "PostgreSQL"
+    ],
+    "domain_tags": [
+      "HealthTech",
+      "Mobile",
+      "Wearables",
+      "Consumer AI",
+      "Hardware+Software"
+    ],
+    "recent_hook": "Shipping Ring AIR firmware, offline-first mobile sync, and personalized sleep/recovery AI insights.",
+    "source_notes": "Company site (ultrahuman.com) and founder public bios",
+    "founder": {
+      "name": "Mohit Kumar",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Vatsal Singhal"
+      ],
+      "education": "B.Tech Computer Science, PES University, Bengaluru",
+      "university_short": "PES University Bengaluru",
+      "past_companies": [
+        "Zomato",
+        "Runnr (Co-Founder)",
+        "Ola",
+        "Flipkart"
+      ],
+      "bio": "Bengaluru CS graduate who founded Runnr (acquired by Zomato) before building Ultrahuman into a global wearable health company.",
+      "interests": [
+        "HealthTech",
+        "Mobile Systems",
+        "Biomarker AI",
+        "Consumer Hardware"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "m***@ultrahuman.com",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Ultrahuman",
+          "period": "2019 - Present",
+          "location": "Bengaluru"
+        },
+        {
+          "title": "COO / Food Delivery Head",
+          "org": "Zomato",
+          "period": "2017 - 2019",
+          "location": "Gurugram"
+        },
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Runnr (Roadrunnr)",
+          "period": "2015 - 2017",
+          "location": "Bengaluru"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.ultrahuman.com",
+      "https://en.wikipedia.org/wiki/Ultrahuman"
+    ],
+    "last_verified": "Automated HTML screening: 3/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/Ultrahuman"
+      ],
+      "stage_and_location": [
+        "https://www.ultrahuman.com",
+        "https://en.wikipedia.org/wiki/Ultrahuman"
+      ],
+      "product_and_stack": [
+        "https://www.ultrahuman.com",
+        "https://en.wikipedia.org/wiki/Ultrahuman"
+      ],
+      "recent_hook": [
+        "https://www.ultrahuman.com",
+        "https://en.wikipedia.org/wiki/Ultrahuman"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "http_ok_partial_match",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "plum",
+    "company": "Plum",
+    "domain": "plumhq.com",
+    "website": "https://www.plumhq.com",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": true,
+    "stage": "Series B",
+    "sector": "InsurTech & Health Benefits",
+    "one_liner": "Modern employee health insurance and telehealth platform automating claims and preventive care for Indian startups.",
+    "why_work_here": "Strong product-engineering culture in Bengaluru automating fragmented health/insurance workflows with clean UX.",
+    "tech_stack": [
+      "TypeScript",
+      "React.js",
+      "Node.js",
+      "Python",
+      "PostgreSQL",
+      "REST APIs",
+      "LLMs"
+    ],
+    "domain_tags": [
+      "HealthTech",
+      "InsurTech",
+      "B2B2C",
+      "Workflow Automation"
+    ],
+    "recent_hook": "Automating real-time health claims parsing and AI-guided care navigation for modern Indian teams.",
+    "source_notes": "Company site (plumhq.com) and IIT Kanpur/Stanford alumni bios",
+    "founder": {
+      "name": "Abhishek Poddar",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Saurabh Arora"
+      ],
+      "education": "B.Tech, IIT Kanpur; MBA, Stanford GSB",
+      "university_short": "IIT Kanpur / Stanford",
+      "past_companies": [
+        "Google",
+        "HyperTrack",
+        "McKinsey"
+      ],
+      "bio": "Ex-Google PM and HyperTrack CPO who co-founded Plum in Bengaluru to fix corporate health insurance in India.",
+      "interests": [
+        "HealthTech",
+        "Consumer UX",
+        "Automation",
+        "Product Craft"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "a***@plumhq.com",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Plum",
+          "period": "2019 - Present",
+          "location": "Bengaluru"
+        },
+        {
+          "title": "Chief Product Officer",
+          "org": "HyperTrack",
+          "period": "Prior",
+          "location": "SF / Bengaluru"
+        },
+        {
+          "title": "Product Manager",
+          "org": "Google",
+          "period": "Prior",
+          "location": "US / India"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.plumhq.com",
+      "https://www.plumhq.com/about",
+      "https://www.plumhq.com/team"
+    ],
+    "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://www.plumhq.com/about"
+      ],
+      "product_and_stack": [
+        "https://www.plumhq.com",
+        "https://www.plumhq.com/about"
+      ],
+      "recent_hook": [
+        "https://www.plumhq.com"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "scapia",
+    "company": "Scapia",
+    "domain": "scapia.cards",
+    "website": "https://www.scapia.cards",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": false,
+    "stage": "Series C",
+    "sector": "Consumer FinTech & Travel",
+    "one_liner": "Travel-focused co-branded credit card and mobile rewards platform offering zero-forex spend and instant travel booking.",
+    "why_work_here": "High-polish consumer mobile & fintech systems team in Bengaluru built by ex-Flipkart SVP Anil Goteti.",
+    "tech_stack": [
+      "Kotlin",
+      "Flutter",
+      "Python",
+      "Java",
+      "PostgreSQL",
+      "Microservices",
+      "REST APIs"
+    ],
+    "domain_tags": [
+      "FinTech",
+      "Consumer Mobile",
+      "Payments",
+      "Bengaluru"
+    ],
+    "recent_hook": "Scaling mobile-first travel fintech cards and real-time rewards orchestration across India.",
+    "source_notes": "Company site (scapia.cards) and public founder profiles",
+    "founder": {
+      "name": "Anil Goteti",
+      "role": "Founder & CEO",
+      "co_founders": [],
+      "education": "B.Tech, IIT Madras; MS, UIUC; MBA, Kellogg",
+      "university_short": "IIT Madras / UIUC",
+      "past_companies": [
+        "Flipkart (SVP)",
+        "Protonn",
+        "McKinsey"
+      ],
+      "bio": "Former Flipkart Senior Vice President who launched Scapia to reimagine travel fintech and mobile rewards.",
+      "interests": [
+        "Consumer FinTech",
+        "Mobile Craft",
+        "Payments",
+        "Travel"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "a***@scapia.cards",
+      "experience_timeline": [
+        {
+          "title": "Founder & CEO",
+          "org": "Scapia",
+          "period": "2022 - Present",
+          "location": "Bengaluru"
+        },
+        {
+          "title": "Co-Founder",
+          "org": "Protonn",
+          "period": "2021 - 2022",
+          "location": "Bengaluru"
+        },
+        {
+          "title": "Senior Vice President",
+          "org": "Flipkart",
+          "period": "Prior",
+          "location": "Bengaluru"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.peakxv.com/companies/scapia",
+      "https://www.elevationcapital.com/investment/scapia",
+      "https://startupmap.in/startups/scapia"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://www.peakxv.com/companies/scapia",
+        "https://www.elevationcapital.com/investment/scapia"
+      ],
+      "stage_and_location": [
+        "https://www.peakxv.com/companies/scapia",
+        "https://startupmap.in/startups/scapia"
+      ],
+      "product_and_stack": [
+        "https://www.peakxv.com/companies/scapia",
+        "https://www.elevationcapital.com/investment/scapia"
+      ],
+      "recent_hook": [
+        "https://www.peakxv.com/companies/scapia"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "jar",
+    "company": "Jar",
+    "domain": "myjar.app",
+    "website": "https://www.myjar.app",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": false,
+    "stage": "Series B",
+    "sector": "Consumer FinTech",
+    "one_liner": "Automated daily micro-savings app helping millions of first-time savers across Bharat invest spare change digitally.",
+    "why_work_here": "Deep vernacular & consumer-fintech scale in Bengaluru solving trust, UPI automation, and Bharat mobile UX.",
+    "tech_stack": [
+      "Kotlin",
+      "Android",
+      "Python",
+      "Java",
+      "PostgreSQL",
+      "UPI APIs",
+      "Multilingual"
+    ],
+    "domain_tags": [
+      "FinTech",
+      "Bharat / Vernacular",
+      "Mobile",
+      "Consumer"
+    ],
+    "recent_hook": "Scaling automated UPI micro-savings and localized financial literacy flows across Tier 2/3 India.",
+    "source_notes": "Company site (myjar.app) and public founder profiles",
+    "founder": {
+      "name": "Nishchay AG",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Misbah Ashraf"
+      ],
+      "education": "B.Tech CSE, Amity University",
+      "university_short": "Amity University",
+      "past_companies": [
+        "Bounce (Founding Member & Head of Eng)",
+        "Honeywell"
+      ],
+      "bio": "Former Founding Member & Engineering Head at Bounce before building Jar for everyday digital savings in India.",
+      "interests": [
+        "Consumer FinTech",
+        "Bharat UX",
+        "Android Scale",
+        "Payments"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "n***@myjar.app",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Jar",
+          "period": "2021 - Present",
+          "location": "Bengaluru"
+        },
+        {
+          "title": "Founding Member & Eng Head",
+          "org": "Bounce",
+          "period": "Prior",
+          "location": "Bengaluru"
+        },
+        {
+          "title": "Senior Software Engineer",
+          "org": "Honeywell",
+          "period": "Prior",
+          "location": "Bengaluru"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.myjar.app",
+      "https://www.myjar.app/about",
+      "https://www.myjar.app/about-us"
+    ],
+    "last_verified": "Automated HTML screening: 2/2 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://www.myjar.app/about"
+      ],
+      "product_and_stack": [
+        "https://www.myjar.app"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "dukaan",
+    "company": "Dukaan",
+    "domain": "mydukaan.io",
+    "website": "https://mydukaan.io",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": true,
+    "stage": "Seed",
+    "sector": "E-Commerce SaaS & AI",
+    "one_liner": "High-speed e-commerce storefront platform and AI support automation stack empowering Indian SMBs and D2C brands.",
+    "why_work_here": "Pragmatic, product-obsessed Bengaluru team famously shipping lean full-stack and AI support automations.",
+    "tech_stack": [
+      "Python",
+      "React.js",
+      "Node.js",
+      "PostgreSQL",
+      "RAG",
+      "LLMs",
+      "Docker",
+      "FastAPI"
+    ],
+    "domain_tags": [
+      "E-Commerce SaaS",
+      "AI Support",
+      "Full-Stack",
+      "Lean Engineering"
+    ],
+    "recent_hook": "Automating merchant catalog ingestion, checkout latency, and AI customer-support assistants.",
+    "source_notes": "Company site (mydukaan.io) and public founder interviews",
+    "founder": {
+      "name": "Suumit Shah",
+      "role": "Founder & CEO",
+      "co_founders": [
+        "Subhash Choudhary"
+      ],
+      "education": "Engineering, Sangli (Self-taught builder)",
+      "university_short": "Sangli Engineering",
+      "past_companies": [
+        "Rankz.io (acquired)",
+        "Risemetric",
+        "Housing.com"
+      ],
+      "bio": "Self-taught builder who created and sold Rankz.io before launching Dukaan from Bengaluru to power independent online merchants.",
+      "interests": [
+        "Lean SaaS",
+        "E-Commerce",
+        "AI Customer Support",
+        "Fast Shipping"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "s***@mydukaan.io",
+      "experience_timeline": [
+        {
+          "title": "Founder & CEO",
+          "org": "Dukaan",
+          "period": "2020 - Present",
+          "location": "Bengaluru"
+        },
+        {
+          "title": "Founder",
+          "org": "Rankz.io & Risemetric",
+          "period": "Prior",
+          "location": "India"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://mydukaan.io",
+      "https://mydukaan.io/about",
+      "https://mydukaan.io/company"
+    ],
+    "last_verified": "Automated HTML screening: 2/2 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://mydukaan.io/about"
+      ],
+      "product_and_stack": [
+        "https://mydukaan.io/about"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "qure-ai",
+    "company": "Qure.ai",
+    "domain": "qure.ai",
+    "website": "https://www.qure.ai",
+    "hq_city": "Mumbai",
+    "india_hubs": [
+      "Mumbai",
+      "Bengaluru"
+    ],
+    "remote_friendly": false,
+    "stage": "Series D",
+    "sector": "HealthTech & Medical Computer Vision",
+    "one_liner": "Clinical medical-imaging AI platform interpreting X-rays, CTs, and MRIs across underserved healthcare systems worldwide.",
+    "why_work_here": "One of India's strongest applied computer-vision & healthcare AI companies with real global clinical impact.",
+    "tech_stack": [
+      "Python",
+      "PyTorch",
+      "TensorFlow",
+      "OpenCV",
+      "Computer Vision",
+      "CNN",
+      "Docker",
+      "FastAPI"
+    ],
+    "domain_tags": [
+      "Computer Vision",
+      "HealthTech",
+      "AI for Underserved",
+      "Deep Learning"
+    ],
+    "recent_hook": "Deploying automated tuberculosis and stroke triage radiology models across low-resource clinics globally.",
+    "source_notes": "Company site (qure.ai) and public Series D coverage",
+    "founder": {
+      "name": "Prashant Warier",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Pooja Rao"
+      ],
+      "education": "B.Tech, IIT Delhi; MS & Ph.D. Operations Research, Georgia Tech",
+      "university_short": "IIT Delhi / Georgia Tech",
+      "past_companies": [
+        "Fractal Analytics",
+        "Imagna Analytics (Founder, acquired)",
+        "SAP"
+      ],
+      "bio": "IIT Delhi and Georgia Tech PhD alumnus who spun Qure.ai out of Fractal Analytics to democratize clinical radiology with AI.",
+      "interests": [
+        "Medical Imaging",
+        "Computer Vision",
+        "Health Equity",
+        "Applied ML"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "p***@qure.ai",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Qure.ai",
+          "period": "2016 - Present",
+          "location": "Mumbai"
+        },
+        {
+          "title": "Chief Data Scientist",
+          "org": "Fractal Analytics",
+          "period": "2015 - 2016",
+          "location": "Mumbai"
+        },
+        {
+          "title": "Founder & CEO",
+          "org": "Imagna Analytics",
+          "period": "Prior",
+          "location": "India"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.qure.ai",
+      "https://www.qure.ai/about-us"
+    ],
+    "last_verified": "Automated HTML screening: 2/2 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://www.qure.ai/about-us"
+      ],
+      "product_and_stack": [
+        "https://www.qure.ai/about-us"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "pixxel",
+    "company": "Pixxel",
+    "domain": "pixxel.space",
+    "website": "https://www.pixxel.space",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": false,
+    "stage": "Series C",
+    "sector": "SpaceTech & Earth Imaging AI",
+    "one_liner": "Hyperspectral earth-observation satellite constellation and geospatial AI analytics platform built out of Bengaluru.",
+    "why_work_here": "Ambitious Bengaluru deeptech startup combining satellite data pipelines, computer vision, and geospatial ML.",
+    "tech_stack": [
+      "Python",
+      "PyTorch",
+      "Computer Vision",
+      "Geospatial ML",
+      "Data Pipelines",
+      "Docker",
+      "C++"
+    ],
+    "domain_tags": [
+      "DeepTech",
+      "SpaceTech",
+      "Computer Vision",
+      "Data Pipelines"
+    ],
+    "recent_hook": "Launching Firefly hyperspectral satellites and Aurora geospatial analytics pipelines from Bengaluru.",
+    "source_notes": "Company site (pixxel.space) and BITS Pilani founder profiles",
+    "founder": {
+      "name": "Awais Ahmed",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Kshitij Khandelwal"
+      ],
+      "education": "M.Sc. Mathematics, BITS Pilani",
+      "university_short": "BITS Pilani",
+      "past_companies": [
+        "Hyperloop India"
+      ],
+      "bio": "Started Pixxel straight out of BITS Pilani after leading Hyperloop India, building commercial hyperspectral satellites in Bengaluru.",
+      "interests": [
+        "SpaceTech",
+        "Earth Observation",
+        "Computer Vision",
+        "First-Principles Engineering"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "a***@pixxel.space",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Pixxel",
+          "period": "2019 - Present",
+          "location": "Bengaluru"
+        },
+        {
+          "title": "Founding Member & Engineering Lead",
+          "org": "Hyperloop India",
+          "period": "2017 - 2018",
+          "location": "Pilani"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.pixxel.space",
+      "https://en.wikipedia.org/wiki/Pixxel",
+      "https://www.pixxel.space/about-us"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/Pixxel"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/Pixxel",
+        "https://www.pixxel.space"
+      ],
+      "product_and_stack": [
+        "https://en.wikipedia.org/wiki/Pixxel",
+        "https://www.pixxel.space"
+      ],
+      "recent_hook": [
+        "https://www.pixxel.space",
+        "https://en.wikipedia.org/wiki/Pixxel"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "postman",
+    "company": "Postman",
+    "domain": "postman.com",
+    "website": "https://www.postman.com",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": true,
+    "stage": "Growth",
+    "sector": "API Platform & Developer Tools",
+    "one_liner": "World's leading API platform born in Bengaluru—powering API design, automated testing, mock servers, and AI agent API workflows.",
+    "why_work_here": "Iconic Indian developer-tools team with deep engineering roots in Bengaluru building AI-assisted API tooling.",
+    "tech_stack": [
+      "JavaScript",
+      "TypeScript",
+      "Node.js",
+      "React.js",
+      "REST APIs",
+      "Docker",
+      "CI/CD",
+      "AI Agents"
+    ],
+    "domain_tags": [
+      "DevTools",
+      "APIs",
+      "Developer Platform",
+      "Global Scale"
+    ],
+    "recent_hook": "Rolling out Postbot AI testing workflows and MCP/API tool discovery for AI agents.",
+    "source_notes": "Company site (postman.com) and BITS Pilani founder profiles",
+    "founder": {
+      "name": "Abhinav Asthana",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Ankit Sobti",
+        "Abhijit Kane"
+      ],
+      "education": "B.E. Computer Science, BITS Pilani",
+      "university_short": "BITS Pilani",
+      "past_companies": [
+        "TeliportMe",
+        "Yahoo"
+      ],
+      "bio": "BITS Pilani CS grad and former Yahoo intern who built Postman from a side Chrome extension in Bengaluru into the global API standard.",
+      "interests": [
+        "APIs",
+        "Developer Experience",
+        "AI Agent Tooling",
+        "Testing"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "a***@postman.com",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Postman",
+          "period": "2014 - Present",
+          "location": "Bengaluru / SF"
+        },
+        {
+          "title": "Co-Founder",
+          "org": "TeliportMe",
+          "period": "2010 - 2014",
+          "location": "Bengaluru"
+        },
+        {
+          "title": "Software Engineer Intern",
+          "org": "Yahoo",
+          "period": "Prior",
+          "location": "Bengaluru"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.postman.com",
+      "https://www.postman.com/company/about-postman/",
+      "https://en.wikipedia.org/wiki/Postman_(software)"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://www.postman.com/company/about-postman/",
+        "https://en.wikipedia.org/wiki/Postman_(software)"
+      ],
+      "stage_and_location": [
+        "https://www.postman.com/company/about-postman/",
+        "https://en.wikipedia.org/wiki/Postman_(software)"
+      ],
+      "product_and_stack": [
+        "https://www.postman.com",
+        "https://en.wikipedia.org/wiki/Postman_(software)"
+      ],
+      "recent_hook": [
+        "https://www.postman.com",
+        "https://www.postman.com/company/about-postman/"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "browserstack",
+    "company": "BrowserStack",
+    "domain": "browserstack.com",
+    "website": "https://www.browserstack.com",
+    "hq_city": "Mumbai",
+    "india_hubs": [
+      "Mumbai",
+      "Bengaluru"
+    ],
+    "remote_friendly": true,
+    "stage": "Growth",
+    "sector": "Testing Infrastructure & DevTools",
+    "one_liner": "Cloud web & mobile testing infrastructure running Playwright, Selenium, and AI test-automation suites across real devices.",
+    "why_work_here": "Profitable, engineering-led Mumbai/Bengaluru powerhouse working directly with Playwright, browser automation, and CI testing.",
+    "tech_stack": [
+      "Python",
+      "Playwright",
+      "Selenium",
+      "JavaScript",
+      "Docker",
+      "Linux",
+      "CI/CD",
+      "Testing"
+    ],
+    "domain_tags": [
+      "Testing Infra",
+      "Browser Automation",
+      "DevTools",
+      "CI/CD"
+    ],
+    "recent_hook": "Expanding AI-assisted self-healing test automation and cloud Playwright execution pipelines.",
+    "source_notes": "Company site (browserstack.com) and IIT Bombay founder profiles",
+    "founder": {
+      "name": "Ritesh Arora",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Nakul Aggarwal"
+      ],
+      "education": "B.Tech Computer Science, IIT Bombay",
+      "university_short": "IIT Bombay",
+      "past_companies": [
+        "QuarkBase",
+        "Downcase",
+        "Lime Labs"
+      ],
+      "bio": "IIT Bombay CS graduate who built BrowserStack in Mumbai with Nakul Aggarwal into a bootstrapped-turned-global testing platform.",
+      "interests": [
+        "Browser Infrastructure",
+        "Automated Testing",
+        "DevTools",
+        "Reliability"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "r***@browserstack.com",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "BrowserStack",
+          "period": "2011 - Present",
+          "location": "Mumbai"
+        },
+        {
+          "title": "Co-Founder",
+          "org": "QuarkBase & Downcase",
+          "period": "Prior",
+          "location": "Mumbai"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.browserstack.com",
+      "https://en.wikipedia.org/wiki/BrowserStack",
+      "https://www.browserstack.com/company"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/BrowserStack"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/BrowserStack"
+      ],
+      "product_and_stack": [
+        "https://www.browserstack.com/company",
+        "https://en.wikipedia.org/wiki/BrowserStack"
+      ],
+      "recent_hook": [
+        "https://en.wikipedia.org/wiki/BrowserStack",
+        "https://www.browserstack.com/company"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "devrev",
+    "company": "DevRev",
+    "domain": "devrev.ai",
+    "website": "https://devrev.ai",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru",
+      "Chennai"
+    ],
+    "remote_friendly": false,
+    "stage": "Series A",
+    "sector": "Agentic CRM & Enterprise AI",
+    "one_liner": "AI-native CRM and customer-support platform connecting product engineering telemetry directly with user conversations.",
+    "why_work_here": "Strong Bengaluru/Chennai engineering teams building knowledge graphs, RAG copilots, and CRM integrations.",
+    "tech_stack": [
+      "Go",
+      "Python",
+      "TypeScript",
+      "React.js",
+      "PostgreSQL",
+      "RAG",
+      "AI Agents",
+      "REST APIs"
+    ],
+    "domain_tags": [
+      "Enterprise AI",
+      "CRM",
+      "Knowledge Graphs",
+      "DevTools"
+    ],
+    "recent_hook": "Unifying customer support tickets, product backlogs, and engineering work on one shared knowledge graph with Computer AI agents.",
+    "source_notes": "Company site (devrev.ai) and public founder bios",
+    "founder": {
+      "name": "Dheeraj Pandey",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Manoj Agarwal"
+      ],
+      "education": "B.Tech CS, IIT Kanpur; MS CS, UT Austin",
+      "university_short": "IIT Kanpur / UT Austin",
+      "past_companies": [
+        "Nutanix (Co-Founder & CEO)",
+        "Aster Data",
+        "Oracle"
+      ],
+      "bio": "IIT Kanpur CS alumnus and Nutanix co-founder building DevRev with major engineering centers in Bengaluru and Chennai.",
+      "interests": [
+        "Enterprise AI",
+        "CRM Workflows",
+        "Distributed Systems",
+        "Developer Product Sense"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "d***@devrev.ai",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "DevRev",
+          "period": "2020 - Present",
+          "location": "Palo Alto / Bengaluru"
+        },
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Nutanix",
+          "period": "2009 - 2020",
+          "location": "San Jose"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://github.com/devrev",
+      "https://developer.devrev.ai/",
+      "https://en.wikipedia.org/wiki/Dheeraj_Pandey",
+      "https://startupmap.in/startups/devrev"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/Dheeraj_Pandey",
+        "https://startupmap.in/startups/devrev"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/Dheeraj_Pandey",
+        "https://startupmap.in/startups/devrev"
+      ],
+      "product_and_stack": [
+        "https://github.com/devrev",
+        "https://developer.devrev.ai/"
+      ],
+      "recent_hook": [
+        "https://developer.devrev.ai/",
+        "https://startupmap.in/startups/devrev"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "razorpay",
+    "company": "Razorpay",
+    "domain": "razorpay.com",
+    "website": "https://razorpay.com",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": false,
+    "stage": "Growth",
+    "sector": "FinTech & Payments Infrastructure",
+    "one_liner": "Full-stack payments, banking, and AI checkout infrastructure powering Indian internet startups and enterprises.",
+    "why_work_here": "High-scale payments reliability, distributed backend architecture, and new AI-agent checkout protocols in Bengaluru.",
+    "tech_stack": [
+      "Go",
+      "Python",
+      "Java",
+      "React.js",
+      "PostgreSQL",
+      "Kafka",
+      "REST APIs",
+      "Docker"
+    ],
+    "domain_tags": [
+      "FinTech",
+      "Payments",
+      "High Scale",
+      "Backend"
+    ],
+    "recent_hook": "Launching agentic checkout rails and real-time fraud risk scoring across Indian digital payments.",
+    "source_notes": "Company site (razorpay.com) and IIT Roorkee founder bios",
+    "founder": {
+      "name": "Harshil Mathur",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Shashank Kumar"
+      ],
+      "education": "B.Tech, IIT Roorkee",
+      "university_short": "IIT Roorkee",
+      "past_companies": [
+        "Schlumberger"
+      ],
+      "bio": "IIT Roorkee graduate and YC alum who co-founded Razorpay to modernize developer-friendly payments infrastructure across India.",
+      "interests": [
+        "Payments Infra",
+        "Developer APIs",
+        "Reliability",
+        "FinTech"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "h***@razorpay.com",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Razorpay",
+          "period": "2014 - Present",
+          "location": "Bengaluru"
+        },
+        {
+          "title": "Wireline Field Engineer",
+          "org": "Schlumberger",
+          "period": "Prior",
+          "location": "India"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://razorpay.com",
+      "https://www.ycombinator.com/companies/razorpay",
+      "https://razorpay.com/about",
+      "https://www.peakxv.com/companies/razorpay"
+    ],
+    "last_verified": "Automated HTML screening: 3/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://www.ycombinator.com/companies/razorpay"
+      ],
+      "stage_and_location": [
+        "https://www.ycombinator.com/companies/razorpay",
+        "https://www.peakxv.com/companies/razorpay"
+      ],
+      "product_and_stack": [
+        "https://www.ycombinator.com/companies/razorpay",
+        "https://razorpay.com"
+      ],
+      "recent_hook": [
+        "https://razorpay.com/about",
+        "https://www.ycombinator.com/companies/razorpay"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "http_ok_partial_match"
+    }
+  }
+]

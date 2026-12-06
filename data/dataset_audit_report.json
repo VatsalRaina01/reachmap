@@ -1,0 +1,702 @@
+{
+  "audited_at": "2026-12-06T18:38:44.117766+00:00",
+  "total_startups": 35,
+  "http_reachable_2xx_3xx": 32,
+  "redirect_host_changed_count": 0,
+  "mx_valid_domains": 35,
+  "spf_present_domains": 35,
+  "dmarc_present_domains": 35,
+  "public_mailto_on_homepage": 3,
+  "mail_provider_breakdown": {
+    "Google Workspace": 32,
+    "Proofpoint / Enterprise": 1,
+    "Microsoft 365": 2
+  },
+  "note": "DNS MX/SPF/DMARC confirms domain-level mail infrastructure only; it does NOT confirm individual founder mailbox existence or catch-all status.",
+  "records": [
+    {
+      "id": "sarvam-ai",
+      "company": "Sarvam AI",
+      "domain": "sarvam.ai",
+      "website": "https://www.sarvam.ai",
+      "final_url": "https://www.sarvam.ai",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "smtp.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "composio",
+      "company": "Composio",
+      "domain": "composio.dev",
+      "website": "https://composio.dev",
+      "final_url": "https://composio.dev",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "truefoundry",
+      "company": "TrueFoundry",
+      "domain": "truefoundry.com",
+      "website": "https://www.truefoundry.com",
+      "final_url": "https://www.truefoundry.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "portkey",
+      "company": "Portkey",
+      "domain": "portkey.ai",
+      "website": "https://portkey.ai",
+      "final_url": "https://portkey.ai",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "mxa-00169c01.gslb.pphosted.com",
+        "mxb-00169c01.gslb.pphosted.com"
+      ],
+      "inferred_provider": "Proofpoint / Enterprise",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "maxim-ai",
+      "company": "Maxim AI",
+      "domain": "getmaxim.ai",
+      "website": "https://www.getmaxim.ai",
+      "final_url": "https://www.getmaxim.ai",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "raga-ai",
+      "company": "RagaAI",
+      "domain": "raga.ai",
+      "website": "https://raga.ai",
+      "final_url": "https://raga.ai",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx2.googlemail.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "signoz",
+      "company": "SigNoz",
+      "domain": "signoz.io",
+      "website": "https://signoz.io",
+      "final_url": "https://signoz.io",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx2.googlemail.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "appsmith",
+      "company": "Appsmith",
+      "domain": "appsmith.com",
+      "website": "https://www.appsmith.com",
+      "final_url": "https://www.appsmith.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "smallest-ai",
+      "company": "Smallest.ai",
+      "domain": "smallest.ai",
+      "website": "https://smallest.ai",
+      "final_url": "https://smallest.ai",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "smtp.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "limechat",
+      "company": "LimeChat",
+      "domain": "limechat.ai",
+      "website": "https://www.limechat.ai",
+      "final_url": "https://www.limechat.ai",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "sprinto",
+      "company": "Sprinto",
+      "domain": "sprinto.com",
+      "website": "https://sprinto.com",
+      "final_url": "https://sprinto.com",
+      "redirect_host_changed": false,
+      "http_status": 403,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "last9",
+      "company": "Last9",
+      "domain": "last9.io",
+      "website": "https://last9.io",
+      "final_url": "https://last9.io",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "atlan",
+      "company": "Atlan",
+      "domain": "atlan.com",
+      "website": "https://atlan.com",
+      "final_url": "https://atlan.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "hasura",
+      "company": "Hasura",
+      "domain": "hasura.io",
+      "website": "https://hasura.io",
+      "final_url": "https://hasura.io",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx2.googlemail.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "convin",
+      "company": "Convin",
+      "domain": "convin.ai",
+      "website": "https://convin.ai",
+      "final_url": "https://convin.ai",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "observe-ai",
+      "company": "Observe.AI",
+      "domain": "observe.ai",
+      "website": "https://www.observe.ai",
+      "final_url": "https://www.observe.ai",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "murf-ai",
+      "company": "Murf AI",
+      "domain": "murf.ai",
+      "website": "https://murf.ai",
+      "final_url": "https://murf.ai",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "hoppscotch",
+      "company": "Hoppscotch",
+      "domain": "hoppscotch.io",
+      "website": "https://hoppscotch.io",
+      "final_url": "https://hoppscotch.io",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "100ms",
+      "company": "100ms",
+      "domain": "100ms.live",
+      "website": "https://www.100ms.live",
+      "final_url": "https://www.100ms.live",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "emergent",
+      "company": "Emergent",
+      "domain": "emergent.sh",
+      "website": "https://emergent.sh",
+      "final_url": "https://emergent.sh",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx2.googlemail.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "gushwork",
+      "company": "Gushwork",
+      "domain": "gushwork.ai",
+      "website": "https://www.gushwork.ai",
+      "final_url": "https://www.gushwork.ai",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "nurix-ai",
+      "company": "NuPlay AI (formerly Nurix AI)",
+      "domain": "nuplay.ai",
+      "website": "https://www.nuplay.ai",
+      "final_url": "https://www.nuplay.ai",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "smtp.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "neysa",
+      "company": "Neysa",
+      "domain": "neysa.ai",
+      "website": "https://neysa.ai",
+      "final_url": "https://neysa.ai",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "neysa-ai.mail.protection.outlook.com"
+      ],
+      "inferred_provider": "Microsoft 365",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "setu",
+      "company": "Setu",
+      "domain": "setu.co",
+      "website": "https://setu.co",
+      "final_url": "https://setu.co",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx2.googlemail.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "ultrahuman",
+      "company": "Ultrahuman",
+      "domain": "ultrahuman.com",
+      "website": "https://www.ultrahuman.com",
+      "final_url": "https://www.ultrahuman.com/in/",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "plum",
+      "company": "Plum",
+      "domain": "plumhq.com",
+      "website": "https://www.plumhq.com",
+      "final_url": "https://www.plumhq.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "smtp.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": [
+        "media@plumhq.com",
+        "sales@plumhq.com"
+      ]
+    },
+    {
+      "id": "scapia",
+      "company": "Scapia",
+      "domain": "scapia.cards",
+      "website": "https://www.scapia.cards",
+      "final_url": "https://www.scapia.cards",
+      "redirect_host_changed": false,
+      "http_status": 403,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "jar",
+      "company": "Jar",
+      "domain": "myjar.app",
+      "website": "https://www.myjar.app",
+      "final_url": "https://www.myjar.app",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": [
+        "reachus@changejar.in"
+      ]
+    },
+    {
+      "id": "dukaan",
+      "company": "Dukaan",
+      "domain": "mydukaan.io",
+      "website": "https://mydukaan.io",
+      "final_url": "https://mydukaan.io",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": [
+        "enterprise@mydukaan.io"
+      ]
+    },
+    {
+      "id": "qure-ai",
+      "company": "Qure.ai",
+      "domain": "qure.ai",
+      "website": "https://www.qure.ai",
+      "final_url": "https://www.qure.ai",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "qure-ai.mail.protection.outlook.com"
+      ],
+      "inferred_provider": "Microsoft 365",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "pixxel",
+      "company": "Pixxel",
+      "domain": "pixxel.space",
+      "website": "https://www.pixxel.space",
+      "final_url": "https://www.pixxel.space",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "smtp.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "postman",
+      "company": "Postman",
+      "domain": "postman.com",
+      "website": "https://www.postman.com",
+      "final_url": "https://www.postman.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "browserstack",
+      "company": "BrowserStack",
+      "domain": "browserstack.com",
+      "website": "https://www.browserstack.com",
+      "final_url": "https://www.browserstack.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "smtp.google.com",
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "devrev",
+      "company": "DevRev",
+      "domain": "devrev.ai",
+      "website": "https://devrev.ai",
+      "final_url": "https://devrev.ai",
+      "redirect_host_changed": false,
+      "http_status": 429,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "razorpay",
+      "company": "Razorpay",
+      "domain": "razorpay.com",
+      "website": "https://razorpay.com",
+      "final_url": "https://razorpay.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    }
+  ]
+}
