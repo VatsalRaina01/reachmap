@@ -12,7 +12,7 @@ on:
         required: false
         default: ""
       expect_embedding_mode:
-        description: "Expected production embedding_mode in /api/health and /api/rank"
+        description: "Expected production embedding_mode in /api/health and POST /api/matches"
         required: false
         default: "all-MiniLM-L6-v2"
   schedule:
