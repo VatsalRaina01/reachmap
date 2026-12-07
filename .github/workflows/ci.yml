@@ -150,22 +150,22 @@ jobs:
           TARGET_COMMIT="${INPUT_COMMIT:-$TARGET_SHA}"
           EXPECT_SHORT="${TARGET_COMMIT::7}"
           if [ "$AUTO_DEPLOYED" != "true" ] && [ -z "$INPUT_COMMIT" ]; then
-            echo "Waiting up to 180s for live /api/health to report deployed_commit=${EXPECT_SHORT}..."
+            echo "Waiting up to 420s for live /api/health to report deployed_commit=${EXPECT_SHORT}..."
             python - <<'PY'
           import json, os, time, urllib.request
           expect_short = (os.environ.get("INPUT_COMMIT") or os.environ["TARGET_SHA"])[:7]
           url = "https://vatsal-reachmap.13-205-173-135.sslip.io/api/health"
-          for attempt in range(12):
+          for attempt in range(28):
               try:
                   h = json.loads(urllib.request.urlopen(url, timeout=15).read())
                   deployed = str(h.get("deployed_commit", "unknown"))
                   if deployed == expect_short:
                       print(f"Live demo matched deployed_commit={deployed} on check {attempt + 1}.")
                       break
-                  print(f"Check {attempt + 1}/12: live deployed_commit={deployed}, expected={expect_short}")
+                  print(f"Check {attempt + 1}/28: live deployed_commit={deployed}, expected={expect_short}")
               except Exception as exc:
-                  print(f"Check {attempt + 1}/12: /api/health fetch failed ({exc})")
-              if attempt < 11:
+                  print(f"Check {attempt + 1}/28: /api/health fetch failed ({exc})")
+              if attempt < 27:
                   time.sleep(15)
           PY
           fi
