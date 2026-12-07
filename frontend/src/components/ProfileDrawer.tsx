@@ -571,7 +571,7 @@ export function ProfileDrawer({
                   Ollama ({ollamaModel} · experimental)
                 </label>
               ) : (
-                <span className="text-slate-600">· Template mode</span>
+                <span className="text-slate-600">· Template mode (deterministic grounded-nlg · no live LLM)</span>
               )}
             </div>
             <button
@@ -581,7 +581,7 @@ export function ProfileDrawer({
               className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#0A45FF] hover:bg-[#0838D6] text-white text-xs font-medium shadow-sm disabled:opacity-60"
             >
               {drafting ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <Mail className="w-3.5 h-3.5" />}
-              Generate Personalized Draft
+              {ollamaReachable && useOllama ? "Generate Ollama Draft (Experimental)" : "Generate Template Draft"}
             </button>
           </div>
         </div>

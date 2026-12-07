@@ -41,7 +41,7 @@ export default function App() {
   const [statusAnnouncement, setStatusAnnouncement] = useState("");
   const [loadingInitial, setLoadingInitial] = useState(true);
 
-  const loadWorkspaceData = useCallback(async (profileId: string) => {
+  const loadWorkspaceData = useCallback(async (profileId: string): Promise<number> => {
     setLoadingMatches(true);
     try {
       const [ranked, drfs, outs] = await Promise.all([
@@ -53,6 +53,7 @@ export default function App() {
       setDrafts(drfs);
       setOutreach(outs);
       setAppError("");
+      return ranked.length;
     } catch (err) {
       setAppError(err instanceof Error ? err.message : "Could not load workspace data from backend.");
       throw err;
@@ -133,9 +134,9 @@ export default function App() {
   const handleProfileReady = async (newProfile: UserProfile) => {
     setProfile(newProfile);
     try {
-      await loadWorkspaceData(newProfile.id);
+      const count = await loadWorkspaceData(newProfile.id);
       navigateTab("people");
-      setStatusAnnouncement("Ranked 35 Indian startup founders. Switched to People view.");
+      setStatusAnnouncement(`Ranked ${count} curated Indian startup founders. Switched to People view.`);
     } catch {
       // appError is set in loadWorkspaceData; keep user on current screen instead of showing empty People
     }
@@ -247,7 +248,10 @@ export default function App() {
             {health ? (
               <>
                 <span className="px-2 py-0.5 rounded-full bg-slate-100 text-slate-700 font-medium">
-                  {health.startups_count} Indian startups
+                  {health.startups_count} curated startups
+                  {health.data_scope
+                    ? ` · ${health.data_scope.all_four_fields_screened}/${health.startups_count} 4/4 HTML-screened`
+                    : ""}
                 </span>
                 <span className="px-2 py-0.5 rounded-full bg-[#EEF3FF] text-[#1D4ED8] font-medium">
                   {health.embedding_mode} + BM25 (RRF)
@@ -372,7 +376,8 @@ export default function App() {
           {tab === "onboarding" && (
             <OnboardingView
               samples={samples}
-              startupsCount={health?.startups_count || 35}
+              startupsCount={health?.startups_count || 50}
+              dataScope={health?.data_scope}
               currentProfile={profile}
               publicDemoMode={Boolean(health?.public_demo_mode)}
               profileTtlHours={health?.profile_ttl_hours || 24}
@@ -388,6 +393,9 @@ export default function App() {
               matches={matches}
               drafts={drafts}
               outreach={outreach}
+              dataScope={health?.data_scope}
+              ollamaReachable={Boolean(health?.ollama_reachable)}
+              useOllama={useOllama}
               onOpenMessages={() => navigateTab("messages")}
               onOpenPeople={() => navigateTab("people")}
               onOpenPipeline={() => navigateTab("tracker")}
@@ -403,6 +411,7 @@ export default function App() {
               loading={loadingMatches}
               savedOnly={tab === "saved"}
               draftsCount={activeDraftsCount}
+              dataScope={health?.data_scope}
               ollamaReachable={Boolean(health?.ollama_reachable)}
               ollamaModel={health?.ollama_model || "mistral:latest"}
               useOllama={useOllama}
@@ -427,7 +436,9 @@ export default function App() {
               drafts={drafts}
               outreach={outreach}
               matches={matches}
-              onRefreshData={() => loadWorkspaceData(profile.id)}
+              onRefreshData={async () => {
+                await loadWorkspaceData(profile.id);
+              }}
               onGoToPeople={() => navigateTab("people")}
               onGoToTracker={() => navigateTab("tracker")}
             />
@@ -436,12 +447,14 @@ export default function App() {
           {tab === "tracker" && profile && (
             <TrackerView
               outreach={outreach}
-              onRefresh={() => loadWorkspaceData(profile.id)}
+              onRefresh={async () => {
+                await loadWorkspaceData(profile.id);
+              }}
               onFollowUpCreated={() => navigateTab("messages")}
             />
           )}
 
-          {tab === "email_lab" && <EmailLabView />}
+          {tab === "email_lab" && <EmailLabView dataScope={health?.data_scope} />}
         </main>
       </div>
 

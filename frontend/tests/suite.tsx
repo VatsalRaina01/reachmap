@@ -257,7 +257,7 @@ export async function runSuiteTests(
     const html = renderToStaticMarkup(
       React.createElement(OnboardingView, {
         samples: [],
-        startupsCount: 35,
+        startupsCount: 50,
         currentProfile: sampleProfile,
         publicDemoMode: true,
         profileTtlHours: 24,
@@ -267,6 +267,9 @@ export async function runSuiteTests(
     );
     assert.match(html, /<button[^>]*type="button"[^>]*aria-label="Upload PDF resume or drop file here"/);
     assert.match(html, /Delete My Data/);
+    assert.match(html, /Curated Outreach Studio/);
+    assert.match(html, /not user authentication/);
+    assert.match(html, /zero independent human validation yet/);
   });
 
   test("PeopleView consistently uses Pool labels, non-overstated screening badges, and Ollama toggle", () => {
@@ -276,9 +279,9 @@ export async function runSuiteTests(
         loading: false,
         savedOnly: false,
         draftsCount: 1,
-        ollamaReachable: true,
+        ollamaReachable: false,
         ollamaModel: "mistral:latest",
-        useOllama: true,
+        useOllama: false,
         onToggleOllama: () => {},
         onInspectStartup: () => {},
         onToggleSave: () => {},
@@ -292,8 +295,27 @@ export async function runSuiteTests(
     assert.match(html, /4\/4 Screened/);
     assert.match(html, /1\/4 Screened/);
     assert.match(html, /URL-only/);
-    assert.match(html, /Local Ollama \(mistral:latest · experimental\)/);
+    assert.match(html, /Deterministic template mode \(grounded-nlg · no live LLM\)/);
+    assert.match(html, /Start Template Drafts/);
     assert.match(html, /aria-label="Inspect Vaibhavi Gangwar at Maxim AI"/);
+
+    const htmlOllama = renderToStaticMarkup(
+      React.createElement(PeopleView, {
+        matches: [fullMatchedMatch],
+        loading: false,
+        savedOnly: false,
+        draftsCount: 0,
+        ollamaReachable: true,
+        ollamaModel: "mistral:latest",
+        useOllama: true,
+        onToggleOllama: () => {},
+        onInspectStartup: () => {},
+        onToggleSave: () => {},
+        onGenerateDrafts: async () => {},
+        onViewDrafts: () => {},
+      })
+    );
+    assert.match(htmlOllama, /Local Ollama \(mistral:latest · experimental\)/);
   });
 
   test("MessagesView honors shared useOllama state, claim provenance pills, and fallback telemetry", () => {
@@ -354,11 +376,16 @@ export async function runSuiteTests(
     assert.match(partialHtml, /timeout_exceeded/);
   });
 
-  test("EmailLabView exposes safe SMTP canary option and separates benchmark scope", () => {
+  test("EmailLabView exposes safe SMTP canary option, 4-bucket coverage map, and direct cost summary", () => {
     const html = renderToStaticMarkup(React.createElement(EmailLabView));
     assert.match(html, /OSS Authorship &amp; Non-Sending SMTP Canary Lab/);
+    assert.match(html, /Discovery &amp; Verification Coverage/);
+    assert.match(html, /Direct Summary: Cost per 1,000 Founders/);
+    assert.match(html, /Pattern-Based Guess/);
+    assert.match(html, /Unsupported \(/);
     assert.match(html, /Safe SMTP canary probe/);
     assert.match(html, /truefoundry\.com/);
+    assert.match(html, /keploy\.io/);
     assert.match(html, /raga\.ai/);
     assert.ok(!/Mailbox Verified/i.test(html), "Must not overstate RCPT acceptance as Mailbox Verified");
   });

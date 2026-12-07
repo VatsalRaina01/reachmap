@@ -1,7 +1,11 @@
 import { useEffect, useState } from "react";
 import { Check, CheckCircle2, Copy, DollarSign, ExternalLink, Globe, Loader2, ShieldCheck } from "lucide-react";
 import { api } from "../api";
-import type { EmailResearchSample, EmailVerifyResult } from "../types";
+import type { DataScopeStats, EmailResearchSample, EmailVerifyResult } from "../types";
+
+interface EmailLabViewProps {
+  dataScope?: DataScopeStats;
+}
 
 function benchmarkStatusLabel(status: string, recipientAccepted: boolean): string {
   switch (status) {
@@ -20,7 +24,7 @@ function benchmarkStatusLabel(status: string, recipientAccepted: boolean): strin
   }
 }
 
-export function EmailLabView() {
+export function EmailLabView({ dataScope }: EmailLabViewProps = {}) {
   const [founderName, setFounderName] = useState("Abhishek Choudhary");
   const [domain, setDomain] = useState("truefoundry.com");
   const [runLiveDns, setRunLiveDns] = useState(true);
@@ -30,6 +34,20 @@ export function EmailLabView() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const [copiedAddr, setCopiedAddr] = useState("");
+
+  const totalCurated =
+    dataScope?.total_startups ??
+    researchSample?.live_oss_coverage?.curated_startups_count ??
+    50;
+  const ossIndexedCount =
+    dataScope?.oss_indexed_count ??
+    researchSample?.live_oss_coverage?.oss_indexed_count ??
+    18;
+  const unsupportedOssCount = Math.max(0, totalCurated - ossIndexedCount);
+  const ossDomainsList =
+    dataScope?.oss_indexed_domains ??
+    researchSample?.live_oss_coverage?.oss_indexed_domains ??
+    [];
 
   const copyAddress = (addr: string) => {
     if (!addr) return;
@@ -74,11 +92,121 @@ export function EmailLabView() {
             Founder Email Discovery & Cost Lab
           </h1>
           <p className="text-xs text-slate-600 mt-0.5 break-words">
-            Live checks run DNS MX/SPF/DMARC, homepage/security.txt, and real-time HTTPS PyPI/npm/GitHub
-            lookups for supported OSS startups (plus opt-in port-25 probes where unblocked). The 10-startup
-            table below is a curated benchmark; SMTP acceptance never proves email delivery.
+            Live discovery runs DNS MX/SPF/DMARC, homepage/security.txt, and real-time PyPI/npm/GitHub
+            lookups only across our curated OSS subset ({ossIndexedCount}/{totalCurated} startups).
+            Closed-source domains fall back to pattern guesses without live OSINT, and neither DNS nor
+            SMTP 250 proves inbox delivery.
           </p>
         </div>
+
+        {/* Discovery & Verification Coverage Panel (What is Found, Guessed, Unsupported, Checked) */}
+        <section
+          aria-label="Email discovery and verification coverage boundaries"
+          className="bg-white rounded-2xl border border-slate-200/90 p-3.5 sm:p-5 shadow-xs space-y-3 min-w-0 max-w-full overflow-hidden"
+        >
+          <div className="flex flex-wrap items-center justify-between gap-2 min-w-0">
+            <h2 className="text-sm font-semibold text-slate-900 break-words">
+              Discovery &amp; Verification Coverage ({totalCurated} Curated Indian Startups)
+            </h2>
+            <span className="font-mono text-[11px] text-slate-600 break-words">
+              Honest scope: found vs. guessed vs. unsupported vs. actually checked
+            </span>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs min-w-0">
+            <div className="rounded-xl border border-emerald-200 bg-emerald-50/60 p-3 space-y-1 min-w-0 max-w-full">
+              <div className="text-[11px] font-semibold uppercase tracking-wide text-emerald-900 break-words">
+                1. Publicly Found ({ossIndexedCount}/{totalCurated} OSS)
+              </div>
+              <p className="text-slate-700 leading-relaxed break-words">
+                Live HTTPS queries against PyPI JSON, npm maintainers, and GitHub commits matching
+                founder identity (inbox delivery still unverified).
+              </p>
+            </div>
+            <div className="rounded-xl border border-amber-200 bg-amber-50/60 p-3 space-y-1 min-w-0 max-w-full">
+              <div className="text-[11px] font-semibold uppercase tracking-wide text-amber-900 break-words">
+                2. Pattern-Based Guess
+              </div>
+              <p className="text-slate-700 leading-relaxed break-words">
+                Format guesses or inference from 1 teammate&apos;s public OSS address (e.g., Razorpay).
+                Never treated as founder verification.
+              </p>
+            </div>
+            <div className="rounded-xl border border-slate-200 bg-slate-50 p-3 space-y-1 min-w-0 max-w-full">
+              <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-800 break-words">
+                3. Unsupported ({unsupportedOssCount}/{totalCurated} Closed-Source)
+              </div>
+              <p className="text-slate-700 leading-relaxed break-words">
+                Non-OSS domains do not crawl arbitrary web pages here; they show{" "}
+                <strong>Pattern &amp; DNS Only</strong> honestly.
+              </p>
+            </div>
+            <div className="rounded-xl border border-[#DBE6FE] bg-[#EEF3FF]/60 p-3 space-y-1 min-w-0 max-w-full">
+              <div className="text-[11px] font-semibold uppercase tracking-wide text-[#1D4ED8] break-words">
+                4. Actually Checked vs. Unconfirmed
+              </div>
+              <p className="text-slate-700 leading-relaxed break-words">
+                MX, SPF, DMARC &amp; mailto run live here. Outbound port 25 is blocked on AWS EC2
+                (<code>probe_blocked</code>); even offline SMTP 250 never proves delivery.
+              </p>
+            </div>
+          </div>
+          {ossDomainsList.length > 0 && (
+            <div className="text-[11px] text-slate-600 break-words">
+              <strong className="text-slate-800">Currently OSS-indexed domains ({ossIndexedCount}):</strong>{" "}
+              {ossDomainsList.join(", ")}
+            </div>
+          )}
+        </section>
+
+        {/* Direct Summary: Cost per 1,000 Founders */}
+        <section
+          aria-label="Direct cost summary per 1,000 founders"
+          className="bg-white rounded-2xl border border-slate-200/90 p-3.5 sm:p-5 shadow-xs space-y-3 min-w-0 max-w-full overflow-hidden"
+        >
+          <div className="flex flex-wrap items-center justify-between gap-2 min-w-0">
+            <h2 className="text-sm font-semibold text-slate-900 flex items-center gap-1.5 break-words">
+              <DollarSign className="w-4 h-4 text-emerald-700 shrink-0" />
+              Direct Summary: Cost per 1,000 Founders (Cash vs. Time vs. Scale)
+            </h2>
+            <span className="text-[11px] text-slate-600 break-words">
+              Prototype $0 API cost applies only to pre-indexed OSS + DNS checks
+            </span>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs min-w-0">
+            <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-3 space-y-1 min-w-0 max-w-full">
+              <div className="font-semibold text-slate-900 break-words">Cash API Cost</div>
+              <div className="text-emerald-800 font-bold break-words">$0 (prototype) · paid at scale</div>
+              <p className="text-slate-600 leading-relaxed break-words">
+                $0 API fees for indexed OSS + DNS here; broad non-OSS discovery at 1,000-founder
+                scale requires crawler engineering or commercial B2B finder spend.
+              </p>
+            </div>
+            <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-3 space-y-1 min-w-0 max-w-full">
+              <div className="font-semibold text-slate-900 break-words">Hosting / Infra</div>
+              <div className="text-slate-900 font-bold break-words">~$7–$9/mo AWS EC2</div>
+              <p className="text-slate-600 leading-relaxed break-words">
+                Fixed server cost on Mumbai `t3.micro` + EBS + Elastic IP outside AWS Free Tier
+                (outbound port 25 blocked).
+              </p>
+            </div>
+            <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-3 space-y-1 min-w-0 max-w-full">
+              <div className="font-semibold text-slate-900 break-words">Human Verification Time</div>
+              <div className="text-slate-900 font-bold break-words">~58 hrs / 1,000 unautomated</div>
+              <p className="text-slate-600 leading-relaxed break-words">
+                ~3.5 min/founder manual OSINT attribution when unindexed, vs. ~1.8s/domain automated
+                lookup once OSS-indexed.
+              </p>
+            </div>
+            <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-3 space-y-1 min-w-0 max-w-full">
+              <div className="font-semibold text-slate-900 break-words">Optional Verifier Spend</div>
+              <div className="text-slate-900 font-bold break-words">~$0.42–$5.00 / 1,000</div>
+              <p className="text-slate-600 leading-relaxed break-words">
+                Proposed (not run): Reoon PAYG (~$0.42/1k marginal on 35% catch-all slice; $11.90
+                min pack) or $3.90–$5.00/1k bulk at 1 pattern/founder (k× if testing k guesses).
+              </p>
+            </div>
+          </div>
+        </section>
 
         <div className="bg-white rounded-2xl border border-slate-200/90 p-3.5 sm:p-5 shadow-xs space-y-4 min-w-0 max-w-full">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-3 min-w-0">
@@ -151,6 +279,9 @@ export function EmailLabView() {
             {[
               ["Abhishek Choudhary", "truefoundry.com"],
               ["Pratyush Kumar", "sarvam.ai"],
+              ["Neha Gupta", "keploy.io"],
+              ["Pranav Raj", "chatwoot.com"],
+              ["Harshil Mathur", "razorpay.com"],
               ["Rohit Agarwal", "portkey.ai"],
               ["Karan Vaidya", "composio.dev"],
               ["Ankit Nayan", "signoz.io"],
@@ -208,6 +339,29 @@ export function EmailLabView() {
                     : result.catch_all_status === "catch_all"
                     ? "Inconclusive (Catch-All MX)"
                     : "Not confirmed (Live DNS / Saved Sample Only)"}
+                </span>
+              </div>
+              <div className="flex flex-wrap gap-1.5 text-[11px] min-w-0 max-w-full">
+                <span
+                  className={`px-2 py-0.5 rounded-full font-medium border break-words max-w-full ${
+                    result.discovery_status === "public_evidence"
+                      ? "bg-emerald-50 text-emerald-800 border-emerald-200"
+                      : result.discovery_status === "inferred_from_team_oss"
+                      ? "bg-amber-50 text-amber-900 border-amber-200"
+                      : "bg-slate-100 text-slate-700 border-slate-200"
+                  }`}
+                >
+                  OSINT:{" "}
+                  {result.discovery_status === "public_evidence"
+                    ? "Publicly Found (OSS Matched)"
+                    : result.discovery_status === "inferred_from_team_oss"
+                    ? "Team-Pattern Guess Only (Founder Undisclosed)"
+                    : result.discovery_status === "inconclusive"
+                    ? "Inconclusive (OSS Network Error)"
+                    : "Unsupported by Live OSINT (Pattern & DNS Only)"}
+                </span>
+                <span className="px-2 py-0.5 rounded-full font-medium bg-slate-100 text-slate-700 border border-slate-200 break-words max-w-full">
+                  Inbox Verification: Never confirmed (MX/SPF/DMARC only; SMTP 250 ≠ delivery)
                 </span>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs bg-slate-50 rounded-xl p-3 sm:p-3.5 border border-slate-100 min-w-0">
@@ -387,9 +541,9 @@ export function EmailLabView() {
                   <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-2.5 text-[11px] text-slate-600 space-y-1 min-w-0 max-w-full break-words">
                     <div>
                       <strong className="font-semibold text-slate-800">
-                        Discovery Scope (Pattern & DNS Only):
+                        Discovery Scope (Unsupported — Pattern &amp; DNS Only):
                       </strong>{" "}
-                      Live PyPI/npm/GitHub queries run only on our 10 curated OSS domains;{" "}
+                      Live PyPI/npm/GitHub queries run only on our {ossIndexedCount} curated OSS domains;{" "}
                       <code className="break-all max-w-full">{result.domain}</code> is outside that live OSS index and uses pattern
                       heuristics + DNS checks without arbitrary domain crawling.
                     </div>

@@ -12,7 +12,7 @@ import {
   Search,
   Sparkles,
 } from "lucide-react";
-import type { EmailAngle, MatchedStartup } from "../types";
+import type { DataScopeStats, EmailAngle, MatchedStartup } from "../types";
 import { fieldCheckStatusLabel, recentFocusLabel, summarizeCitations } from "../utils/citations";
 
 interface PeopleViewProps {
@@ -20,6 +20,7 @@ interface PeopleViewProps {
   loading: boolean;
   savedOnly: boolean;
   draftsCount: number;
+  dataScope?: DataScopeStats;
   ollamaReachable: boolean;
   ollamaModel: string;
   useOllama: boolean;
@@ -39,6 +40,7 @@ export function PeopleView({
   loading,
   savedOnly,
   draftsCount,
+  dataScope,
   ollamaReachable,
   ollamaModel,
   useOllama,
@@ -136,8 +138,11 @@ export function PeopleView({
               {savedOnly ? "Saved Founders" : "People"}
             </h1>
             <p className="text-xs text-slate-600 mt-0.5">
-              {filtered.length} Indian startup founders ranked by prototype hybrid score (pool-relative
-              index 56–97, not calibrated fit probability)
+              {filtered.length} curated Indian startup founders · internal prototype ranker (Pool
+              56–97; self-authored diagnostic only — no independent human validation yet) ·{" "}
+              {dataScope
+                ? `${dataScope.all_four_fields_screened}/${dataScope.total_startups} full 4/4 automated HTML-screened (keyword co-occurrence ≠ human verification)`
+                : "HTML-screened citations shown per row"}
             </p>
           </div>
 
@@ -204,7 +209,7 @@ export function PeopleView({
                 </label>
               ) : (
                 <span className="text-[11px] text-slate-600">
-                  Template mode (grounded-nlg)
+                  Deterministic template mode (grounded-nlg · no live LLM)
                 </span>
               )}
               <button
@@ -214,7 +219,7 @@ export function PeopleView({
                 className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-[#0A45FF] hover:bg-[#0838D6] text-white text-xs font-medium disabled:opacity-60"
               >
                 {generating ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : null}
-                Start
+                {ollamaReachable && useOllama ? "Start Ollama Drafts" : "Start Template Drafts"}
               </button>
             </div>
           </div>
@@ -802,6 +807,12 @@ export function PeopleView({
             <option value="role_pitch">Angle: Direct Role Pitch</option>
           </select>
 
+          <span className="text-[11px] text-slate-600 px-1">
+            {ollamaReachable && useOllama
+              ? `Ollama (${ollamaModel} · experimental)`
+              : "Template mode (grounded-nlg · no live LLM)"}
+          </span>
+
           <button
             type="button"
             onClick={() => setSelectedIds([])}
@@ -824,7 +835,9 @@ export function PeopleView({
             ) : (
               <>
                 <Sparkles className="w-3.5 h-3.5" />
-                Generate {selectedIds.length} draft{selectedIds.length > 1 ? "s" : ""}
+                {ollamaReachable && useOllama
+                  ? `Generate ${selectedIds.length} draft${selectedIds.length > 1 ? "s" : ""}`
+                  : `Generate ${selectedIds.length} template draft${selectedIds.length > 1 ? "s" : ""}`}
               </>
             )}
           </button>

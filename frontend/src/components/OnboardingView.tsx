@@ -10,11 +10,12 @@ import {
   X,
 } from "lucide-react";
 import { api } from "../api";
-import type { ExtractedFacts, SampleProfile, UserProfile } from "../types";
+import type { DataScopeStats, ExtractedFacts, SampleProfile, UserProfile } from "../types";
 
 interface OnboardingViewProps {
   samples: SampleProfile[];
   startupsCount: number;
+  dataScope?: DataScopeStats;
   currentProfile: UserProfile | null;
   publicDemoMode: boolean;
   profileTtlHours: number;
@@ -61,6 +62,7 @@ function HighlightedPreview({
 export function OnboardingView({
   samples,
   startupsCount,
+  dataScope,
   currentProfile,
   publicDemoMode,
   profileTtlHours,
@@ -179,16 +181,17 @@ export function OnboardingView({
           <div>
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/85 border border-slate-200 text-xs font-medium text-slate-600 mb-3 shadow-xs">
               <Sparkles className="w-3.5 h-3.5 text-[#0A45FF]" />
-              Indian Startup Edition · 100% Open-Source · Zero API Keys
+              Curated {startupsCount}-Startup Indian Sample · MiniLM Ranking · Template Drafts
             </div>
             <h1 className="font-serif text-4xl md:text-5xl font-medium tracking-tight text-slate-900">
-              AI-Powered Outreach for{" "}
+              Curated Outreach Studio for{" "}
               <span className="italic text-[#0A45FF]">Indian Startups</span>
             </h1>
             <p className="mt-2 text-slate-600 max-w-2xl text-sm md:text-base">
-              Add your background to rank {startupsCount} curated Indian startup founders by
-              concrete shared stack and domain overlap, draft skill-checked cold notes, and track
-              outreach safely.
+              Add your background to rank {startupsCount} curated Indian startups (
+              {dataScope ? `${dataScope.all_four_fields_screened}/${startupsCount}` : `${startupsCount} curated`}{" "}
+              with 4/4 automated HTML keyword screening — keyword co-occurrence ≠ human verification),
+              generate deterministic template cold notes, and track outreach safely.
             </p>
           </div>
 
@@ -226,10 +229,10 @@ export function OnboardingView({
                 <strong>Delete My Data</strong> below.
               </p>
               {publicDemoMode && (
-                <p className="mt-2 text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-lg px-3 py-1.5">
-                  Shared demo notice: this server stores pasted/uploaded text temporarily. Prefer{" "}
-                  <strong>Quick try</strong> samples above instead of uploading sensitive personal
-                  documents.
+                <p className="mt-2 text-xs text-amber-900 bg-amber-50 border border-amber-200 rounded-lg px-3 py-1.5">
+                  Shared open demo notice: this server stores pasted/uploaded text temporarily
+                  using per-browser session tokens for isolation (not user authentication). Prefer{" "}
+                  <strong>Quick try</strong> samples above instead of sensitive personal documents.
                 </p>
               )}
 
@@ -338,7 +341,7 @@ export function OnboardingView({
 
             <div className="flex items-center justify-between pt-2">
               <p className="text-xs text-slate-600">
-                Prototype ranker: MiniLM semantic + BM25 + affinity (RRF, pool-relative)
+                Internal prototype ranker (MiniLM semantic + BM25 + affinity; self-authored diagnostic only — zero independent human validation yet)
               </p>
               <button
                 onClick={handleSubmit}

@@ -229,7 +229,7 @@ def main() -> None:
         page.wait_for_url("**/#/people", timeout=20000)
         page.get_by_text("Top 5 startup founder matches").wait_for(timeout=15000)
         live_msg = page.locator('[role="status"][aria-live="polite"]').first.inner_text()
-        assert "Ranked 35" in live_msg or "people" in live_msg.lower(), f"Missing screen-reader live announcement: {live_msg!r}"
+        assert "Ranked 50" in live_msg or "people" in live_msg.lower(), f"Missing screen-reader live announcement: {live_msg!r}"
         _assert_a11y(page, "people-table")
 
         # 4. Inspect ProfileDrawer via Inspect button -> verify focus moves into dialog & closes with Escape
@@ -252,7 +252,7 @@ def main() -> None:
         page.locator('button[aria-label="Dashboard"]').click()
         page.wait_for_url("**/#/dashboard", timeout=10000)
         page.get_by_role("heading", name="Dashboard").wait_for(timeout=10000)
-        page.get_by_text("Browse all 35 matches").wait_for(timeout=10000)
+        page.get_by_text("Browse all 50 matches").wait_for(timeout=10000)
         _assert_a11y(page, "dashboard")
 
         page.locator('button[aria-label="Saved Founders"]').click()
@@ -261,8 +261,8 @@ def main() -> None:
         page.locator('button[aria-label="People (Table & Dossier)"]').click()
         page.wait_for_url("**/#/people", timeout=10000)
 
-        # 7. Quick Start Top 5 drafts -> Messages -> Test Send -> Outbox -> Tracker
-        page.get_by_role("button", name="Start", exact=True).click()
+        # 7. Quick Start Top 5 template drafts -> Messages -> Test Send -> Outbox -> Tracker
+        page.get_by_role("button", name="Start Template Drafts", exact=True).click()
         page.wait_for_url("**/#/messages", timeout=20000)
         page.get_by_text("Token & Metric Check Passed").first.wait_for(timeout=10000)
         page.get_by_text("Deterministic Template (grounded-nlg)").first.wait_for(timeout=10000)
@@ -290,6 +290,8 @@ def main() -> None:
         page.go_forward()
         page.wait_for_url("**/#/email-lab", timeout=10000)
         _assert_a11y(page, "email-lab")
+        page.get_by_text("Discovery & Verification Coverage").wait_for(timeout=10000)
+        page.get_by_text("Direct Summary: Cost per 1,000 Founders").wait_for(timeout=10000)
 
         # 9. Mandatory Email Discovery assertions: deterministic public_disclosed + pattern_guess + live unmocked call
         mock_mode = {"kind": "public_disclosed"}
@@ -597,7 +599,7 @@ def main() -> None:
             f"Browser errors detected: console={console_errors}, page={page_errors}, http={http_errors}"
         )
     print(
-        f"Playwright E2E + Accessibility (WCAG A/AA axe-core, keyboard & aria-live) + Responsive (1440x900, 390x844, 320x568) PASSED (commit={expected_commit})"
+        f"Playwright E2E + automated WCAG 2.0/2.1 Level A/AA (axe-core), keyboard & aria-live + Responsive (1440x900, 390x844, 320x568) PASSED (commit={expected_commit})"
     )
 
 

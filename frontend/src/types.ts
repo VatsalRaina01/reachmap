@@ -260,6 +260,18 @@ export interface EmailResearchRecord {
   notes: string;
 }
 
+export interface DataScopeStats {
+  total_startups: number;
+  records_with_field_sources: number;
+  all_four_fields_screened: number;
+  founder_role_colocated: number;
+  records_url_only: number;
+  human_reviewed_count: number;
+  oss_indexed_count: number;
+  oss_indexed_domains: string[];
+  pattern_dns_only_count: number;
+}
+
 export interface EmailResearchSample {
   researched_at: string;
   methodology: string;
@@ -273,6 +285,11 @@ export interface EmailResearchSample {
     smtp_non_catch_all_accepted_founders?: number;
     avg_manual_research_minutes_per_founder?: number;
     automated_probe_seconds_per_domain?: number;
+  };
+  live_oss_coverage?: {
+    oss_indexed_domains: string[];
+    oss_indexed_count: number;
+    curated_startups_count: number;
   };
   records: EmailResearchRecord[];
 }
@@ -289,4 +306,5 @@ export interface HealthInfo {
   public_demo_mode?: boolean;
   smtp_self_enabled?: boolean;
   profile_ttl_hours?: number;
+  data_scope?: DataScopeStats;
 }

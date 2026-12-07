@@ -6,13 +6,16 @@ import {
   Sparkles,
   Users,
 } from "lucide-react";
-import type { EmailDraft, MatchedStartup, OutreachItem, UserProfile } from "../types";
+import type { DataScopeStats, EmailDraft, MatchedStartup, OutreachItem, UserProfile } from "../types";
 
 interface DashboardViewProps {
   profile: UserProfile;
   matches: MatchedStartup[];
   drafts: EmailDraft[];
   outreach: OutreachItem[];
+  dataScope?: DataScopeStats;
+  ollamaReachable?: boolean;
+  useOllama?: boolean;
   onOpenMessages: () => void;
   onOpenPeople: () => void;
   onOpenPipeline: () => void;
@@ -26,6 +29,9 @@ export function DashboardView({
   matches,
   drafts,
   outreach,
+  dataScope,
+  ollamaReachable = false,
+  useOllama = false,
   onOpenMessages,
   onOpenPeople,
   onOpenPipeline,
@@ -65,8 +71,9 @@ export function DashboardView({
           <div className="min-w-0">
             <h1 className="font-serif text-2xl font-medium text-slate-900">Dashboard</h1>
             <p className="text-xs text-slate-600 mt-0.5 break-words">
-              Welcome back, {profile.extracted.name || "Builder"} · {matches.length} Indian startup
-              founders ranked for your profile
+              Welcome back, {profile.extracted.name || "Builder"} · {matches.length} curated Indian
+              startups ({dataScope ? `${dataScope.all_four_fields_screened}/${matches.length}` : "curated"}{" "}
+              4/4 HTML-screened · automated keyword check ≠ human proof · internal prototype ranker)
             </p>
           </div>
           {readyDrafts.length === 0 && matches.length > 0 && (
@@ -75,7 +82,7 @@ export function DashboardView({
               className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#0A45FF] hover:bg-[#0838D6] text-white text-xs font-medium shadow-sm"
             >
               <Sparkles className="w-3.5 h-3.5" />
-              Auto-draft top 5 matches
+              {ollamaReachable && useOllama ? "Draft Top 5 (Ollama Experimental)" : "Draft Top 5 (Template)"}
             </button>
           )}
         </div>
@@ -116,7 +123,7 @@ export function DashboardView({
                       onClick={onQuickDraftTop5}
                       className="px-3 py-1.5 rounded-lg bg-[#0A45FF] text-white text-xs font-medium"
                     >
-                      Draft Top 5
+                      {ollamaReachable && useOllama ? "Draft Top 5 (Ollama)" : "Draft Top 5 (Template)"}
                     </button>
                   </div>
                 </div>
