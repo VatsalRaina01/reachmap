@@ -112,45 +112,65 @@ jobs:
           HAS_SSH_KEY: ${{ secrets.EC2_SSH_KEY != '' }}
           EC2_HOST: ${{ secrets.EC2_HOST || '13.205.173.135' }}
           EC2_USER: ${{ secrets.EC2_USER || 'ubuntu' }}
+          EC2_SSH_KNOWN_HOSTS: ${{ secrets.EC2_SSH_KNOWN_HOSTS }}
         run: |
           if [ "$HAS_SSH_KEY" = "true" ]; then
             mkdir -p ~/.ssh
+            chmod 700 ~/.ssh
+            trap 'rm -f ~/.ssh/deploy_key ~/.ssh/known_hosts' EXIT
+            if [ -n "$EC2_SSH_KNOWN_HOSTS" ]; then
+              printf '%s\n' "$EC2_SSH_KNOWN_HOSTS" > ~/.ssh/known_hosts
+            elif [ "$EC2_HOST" = "13.205.173.135" ]; then
+              printf '%s\n' \
+                '13.205.173.135 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILdj5xBRxuqqz6FCzDGpMMQZN7LSkDW8MAr60z63OBW/' \
+                '13.205.173.135 ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBFUlW33CGucPJJUDHkViPMXVHhYKjm/2Sleq0orr2XPup9zEz8ZJ4CsRl8Nf8QGeY+svvsK7mppSr320YQwr3Jk=' \
+                > ~/.ssh/known_hosts
+            else
+              echo "::error::EC2_SSH_KNOWN_HOSTS secret must be configured when EC2_HOST is customized ($EC2_HOST)."
+              exit 1
+            fi
+            chmod 600 ~/.ssh/known_hosts
             printf '%s\n' "${{ secrets.EC2_SSH_KEY }}" > ~/.ssh/deploy_key
             chmod 600 ~/.ssh/deploy_key
-            ssh -o StrictHostKeyChecking=no -i ~/.ssh/deploy_key "${EC2_USER}@${EC2_HOST}" \
+            ssh -o StrictHostKeyChecking=yes -o UserKnownHostsFile=~/.ssh/known_hosts -o IdentitiesOnly=yes \
+              -i ~/.ssh/deploy_key "${EC2_USER}@${EC2_HOST}" \
               "cd ~/reachmap && git fetch origin main && git checkout -B main origin/main && bash deploy/deploy_prod.sh"
-            rm -f ~/.ssh/deploy_key
             echo "deployed=true" >> "$GITHUB_OUTPUT"
           else
-            echo "EC2_SSH_KEY secret not set; skipping remote SSH pull and verifying public HTTPS state."
+            echo "EC2_SSH_KEY secret not set; skipping remote SSH pull and enforcing strict commit parity on live HTTPS."
             echo "deployed=false" >> "$GITHUB_OUTPUT"
           fi
       - name: Verify live hosted demo /api/health, MiniLM ranker, and live OSS lookup
         env:
           INPUT_COMMIT: ${{ inputs.expect_commit }}
           AUTO_DEPLOYED: ${{ steps.autodeploy.outputs.deployed }}
-          ENFORCE_VAR: ${{ vars.ENFORCE_DEPLOYED_SHA }}
           TARGET_SHA: ${{ github.sha }}
         run: |
           python -m pip install --upgrade pip >/dev/null
-          COMMIT_ARG=""
-          if [ -n "$INPUT_COMMIT" ]; then
-            COMMIT_ARG="--expect-commit ${INPUT_COMMIT::7}"
-          elif [ "$AUTO_DEPLOYED" = "true" ] || [ "$ENFORCE_VAR" = "true" ]; then
-            COMMIT_ARG="--expect-commit ${TARGET_SHA::7}"
+          TARGET_COMMIT="${INPUT_COMMIT:-$TARGET_SHA}"
+          EXPECT_SHORT="${TARGET_COMMIT::7}"
+          if [ "$AUTO_DEPLOYED" != "true" ] && [ -z "$INPUT_COMMIT" ]; then
+            echo "Waiting up to 180s for live /api/health to report deployed_commit=${EXPECT_SHORT}..."
+            python - <<'PY'
+          import json, os, time, urllib.request
+          expect_short = (os.environ.get("INPUT_COMMIT") or os.environ["TARGET_SHA"])[:7]
+          url = "https://vatsal-reachmap.13-205-173-135.sslip.io/api/health"
+          for attempt in range(12):
+              try:
+                  h = json.loads(urllib.request.urlopen(url, timeout=15).read())
+                  deployed = str(h.get("deployed_commit", "unknown"))
+                  if deployed == expect_short:
+                      print(f"Live demo matched deployed_commit={deployed} on check {attempt + 1}.")
+                      break
+                  print(f"Check {attempt + 1}/12: live deployed_commit={deployed}, expected={expect_short}")
+              except Exception as exc:
+                  print(f"Check {attempt + 1}/12: /api/health fetch failed ({exc})")
+              if attempt < 11:
+                  time.sleep(15)
+          PY
           fi
           python backend/scripts/check_hosted_health.py https://vatsal-reachmap.13-205-173-135.sslip.io \
-            $COMMIT_ARG \
+            --expect-commit "$EXPECT_SHORT" \
             --expect-embedding-mode "${{ inputs.expect_embedding_mode || 'all-MiniLM-L6-v2' }}" \
             --verify-rank \
             --verify-live-oss
-          python - <<'PY'
-          import json, os, urllib.request
-          h = json.loads(urllib.request.urlopen("https://vatsal-reachmap.13-205-173-135.sslip.io/api/health", timeout=15).read())
-          head_short = os.environ["TARGET_SHA"][:7]
-          deployed = str(h.get("deployed_commit", "unknown"))
-          if deployed != head_short:
-              print(f"::warning::Live demo deployed_commit={deployed} lags repo HEAD={head_short}. Run deploy/deploy_prod.sh on EC2 and re-verify.")
-          else:
-              print(f"Live demo deployed_commit={deployed} matches repo HEAD={head_short}.")
-          PY
