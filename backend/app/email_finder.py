@@ -67,7 +67,7 @@ COST_TIERS: list[CostTier] = [
         ),
         accuracy_note=(
             "35% routing fraction is a planning assumption, not measured; catch-all Google Workspace / "
-            "M365 domains (34/35 in our audited sample) still leave pattern guesses probabilistic."
+            "M365 domains in curated startup samples still leave pattern guesses probabilistic."
         ),
         source_url="https://emailverifier.reoon.com/",
         source_accessed="2026-12-06",
@@ -213,8 +213,22 @@ def _mask_local_part(local: str) -> str:
 def get_founder_email_research_sample() -> dict:
     """Load the curated, masked founder-email OSINT & canary-verification research sample."""
     if not RESEARCH_SAMPLE_PATH.exists():
-        return {"researched_at": "", "methodology": "", "summary": {}, "records": []}
-    return json.loads(RESEARCH_SAMPLE_PATH.read_text(encoding="utf-8"))
+        payload = {"researched_at": "", "methodology": "", "summary": {}, "records": []}
+    else:
+        payload = json.loads(RESEARCH_SAMPLE_PATH.read_text(encoding="utf-8"))
+    startups_path = RESEARCH_SAMPLE_PATH.parent / "indian_startups.json"
+    startups_count = 0
+    if startups_path.exists():
+        try:
+            startups_count = len(json.loads(startups_path.read_text(encoding="utf-8")))
+        except Exception:
+            startups_count = 0
+    payload["live_oss_coverage"] = {
+        "oss_indexed_domains": sorted(OSS_SOURCE_SPECS.keys()),
+        "oss_indexed_count": len(OSS_SOURCE_SPECS),
+        "curated_startups_count": startups_count,
+    }
+    return payload
 
 
 def _lookup_research_for_domain(clean_domain: str) -> dict | None:
@@ -268,6 +282,40 @@ OSS_SOURCE_SPECS: dict[str, dict] = {
     "100ms.live": {
         "npm": ["@100mslive/hms-video-react"],
         "team_tokens": ["kshitij", "gupta", "aniket", "yogesh", "eswar", "vishal", "saptarshi", "saikat"],
+    },
+    "chatwoot.com": {
+        "github": [{"repo": "chatwoot/chatwoot", "author": "pranavrajs", "owner_name": "Pranav Raj"}],
+        "team_tokens": ["pranav", "raj", "sojan", "jose", "pranavrajs"],
+    },
+    "keploy.io": {
+        "npm": ["@keploy/sdk"],
+        "team_tokens": ["neha", "gupta", "shubham", "jain", "nehagup"],
+    },
+    "frappe.io": {
+        "github": [{"repo": "frappe/frappe", "author": "rmehta", "owner_name": "Rushabh Mehta"}],
+        "pypi": ["frappe-bench"],
+        "team_tokens": ["rushabh", "mehta", "nabin", "hait", "rmehta"],
+    },
+    "plane.so": {
+        "github": [{"repo": "makeplane/plane", "author": "vihar", "owner_name": "Vihar Kurama"}],
+        "team_tokens": ["vamsi", "vihar", "kurama"],
+    },
+    "tooljet.com": {
+        "github": [{"repo": "ToolJet/ToolJet", "author": "arpitnath"}],
+        "team_tokens": ["navaneeth", "arpit", "nath"],
+    },
+    "zerodha.com": {
+        "github": [{"repo": "zerodha/pykiteconnect", "author": "knadh", "owner_name": "Kailash Nadh"}],
+        "pypi": ["kiteconnect"],
+        "team_tokens": ["nithin", "kamath", "kailash", "nadh", "knadh"],
+    },
+    "razorpay.com": {
+        "npm": ["razorpay"],
+        "team_tokens": ["harshil", "mathur", "shashank", "kumar", "vivek", "shindhe", "neha", "singhal"],
+    },
+    "postman.com": {
+        "npm": ["newman"],
+        "team_tokens": ["abhinav", "asthana", "abhijit", "kane", "ankit", "sobti"],
     },
 }
 
@@ -381,6 +429,20 @@ def _matches_founder_identity(
                 f"{first[0]}.{last}",
             }
         )
+    for tok_cand in (
+        re.sub(r"[^a-z0-9]", "", handle_hint.lower()),
+        re.sub(r"[^a-z0-9]", "", author_label.lower()),
+    ):
+        if last and (
+            tok_cand == f"{first}{last}"
+            or (
+                len(tok_cand) >= len(first) + 2
+                and tok_cand.startswith(first)
+                and last.startswith(tok_cand[len(first) :])
+            )
+        ):
+            return True
+
     if local_lower in exact_locals:
         # Avoid matching a distinct explicit single first name when local-part wasn't qualified by last name/initial
         if len(label_tokens) == 1 and label_tokens[0] not in exact_locals and local_lower == first and len(local_lower) < 5:
@@ -393,9 +455,6 @@ def _matches_founder_identity(
     if not last and first in local_tokens:
         return True
 
-    handle_clean = re.sub(r"[^a-z0-9]", "", handle_hint.lower())
-    if last and handle_clean == f"{first}{last}":
-        return True
     return False
 
 
@@ -566,7 +625,7 @@ def _discover_live_oss_emails(
         if "@" not in addr or "noreply" in addr or "example." in addr:
             continue
         local, dom = addr.split("@", 1)
-        if not local or not dom:
+        if not local or not dom or "+" in local:
             continue
         masked = _mask_email_address(addr)
         source_url = rec["source_url"]
@@ -1080,7 +1139,7 @@ def verify_email_pattern(
 
     if allowed_live_domains is not None and clean_domain not in allowed_live_domains:
         raise ValueError(
-            f"Domain '{clean_domain}' is outside the 35 curated startup domains. Live network checks are "
+            f"Domain '{clean_domain}' is outside the {len(allowed_live_domains)} curated startup domains. Live network checks are "
             "restricted to curated startup domains; toggle off 'Live DNS lookup' for offline patterns."
         )
     _assert_public_routable_host(clean_domain)

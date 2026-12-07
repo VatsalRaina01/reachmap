@@ -157,7 +157,7 @@ def run_walkthrough() -> None:
 |---|---|---|---|---|---|
 {top5_rows}
 
-*(Important: Pool Index values normalize across the current 35-company set and are not calibrated probabilities of hiring fit.)*
+*(Important: Pool Index values normalize across the current {len(ranked)}-company curated set and are not calibrated probabilities of hiring fit.)*
 
 ---
 

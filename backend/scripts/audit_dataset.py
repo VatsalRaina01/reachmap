@@ -1,4 +1,4 @@
-"""Reproducible audit script for ReachMap's 35-startup dataset.
+"""Reproducible audit script for ReachMap's curated Indian startup dataset.
 
 Runs polite HTTP reachability checks and read-only DNS (MX/SPF/DMARC) checks
 against every curated startup domain, saving measured results to data/dataset_audit_report.json.

@@ -626,12 +626,16 @@
       "https://raga.ai",
       "https://github.com/raga-ai-hub/RagaAI-Catalyst",
       "https://www.piventures.in/portfolio/raga-ai",
-      "https://raga.ai/about"
+      "https://www.thesaasnews.com/news/ragaai-raises-4-7-million-in-seed-round/"
     ],
-    "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
     "field_sources": {
       "founder": [
-        "https://www.piventures.in/portfolio/raga-ai"
+        "https://www.piventures.in/portfolio/raga-ai",
+        "https://www.thesaasnews.com/news/ragaai-raises-4-7-million-in-seed-round/"
+      ],
+      "stage_and_location": [
+        "https://www.thesaasnews.com/news/ragaai-raises-4-7-million-in-seed-round/"
       ],
       "product_and_stack": [
         "https://github.com/raga-ai-hub/RagaAI-Catalyst",
@@ -644,6 +648,7 @@
     "last_checked": "2026-12-07",
     "field_checks": {
       "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
       "product_and_stack": "html_tokens_screened",
       "recent_hook": "html_tokens_screened"
     }
@@ -1273,12 +1278,17 @@
     "source_urls": [
       "https://last9.io",
       "https://last9.io/about",
-      "https://last9.io/about-us"
+      "https://last9.io/blog/announcing-our-series-a/",
+      "https://www.peakxv.com/companies/last9"
     ],
-    "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
     "field_sources": {
       "founder": [
-        "https://last9.io/about"
+        "https://last9.io/about",
+        "https://last9.io/blog/announcing-our-series-a/"
+      ],
+      "stage_and_location": [
+        "https://last9.io/blog/announcing-our-series-a/"
       ],
       "product_and_stack": [
         "https://last9.io/about",
@@ -1291,6 +1301,7 @@
     "last_checked": "2026-12-07",
     "field_checks": {
       "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
       "product_and_stack": "html_tokens_screened",
       "recent_hook": "html_tokens_screened"
     }
@@ -1300,8 +1311,9 @@
     "company": "Atlan",
     "domain": "atlan.com",
     "website": "https://atlan.com",
-    "hq_city": "Bengaluru",
+    "hq_city": "New Delhi",
     "india_hubs": [
+      "New Delhi",
       "Bengaluru",
       "Mumbai"
     ],
@@ -1367,14 +1379,19 @@
     },
     "source_urls": [
       "https://atlan.com",
-      "https://atlan.com/about",
-      "https://atlan.com/about-us",
-      "https://www.peakxv.com/companies/atlan"
+      "https://atlan.com/atlan-raises-105m-funding/",
+      "https://www.peakxv.com/companies/atlan",
+      "https://startupmap.in/startups/atlan"
     ],
-    "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
     "field_sources": {
       "founder": [
-        "https://www.peakxv.com/companies/atlan"
+        "https://www.peakxv.com/companies/atlan",
+        "https://startupmap.in/startups/atlan"
+      ],
+      "stage_and_location": [
+        "https://startupmap.in/startups/atlan",
+        "https://atlan.com/atlan-raises-105m-funding/"
       ],
       "product_and_stack": [
         "https://atlan.com"
@@ -1386,6 +1403,7 @@
     "last_checked": "2026-12-07",
     "field_checks": {
       "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
       "product_and_stack": "html_tokens_screened",
       "recent_hook": "html_tokens_screened"
     }
@@ -1421,7 +1439,7 @@
       "PromptQL",
       "Compilers"
     ],
-    "recent_hook": "Pioneering PromptQL to execute accurate natural-language queries over complex relational schemas without hallucinations.",
+    "recent_hook": "PromptQL brings shared context architecture and multiplayer AI agents alongside the Hasura GraphQL Engine and Data Delivery Network.",
     "source_notes": "Official Hasura site (hasura.io redirects to promptql.io for PromptQL) and GitHub graphql-engine repo",
     "founder": {
       "name": "Tanmai Gopal",
@@ -1461,17 +1479,37 @@
     },
     "source_urls": [
       "https://hasura.io",
-      "https://github.com/hasura/graphql-engine"
+      "https://github.com/hasura/graphql-engine",
+      "https://hasura.io/blog/seriesc-100m-graphql-for-everyone",
+      "https://promptql.io/about",
+      "https://startupmap.in/startups/hasura",
+      "https://promptql.io"
     ],
-    "last_verified": "Automated HTML screening: 1/1 fields (founder unmapped; 2026-12-07)",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
     "field_sources": {
+      "founder": [
+        "https://hasura.io/blog/seriesc-100m-graphql-for-everyone",
+        "https://startupmap.in/startups/hasura"
+      ],
+      "stage_and_location": [
+        "https://startupmap.in/startups/hasura",
+        "https://hasura.io/blog/seriesc-100m-graphql-for-everyone"
+      ],
       "product_and_stack": [
-        "https://github.com/hasura/graphql-engine"
+        "https://github.com/hasura/graphql-engine",
+        "https://promptql.io/about"
+      ],
+      "recent_hook": [
+        "https://promptql.io/about",
+        "https://promptql.io"
       ]
     },
     "last_checked": "2026-12-07",
     "field_checks": {
-      "product_and_stack": "html_tokens_screened"
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
     }
   },
   {
@@ -1504,7 +1542,7 @@
       "Voicebots",
       "Enterprise SaaS"
     ],
-    "recent_hook": "Scaling AI phonebots and automated QA pipelines across Indian fintech, edtech, and healthcare enterprises.",
+    "recent_hook": "Shipping AI Phone Call Agent, human-like AI Voicebot, real-time assist, and 100% automated QA across contact center conversations.",
     "source_notes": "Company site (convin.ai) and Series A announcements",
     "founder": {
       "name": "Ashish Santhalia",
@@ -1555,7 +1593,7 @@
       "https://convin.ai/about-us",
       "https://kalaari.com/portfolio/convin"
     ],
-    "last_verified": "Automated HTML screening: 3/4 fields (founder+role co-located; 2026-12-07)",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
     "field_sources": {
       "founder": [
         "https://kalaari.com/portfolio/convin"
@@ -1577,7 +1615,7 @@
       "founder": "html_tokens_screened",
       "stage_and_location": "html_tokens_screened",
       "product_and_stack": "html_tokens_screened",
-      "recent_hook": "http_ok_partial_match"
+      "recent_hook": "html_tokens_screened"
     }
   },
   {
@@ -1653,15 +1691,18 @@
     "source_urls": [
       "https://www.observe.ai",
       "https://www.ycombinator.com/companies/observe-ai",
-      "https://www.observe.ai/about-us"
+      "https://www.observe.ai/about-us",
+      "https://www.observe.ai/blog/125m-series-c-to-accelerate-every-contact-center-into-the-ai-empowered-era"
     ],
-    "last_verified": "Automated HTML screening: 3/4 fields (founder+role co-located; 2026-12-07)",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
     "field_sources": {
       "founder": [
-        "https://www.ycombinator.com/companies/observe-ai"
+        "https://www.ycombinator.com/companies/observe-ai",
+        "https://www.observe.ai/blog/125m-series-c-to-accelerate-every-contact-center-into-the-ai-empowered-era"
       ],
       "stage_and_location": [
-        "https://www.ycombinator.com/companies/observe-ai"
+        "https://www.ycombinator.com/companies/observe-ai",
+        "https://www.observe.ai/blog/125m-series-c-to-accelerate-every-contact-center-into-the-ai-empowered-era"
       ],
       "product_and_stack": [
         "https://www.ycombinator.com/companies/observe-ai",
@@ -1675,7 +1716,7 @@
     "last_checked": "2026-12-07",
     "field_checks": {
       "founder": "html_tokens_screened",
-      "stage_and_location": "http_ok_partial_match",
+      "stage_and_location": "html_tokens_screened",
       "product_and_stack": "html_tokens_screened",
       "recent_hook": "html_tokens_screened"
     }
@@ -1751,12 +1792,18 @@
     "source_urls": [
       "https://murf.ai",
       "https://murf.ai/about",
-      "https://murf.ai/about-us"
+      "https://murf.ai/blog/series-a-announcement",
+      "https://www.elevationcapital.com/investment/murf-ai"
     ],
-    "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)",
+    "last_verified": "Automated HTML screening: 3/4 fields (founder+role co-located; 2026-12-07)",
     "field_sources": {
       "founder": [
-        "https://murf.ai/about"
+        "https://murf.ai/about",
+        "https://www.elevationcapital.com/investment/murf-ai"
+      ],
+      "stage_and_location": [
+        "https://www.elevationcapital.com/investment/murf-ai",
+        "https://murf.ai/blog/series-a-announcement"
       ],
       "product_and_stack": [
         "https://murf.ai",
@@ -1769,6 +1816,7 @@
     "last_checked": "2026-12-07",
     "field_checks": {
       "founder": "html_tokens_screened",
+      "stage_and_location": "http_ok_partial_match",
       "product_and_stack": "html_tokens_screened",
       "recent_hook": "html_tokens_screened"
     }
@@ -1845,13 +1893,18 @@
     "source_urls": [
       "https://hoppscotch.io",
       "https://github.com/hoppscotch/hoppscotch",
-      "https://hoppscotch.io/about",
-      "https://dev.to/liyasthomas"
+      "https://dev.to/liyasthomas",
+      "https://fossunited.org/blog/interview/liyas-thomas",
+      "https://www.indianstartuptimes.com/startup-deep-dive/hoppscotch-deep-dive/"
     ],
-    "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)",
+    "last_verified": "Automated HTML screening: 3/4 fields (founder+role co-located; 2026-12-07)",
     "field_sources": {
       "founder": [
-        "https://dev.to/liyasthomas"
+        "https://dev.to/liyasthomas",
+        "https://fossunited.org/blog/interview/liyas-thomas"
+      ],
+      "stage_and_location": [
+        "https://www.indianstartuptimes.com/startup-deep-dive/hoppscotch-deep-dive/"
       ],
       "product_and_stack": [
         "https://github.com/hoppscotch/hoppscotch"
@@ -1863,6 +1916,7 @@
     "last_checked": "2026-12-07",
     "field_checks": {
       "founder": "html_tokens_screened",
+      "stage_and_location": "http_ok_partial_match",
       "product_and_stack": "html_tokens_screened",
       "recent_hook": "html_tokens_screened"
     }
@@ -1944,24 +1998,32 @@
     },
     "source_urls": [
       "https://www.100ms.live",
-      "https://www.100ms.live/about"
+      "https://www.100ms.live/about",
+      "https://www.100ms.live/blog/series-a-funding-announcement",
+      "https://entrackr.com/2022/01/exclusive-accel-backed-100ms-in-talks-to-raise-over-15-mn-in-a-new-round/"
     ],
-    "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
     "field_sources": {
       "founder": [
         "https://www.100ms.live/about"
+      ],
+      "stage_and_location": [
+        "https://entrackr.com/2022/01/exclusive-accel-backed-100ms-in-talks-to-raise-over-15-mn-in-a-new-round/",
+        "https://www.100ms.live/blog/series-a-funding-announcement"
       ],
       "product_and_stack": [
         "https://www.100ms.live/about",
         "https://www.100ms.live"
       ],
       "recent_hook": [
-        "https://www.100ms.live"
+        "https://www.100ms.live",
+        "https://www.100ms.live/about"
       ]
     },
     "last_checked": "2026-12-07",
     "field_checks": {
       "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
       "product_and_stack": "html_tokens_screened",
       "recent_hook": "html_tokens_screened"
     }
@@ -2186,7 +2248,7 @@
       "Bengaluru"
     ],
     "remote_friendly": false,
-    "stage": "Seed",
+    "stage": "Series A",
     "sector": "Enterprise AI & Voice Agents",
     "one_liner": "Custom enterprise AI and human-like voice agents designed to automate complex sales, support, and ops workflows.",
     "why_work_here": "Early engineering team backed by seasoned Bengaluru company builder Mukesh Bansal (Myntra, Cult.fit).",
@@ -2251,15 +2313,18 @@
     },
     "source_urls": [
       "https://www.nuplay.ai",
+      "https://www.nuplay.ai/company",
       "https://www.nuplay.ai/recognitions/gartner-names-nuplay-ai-in-its-2026-emerging-tech-impact-radar-india",
       "https://en.wikipedia.org/wiki/Mukesh_Bansal"
     ],
-    "last_verified": "Automated HTML screening: 2/4 fields (founder name only (role token missing nearby); 2026-12-07)",
+    "last_verified": "Automated HTML screening: 3/4 fields (founder+role co-located; 2026-12-07)",
     "field_sources": {
       "founder": [
+        "https://www.nuplay.ai/company",
         "https://en.wikipedia.org/wiki/Mukesh_Bansal"
       ],
       "stage_and_location": [
+        "https://www.nuplay.ai/company",
         "https://www.nuplay.ai"
       ],
       "product_and_stack": [
@@ -2272,8 +2337,8 @@
     },
     "last_checked": "2026-12-07",
     "field_checks": {
-      "founder": "http_ok_partial_match",
-      "stage_and_location": "http_ok_token_not_found",
+      "founder": "html_tokens_screened",
+      "stage_and_location": "http_ok_partial_match",
       "product_and_stack": "html_tokens_screened",
       "recent_hook": "html_tokens_screened"
     }
@@ -2374,7 +2439,7 @@
       "Bengaluru"
     ],
     "remote_friendly": false,
-    "stage": "Growth",
+    "stage": "Acquired",
     "sector": "FinTech & API Infrastructure",
     "one_liner": "API infrastructure powering India Stack integrations—UPI payments, Account Aggregator, BBPS, and financial data pipes.",
     "why_work_here": "Clean developer-first fintech API engineering in Bengaluru with deep ties to Aadhaar/India Stack builders.",
@@ -2443,24 +2508,30 @@
     "source_urls": [
       "https://setu.co",
       "https://setu.co/about",
-      "https://setu.co/team",
+      "https://setu.co/contact-sales",
       "https://lsip.com/company/setu/"
     ],
-    "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
     "field_sources": {
       "founder": [
+        "https://lsip.com/company/setu/"
+      ],
+      "stage_and_location": [
+        "https://setu.co/contact-sales",
         "https://lsip.com/company/setu/"
       ],
       "product_and_stack": [
         "https://setu.co/about"
       ],
       "recent_hook": [
-        "https://setu.co/about"
+        "https://setu.co/about",
+        "https://setu.co/contact-sales"
       ]
     },
     "last_checked": "2026-12-07",
     "field_checks": {
       "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
       "product_and_stack": "html_tokens_screened",
       "recent_hook": "html_tokens_screened"
     }
@@ -2544,16 +2615,17 @@
     },
     "source_urls": [
       "https://www.ultrahuman.com",
-      "https://en.wikipedia.org/wiki/Ultrahuman"
+      "https://en.wikipedia.org/wiki/Ultrahuman",
+      "https://www.digitalhealthnews.com/wearable-healthtech-startup-ultrahuman-set-to-raise-60-mn-in-funding-led-by-qualcomm-ventures"
     ],
-    "last_verified": "Automated HTML screening: 3/4 fields (founder+role co-located; 2026-12-07)",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
     "field_sources": {
       "founder": [
         "https://en.wikipedia.org/wiki/Ultrahuman"
       ],
       "stage_and_location": [
-        "https://www.ultrahuman.com",
-        "https://en.wikipedia.org/wiki/Ultrahuman"
+        "https://en.wikipedia.org/wiki/Ultrahuman",
+        "https://www.digitalhealthnews.com/wearable-healthtech-startup-ultrahuman-set-to-raise-60-mn-in-funding-led-by-qualcomm-ventures"
       ],
       "product_and_stack": [
         "https://www.ultrahuman.com",
@@ -2567,7 +2639,7 @@
     "last_checked": "2026-12-07",
     "field_checks": {
       "founder": "html_tokens_screened",
-      "stage_and_location": "http_ok_partial_match",
+      "stage_and_location": "html_tokens_screened",
       "product_and_stack": "html_tokens_screened",
       "recent_hook": "html_tokens_screened"
     }
@@ -2582,7 +2654,7 @@
       "Bengaluru"
     ],
     "remote_friendly": true,
-    "stage": "Series B",
+    "stage": "Series C",
     "sector": "InsurTech & Health Benefits",
     "one_liner": "Modern employee health insurance and telehealth platform automating claims and preventive care for Indian startups.",
     "why_work_here": "Strong product-engineering culture in Bengaluru automating fragmented health/insurance workflows with clean UX.",
@@ -2649,24 +2721,32 @@
     "source_urls": [
       "https://www.plumhq.com",
       "https://www.plumhq.com/about",
-      "https://www.plumhq.com/team"
+      "https://www.peakxv.com/companies/plum",
+      "https://startupmap.in/startups/plum"
     ],
-    "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
     "field_sources": {
       "founder": [
-        "https://www.plumhq.com/about"
+        "https://www.plumhq.com/about",
+        "https://www.peakxv.com/companies/plum"
+      ],
+      "stage_and_location": [
+        "https://www.plumhq.com/about",
+        "https://startupmap.in/startups/plum"
       ],
       "product_and_stack": [
         "https://www.plumhq.com",
         "https://www.plumhq.com/about"
       ],
       "recent_hook": [
-        "https://www.plumhq.com"
+        "https://www.plumhq.com",
+        "https://www.peakxv.com/companies/plum"
       ]
     },
     "last_checked": "2026-12-07",
     "field_checks": {
       "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
       "product_and_stack": "html_tokens_screened",
       "recent_hook": "html_tokens_screened"
     }
@@ -2803,7 +2883,7 @@
       "Mobile",
       "Consumer"
     ],
-    "recent_hook": "Scaling automated UPI micro-savings and localized financial literacy flows across Tier 2/3 India.",
+    "recent_hook": "Scaling daily digital 24K pure gold savings and automatic UPI investment flows across India.",
     "source_notes": "Company site (myjar.app) and public founder profiles",
     "founder": {
       "name": "Nishchay AG",
@@ -2850,21 +2930,32 @@
     "source_urls": [
       "https://www.myjar.app",
       "https://www.myjar.app/about",
-      "https://www.myjar.app/about-us"
+      "https://entrackr.com/2022/10/decoding-tiger-global-backed-jar-series-b-round/"
     ],
-    "last_verified": "Automated HTML screening: 2/2 fields (founder+role co-located; 2026-12-07)",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
     "field_sources": {
       "founder": [
-        "https://www.myjar.app/about"
+        "https://www.myjar.app/about",
+        "https://entrackr.com/2022/10/decoding-tiger-global-backed-jar-series-b-round/"
+      ],
+      "stage_and_location": [
+        "https://entrackr.com/2022/10/decoding-tiger-global-backed-jar-series-b-round/"
       ],
       "product_and_stack": [
-        "https://www.myjar.app"
+        "https://www.myjar.app",
+        "https://www.myjar.app/about"
+      ],
+      "recent_hook": [
+        "https://www.myjar.app/about",
+        "https://entrackr.com/2022/10/decoding-tiger-global-backed-jar-series-b-round/"
       ]
     },
     "last_checked": "2026-12-07",
     "field_checks": {
       "founder": "html_tokens_screened",
-      "product_and_stack": "html_tokens_screened"
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
     }
   },
   {
@@ -2897,7 +2988,7 @@
       "Full-Stack",
       "Lean Engineering"
     ],
-    "recent_hook": "Automating merchant catalog ingestion, checkout latency, and AI customer-support assistants.",
+    "recent_hook": "Powering online storefront products, checkout, WhatsApp automations, and AI assistance for sellers.",
     "source_notes": "Company site (mydukaan.io) and public founder interviews",
     "founder": {
       "name": "Suumit Shah",
@@ -2939,21 +3030,32 @@
     "source_urls": [
       "https://mydukaan.io",
       "https://mydukaan.io/about",
-      "https://mydukaan.io/company"
+      "https://startupmap.in/startups/dukaan",
+      "https://entrackr.com/2021/09/dukaan-raises-11-mn-in-pre-series-a-round/"
     ],
-    "last_verified": "Automated HTML screening: 2/2 fields (founder+role co-located; 2026-12-07)",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
     "field_sources": {
       "founder": [
-        "https://mydukaan.io/about"
+        "https://mydukaan.io/about",
+        "https://startupmap.in/startups/dukaan"
+      ],
+      "stage_and_location": [
+        "https://mydukaan.io/about",
+        "https://startupmap.in/startups/dukaan"
       ],
       "product_and_stack": [
+        "https://mydukaan.io/about"
+      ],
+      "recent_hook": [
         "https://mydukaan.io/about"
       ]
     },
     "last_checked": "2026-12-07",
     "field_checks": {
       "founder": "html_tokens_screened",
-      "product_and_stack": "html_tokens_screened"
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
     }
   },
   {
@@ -2987,7 +3089,7 @@
       "AI for Underserved",
       "Deep Learning"
     ],
-    "recent_hook": "Deploying automated tuberculosis and stroke triage radiology models across low-resource clinics globally.",
+    "recent_hook": "Deploying AI models for efficient clinical detection and management of Tuberculosis, Lung Cancer, and Stroke.",
     "source_notes": "Company site (qure.ai) and public Series D coverage",
     "founder": {
       "name": "Prashant Warier",
@@ -3034,21 +3136,34 @@
     },
     "source_urls": [
       "https://www.qure.ai",
-      "https://www.qure.ai/about-us"
+      "https://www.qure.ai/about-us",
+      "https://www.qure.ai/contact-us",
+      "https://lsip.com/company/qure-ai/"
     ],
-    "last_verified": "Automated HTML screening: 2/2 fields (founder+role co-located; 2026-12-07)",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
     "field_sources": {
       "founder": [
         "https://www.qure.ai/about-us"
       ],
+      "stage_and_location": [
+        "https://www.qure.ai/contact-us",
+        "https://lsip.com/company/qure-ai/"
+      ],
       "product_and_stack": [
+        "https://www.qure.ai/about-us",
+        "https://lsip.com/company/qure-ai/"
+      ],
+      "recent_hook": [
+        "https://lsip.com/company/qure-ai/",
         "https://www.qure.ai/about-us"
       ]
     },
     "last_checked": "2026-12-07",
     "field_checks": {
       "founder": "html_tokens_screened",
-      "product_and_stack": "html_tokens_screened"
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
     }
   },
   {
@@ -3488,7 +3603,7 @@
       "High Scale",
       "Backend"
     ],
-    "recent_hook": "Launching agentic checkout rails and real-time fraud risk scoring across Indian digital payments.",
+    "recent_hook": "India's full-stack payments and banking suite with Magic Checkout, UPI Payments, and instant settlement for businesses.",
     "source_notes": "Company site (razorpay.com) and IIT Roorkee founder bios",
     "founder": {
       "name": "Harshil Mathur",
@@ -3531,7 +3646,7 @@
       "https://razorpay.com/about",
       "https://www.peakxv.com/companies/razorpay"
     ],
-    "last_verified": "Automated HTML screening: 3/4 fields (founder+role co-located; 2026-12-07)",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
     "field_sources": {
       "founder": [
         "https://www.ycombinator.com/companies/razorpay"
@@ -3554,7 +3669,1404 @@
       "founder": "html_tokens_screened",
       "stage_and_location": "html_tokens_screened",
       "product_and_stack": "html_tokens_screened",
-      "recent_hook": "http_ok_partial_match"
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "chatwoot",
+    "company": "Chatwoot",
+    "domain": "chatwoot.com",
+    "website": "https://www.chatwoot.com",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru",
+      "Kochi",
+      "Remote India"
+    ],
+    "remote_friendly": true,
+    "stage": "Seed",
+    "sector": "Open-Source Customer Engagement",
+    "one_liner": "Open-source, self-hosted AI customer support platform unifying email, live chat, WhatsApp, and social channels.",
+    "why_work_here": "YC W21 open-source product built by Indian founders with active Rails/Vue engineering and transparent GitHub commit history.",
+    "tech_stack": [
+      "Ruby on Rails",
+      "Vue.js",
+      "TypeScript",
+      "PostgreSQL",
+      "Redis",
+      "Docker",
+      "AI Agents",
+      "REST APIs"
+    ],
+    "domain_tags": [
+      "Open Source",
+      "Customer Support",
+      "AI Agents",
+      "DevTools",
+      "SaaS"
+    ],
+    "recent_hook": "Modern open-source customer support platform combining AI agent workflows, multi-channel live chat, and help center tools.",
+    "source_notes": "YC W21 directory, Chatwoot founder blog, GitHub repository (chatwoot/chatwoot), and Indian Startup Times profile.",
+    "founder": {
+      "name": "Pranav Raj",
+      "role": "Founder & CEO",
+      "co_founders": [
+        "Sojan Jose"
+      ],
+      "education": "Engineering, Kerala (unverified static note)",
+      "university_short": "Kochi / India",
+      "past_companies": [
+        "Early-stage product engineering"
+      ],
+      "bio": "Co-founder building open-source customer engagement infrastructure at Chatwoot.",
+      "interests": [
+        "Open Source",
+        "Developer Experience",
+        "Customer Support AI",
+        "Remote Engineering"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "p***@chatwoot.com",
+      "experience_timeline": [
+        {
+          "title": "Founder & CEO",
+          "org": "Chatwoot",
+          "period": "2019 - Present",
+          "location": "Bengaluru / Kochi"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.chatwoot.com",
+      "https://www.ycombinator.com/companies/chatwoot",
+      "https://www.chatwoot.com/blog/chatwoot-august-update",
+      "https://github.com/chatwoot/chatwoot",
+      "https://www.indianstartuptimes.com/startup-deep-dive/chatwoot-deep-dive/"
+    ],
+    "field_sources": {
+      "founder": [
+        "https://www.ycombinator.com/companies/chatwoot",
+        "https://www.chatwoot.com/blog/chatwoot-august-update"
+      ],
+      "stage_and_location": [
+        "https://www.indianstartuptimes.com/startup-deep-dive/chatwoot-deep-dive/",
+        "https://www.chatwoot.com/blog/chatwoot-august-update"
+      ],
+      "product_and_stack": [
+        "https://www.ycombinator.com/companies/chatwoot",
+        "https://github.com/chatwoot/chatwoot"
+      ],
+      "recent_hook": [
+        "https://www.chatwoot.com",
+        "https://www.ycombinator.com/companies/chatwoot"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "keploy",
+    "company": "Keploy",
+    "domain": "keploy.io",
+    "website": "https://keploy.io",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru",
+      "New Delhi"
+    ],
+    "remote_friendly": true,
+    "stage": "Seed",
+    "sector": "Open-Source API Testing & Quality",
+    "one_liner": "Open-source developer tool that records real API traffic and turns it into replayable regression tests and mocks.",
+    "why_work_here": "Deep Go/eBPF network instrumentation paired with AI-assisted test generation built out of Bengaluru.",
+    "tech_stack": [
+      "Go",
+      "TypeScript",
+      "Python",
+      "Docker",
+      "Kubernetes",
+      "CI/CD",
+      "REST APIs",
+      "Testing"
+    ],
+    "domain_tags": [
+      "Open Source",
+      "Developer Tools",
+      "API Testing",
+      "DevOps",
+      "AI Agents"
+    ],
+    "recent_hook": "Open-source platform creating safe, isolated production sandboxes for replayable API integration and regression testing.",
+    "source_notes": "GitHub keploy/keploy, Keploy blog author page, npm @keploy/sdk, and Indian Startup Times profile.",
+    "founder": {
+      "name": "Neha Gupta",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Shubham Jain"
+      ],
+      "education": "Engineering (unverified static note)",
+      "university_short": "Bengaluru / Delhi",
+      "past_companies": [
+        "Developer Infrastructure"
+      ],
+      "bio": "Co-founder leading open-source API testing automation at Keploy.",
+      "interests": [
+        "Developer Productivity",
+        "API Testing",
+        "Open Source",
+        "eBPF"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "n***@keploy.io",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Keploy",
+          "period": "2021 - Present",
+          "location": "Bengaluru"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://keploy.io",
+      "https://github.com/keploy/keploy",
+      "https://keploy.io/blog/authors/neha-gupta",
+      "https://www.indianstartuptimes.com/startup-deep-dive/keploy-deep-dive/"
+    ],
+    "field_sources": {
+      "founder": [
+        "https://www.indianstartuptimes.com/startup-deep-dive/keploy-deep-dive/",
+        "https://keploy.io/blog/authors/neha-gupta"
+      ],
+      "stage_and_location": [
+        "https://www.indianstartuptimes.com/startup-deep-dive/keploy-deep-dive/"
+      ],
+      "product_and_stack": [
+        "https://github.com/keploy/keploy",
+        "https://www.indianstartuptimes.com/startup-deep-dive/keploy-deep-dive/"
+      ],
+      "recent_hook": [
+        "https://github.com/keploy/keploy",
+        "https://www.indianstartuptimes.com/startup-deep-dive/keploy-deep-dive/"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "frappe",
+    "company": "Frappe",
+    "domain": "frappe.io",
+    "website": "https://frappe.io",
+    "hq_city": "Mumbai",
+    "india_hubs": [
+      "Mumbai",
+      "Remote India"
+    ],
+    "remote_friendly": true,
+    "stage": "Bootstrapped",
+    "sector": "Open-Source Low-Code & ERP",
+    "one_liner": "Mumbai-based open-source software collective behind ERPNext and the Python/JavaScript Frappe Framework.",
+    "why_work_here": "Rare profitable, transparent, bootstrapped Indian OSS company shipping large-scale Python/JS enterprise software.",
+    "tech_stack": [
+      "Python",
+      "JavaScript",
+      "PostgreSQL",
+      "MariaDB",
+      "Docker",
+      "REST APIs",
+      "Linux"
+    ],
+    "domain_tags": [
+      "Open Source",
+      "Low-Code",
+      "ERP",
+      "Developer Tools",
+      "Bootstrapped"
+    ],
+    "recent_hook": "Bootstrapped open-source software collective building ERPNext and the low-code Python and JavaScript Frappe Framework.",
+    "source_notes": "Official frappe.io/about, frappe.io/contact, Zerodha investment post, and GitHub frappe/frappe.",
+    "founder": {
+      "name": "Rushabh Mehta",
+      "role": "Founder",
+      "co_founders": [],
+      "education": "Engineering (unverified static note)",
+      "university_short": "Mumbai",
+      "past_companies": [
+        "Web Notes Technologies"
+      ],
+      "bio": "Founder of Frappe Technologies and creator of ERPNext.",
+      "interests": [
+        "Open Source",
+        "Bootstrapped SaaS",
+        "Developer Tooling"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "r***@frappe.io",
+      "experience_timeline": [
+        {
+          "title": "Founder",
+          "org": "Frappe Technologies",
+          "period": "2008 - Present",
+          "location": "Mumbai"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://frappe.io",
+      "https://frappe.io/about",
+      "https://frappe.io/contact",
+      "https://frappe.io/blog/announcements/frappe-zerodha",
+      "https://github.com/frappe/frappe",
+      "https://en.wikipedia.org/wiki/ERPNext"
+    ],
+    "field_sources": {
+      "founder": [
+        "https://frappe.io/about"
+      ],
+      "stage_and_location": [
+        "https://frappe.io/contact",
+        "https://en.wikipedia.org/wiki/ERPNext"
+      ],
+      "product_and_stack": [
+        "https://github.com/frappe/frappe",
+        "https://frappe.io"
+      ],
+      "recent_hook": [
+        "https://github.com/frappe/frappe",
+        "https://frappe.io/blog/announcements/frappe-zerodha"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "plane",
+    "company": "Plane",
+    "domain": "plane.so",
+    "website": "https://plane.so",
+    "hq_city": "Hyderabad",
+    "india_hubs": [
+      "Hyderabad",
+      "Bengaluru",
+      "Remote India"
+    ],
+    "remote_friendly": true,
+    "stage": "Seed",
+    "sector": "Open-Source Project Management",
+    "one_liner": "Open-source project management, cycles, docs, and AI agent workspace built as an extensible Jira and Linear alternative.",
+    "why_work_here": "40k+ GitHub stars OSS engineering team building real-time Next.js, TypeScript, and Django collaboration workflows.",
+    "tech_stack": [
+      "TypeScript",
+      "React.js",
+      "Python",
+      "Django",
+      "PostgreSQL",
+      "Docker",
+      "AI Agents"
+    ],
+    "domain_tags": [
+      "Open Source",
+      "Developer Tools",
+      "Productivity",
+      "AI Agents"
+    ],
+    "recent_hook": "Open-source project management platform unifying Cycles, Modules, docs, and Plane AI agent workflows.",
+    "source_notes": "Official plane.so, GitHub makeplane/plane, founder Vamsi Kurama bio, StartupMap, and Indian Startup Times.",
+    "founder": {
+      "name": "Vamsi Kurama",
+      "role": "Founder & CEO",
+      "co_founders": [
+        "Vihar Kurama"
+      ],
+      "education": "Engineering (unverified static note)",
+      "university_short": "Hyderabad",
+      "past_companies": [
+        "Developer Systems"
+      ],
+      "bio": "Co-founder building open-source project infrastructure at Plane.",
+      "interests": [
+        "Open Source",
+        "Compilers",
+        "Cloud Orchestration",
+        "Developer Tools"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "v***@plane.so",
+      "experience_timeline": [
+        {
+          "title": "Founder & CEO",
+          "org": "Plane",
+          "period": "2022 - Present",
+          "location": "Hyderabad"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://plane.so",
+      "https://vamsikurama.com/about/",
+      "https://github.com/makeplane/plane",
+      "https://startupmap.in/startups/plane",
+      "https://www.indianstartuptimes.com/startup-deep-dive/plane-deep-dive/"
+    ],
+    "field_sources": {
+      "founder": [
+        "https://vamsikurama.com/about/",
+        "https://www.indianstartuptimes.com/startup-deep-dive/plane-deep-dive/"
+      ],
+      "stage_and_location": [
+        "https://startupmap.in/startups/plane",
+        "https://www.indianstartuptimes.com/startup-deep-dive/plane-deep-dive/"
+      ],
+      "product_and_stack": [
+        "https://github.com/makeplane/plane",
+        "https://plane.so"
+      ],
+      "recent_hook": [
+        "https://plane.so",
+        "https://www.indianstartuptimes.com/startup-deep-dive/plane-deep-dive/"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "tooljet",
+    "company": "ToolJet",
+    "domain": "tooljet.com",
+    "website": "https://tooljet.com",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru",
+      "Remote India"
+    ],
+    "remote_friendly": true,
+    "stage": "Seed",
+    "sector": "Open-Source Low-Code & Internal Tools",
+    "one_liner": "Open-source AI-native low-code platform connecting PostgreSQL, REST APIs, and React builders for internal apps.",
+    "why_work_here": "Strong Bengaluru engineering OSS repo (ToolJet/ToolJet) with TypeScript, React canvas, and AI app-generation agents.",
+    "tech_stack": [
+      "TypeScript",
+      "React.js",
+      "Node.js",
+      "PostgreSQL",
+      "Docker",
+      "REST APIs",
+      "AI Agents"
+    ],
+    "domain_tags": [
+      "Open Source",
+      "Low-Code",
+      "Developer Tools",
+      "AI Agents"
+    ],
+    "recent_hook": "AI-native internal app builder with a React visual canvas, PostgreSQL database, and ToolJet MCP server.",
+    "source_notes": "Official tooljet.com, GitHub ToolJet/ToolJet, Wellfound jobs, and SaaS News Seed coverage.",
+    "founder": {
+      "name": "Navaneeth PK",
+      "role": "Founder & CEO",
+      "co_founders": [],
+      "education": "Engineering (unverified static note)",
+      "university_short": "Bengaluru / Kerala",
+      "past_companies": [
+        "Product Engineering"
+      ],
+      "bio": "Founder building open-source internal tooling software at ToolJet.",
+      "interests": [
+        "Open Source",
+        "Low-Code",
+        "Developer Tools",
+        "AI UX"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "n***@tooljet.com",
+      "experience_timeline": [
+        {
+          "title": "Founder & CEO",
+          "org": "ToolJet",
+          "period": "2021 - Present",
+          "location": "Bengaluru"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://tooljet.com",
+      "https://github.com/ToolJet/ToolJet",
+      "https://wellfound.com/company/tooljet/jobs",
+      "https://www.thesaasnews.com/news/tooljet-raises-1-5-million-in-seed-round/"
+    ],
+    "field_sources": {
+      "founder": [
+        "https://www.thesaasnews.com/news/tooljet-raises-1-5-million-in-seed-round/"
+      ],
+      "stage_and_location": [
+        "https://www.thesaasnews.com/news/tooljet-raises-1-5-million-in-seed-round/",
+        "https://wellfound.com/company/tooljet/jobs"
+      ],
+      "product_and_stack": [
+        "https://tooljet.com",
+        "https://github.com/ToolJet/ToolJet"
+      ],
+      "recent_hook": [
+        "https://tooljet.com"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "zerodha",
+    "company": "Zerodha",
+    "domain": "zerodha.com",
+    "website": "https://zerodha.com",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru",
+      "Remote India"
+    ],
+    "remote_friendly": false,
+    "stage": "Bootstrapped",
+    "sector": "FinTech & Trading Infrastructure",
+    "one_liner": "Bootstrapped Bengaluru brokerage and retail trading platform powering Kite, Console, and Kite Connect APIs.",
+    "why_work_here": "Renowned lean Indian FOSS engineering culture (zerodha.tech, FLOSS Fund, high-scale Go/Python/PostgreSQL systems).",
+    "tech_stack": [
+      "Python",
+      "Go",
+      "PostgreSQL",
+      "SQL",
+      "Linux",
+      "Docker",
+      "REST APIs"
+    ],
+    "domain_tags": [
+      "FinTech",
+      "Open Source",
+      "Infrastructure",
+      "Bootstrapped"
+    ],
+    "recent_hook": "Operating India's largest retail broking platform bootstrapped alongside FLOSS Fund and Kite Connect trading APIs.",
+    "source_notes": "Official zerodha.com/about/, zerodha.tech/, Wikipedia entry, and zerodha/pykiteconnect.",
+    "founder": {
+      "name": "Nithin Kamath",
+      "role": "Founder & CEO",
+      "co_founders": [
+        "Nikhil Kamath"
+      ],
+      "education": "Bengaluru Institute of Technology (unverified static note)",
+      "university_short": "BIT Bengaluru",
+      "past_companies": [
+        "Kamath Associates"
+      ],
+      "bio": "Co-founder leading bootstrapped product and market access at Zerodha.",
+      "interests": [
+        "FinTech",
+        "Open Source",
+        "Financial Inclusion",
+        "Systems"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "n***@zerodha.com",
+      "experience_timeline": [
+        {
+          "title": "Founder & CEO",
+          "org": "Zerodha",
+          "period": "2010 - Present",
+          "location": "Bengaluru"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://zerodha.com",
+      "https://zerodha.com/about/",
+      "https://zerodha.tech/",
+      "https://en.wikipedia.org/wiki/Zerodha"
+    ],
+    "field_sources": {
+      "founder": [
+        "https://zerodha.com/about/",
+        "https://en.wikipedia.org/wiki/Zerodha"
+      ],
+      "stage_and_location": [
+        "https://zerodha.com/about/",
+        "https://en.wikipedia.org/wiki/Zerodha"
+      ],
+      "product_and_stack": [
+        "https://zerodha.com/about/",
+        "https://zerodha.tech/"
+      ],
+      "recent_hook": [
+        "https://zerodha.com/about/",
+        "https://en.wikipedia.org/wiki/Zerodha"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "cashfree",
+    "company": "Cashfree Payments",
+    "domain": "cashfree.com",
+    "website": "https://www.cashfree.com",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": false,
+    "stage": "Series C",
+    "sector": "Payments & Banking APIs",
+    "one_liner": "Indian payment gateway, UPI stack, bulk payouts API, and agentic payments infrastructure for businesses.",
+    "why_work_here": "YC S17 payments engineering team processing high-volume UPI, instant settlement, and API banking rails in Bengaluru.",
+    "tech_stack": [
+      "Java",
+      "Python",
+      "Go",
+      "REST APIs",
+      "SQL",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "domain_tags": [
+      "FinTech",
+      "Payments",
+      "UPI",
+      "API Infrastructure"
+    ],
+    "recent_hook": "Launching Cashfree AI Agentic Payments alongside instant settlement payment gateways and bulk payout APIs.",
+    "source_notes": "Official cashfree.com, Y Combinator S17 directory, and The Venture Codex company profile.",
+    "founder": {
+      "name": "Akash Sinha",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Reeju Datta"
+      ],
+      "education": "IIIT Hyderabad (unverified static note)",
+      "university_short": "IIIT Hyderabad",
+      "past_companies": [
+        "Amazon"
+      ],
+      "bio": "Co-founder and CEO scaling payments and banking APIs at Cashfree Payments.",
+      "interests": [
+        "Payments",
+        "UPI",
+        "FinTech APIs",
+        "Distributed Systems"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "a***@cashfree.com",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Cashfree Payments",
+          "period": "2015 - Present",
+          "location": "Bengaluru"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.cashfree.com",
+      "https://www.ycombinator.com/companies/cashfree-payments",
+      "https://startupmap.in/startups/cashfree-payments"
+    ],
+    "field_sources": {
+      "founder": [
+        "https://www.ycombinator.com/companies/cashfree-payments"
+      ],
+      "stage_and_location": [
+        "https://startupmap.in/startups/cashfree-payments",
+        "https://www.ycombinator.com/companies/cashfree-payments"
+      ],
+      "product_and_stack": [
+        "https://www.ycombinator.com/companies/cashfree-payments",
+        "https://www.cashfree.com"
+      ],
+      "recent_hook": [
+        "https://www.cashfree.com",
+        "https://www.ycombinator.com/companies/cashfree-payments"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "clear",
+    "company": "Clear (ClearTax)",
+    "domain": "clear.in",
+    "website": "https://www.clear.in",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": false,
+    "stage": "Series C",
+    "sector": "FinTech & Tax SaaS",
+    "one_liner": "Fintech SaaS platform in Bengaluru powering GST e-invoicing, accounts payable AI automation, and B2B credit.",
+    "why_work_here": "YC S14 engineering team building high-compliance financial clouds and enterprise invoicing rails in India.",
+    "tech_stack": [
+      "Java",
+      "Python",
+      "TypeScript",
+      "React.js",
+      "PostgreSQL",
+      "REST APIs",
+      "AI Agents"
+    ],
+    "domain_tags": [
+      "FinTech",
+      "SaaS",
+      "Tax Tech",
+      "Enterprise"
+    ],
+    "recent_hook": "Scaling Clear Finance Cloud with AI automation for GST e-invoicing, MaxITC, and enterprise accounts payable.",
+    "source_notes": "Official clear.in press release, Y Combinator S14 profile, and Indian Startup Times profile.",
+    "founder": {
+      "name": "Archit Gupta",
+      "role": "Founder & CEO",
+      "co_founders": [
+        "Srivatsan Chari",
+        "Ankit Solanki"
+      ],
+      "education": "IIT Guwahati / UW-Madison (unverified static note)",
+      "university_short": "IIT Guwahati",
+      "past_companies": [
+        "Cisco",
+        "ClearTax"
+      ],
+      "bio": "Founder leading Clear's tax, compliance, and B2B finance SaaS products.",
+      "interests": [
+        "FinTech",
+        "Enterprise SaaS",
+        "Tax Automation"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "a***@clear.in",
+      "experience_timeline": [
+        {
+          "title": "Founder & CEO",
+          "org": "Clear",
+          "period": "2011 - Present",
+          "location": "Bengaluru"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.clear.in",
+      "https://www.clear.in/s/press-release-2021-10-25/",
+      "https://www.ycombinator.com/companies/cleartax",
+      "https://www.indianstartuptimes.com/startup-deep-dive/clear-deep-dive/"
+    ],
+    "field_sources": {
+      "founder": [
+        "https://www.ycombinator.com/companies/cleartax",
+        "https://www.clear.in/s/press-release-2021-10-25/"
+      ],
+      "stage_and_location": [
+        "https://www.clear.in/s/press-release-2021-10-25/",
+        "https://www.ycombinator.com/companies/cleartax"
+      ],
+      "product_and_stack": [
+        "https://www.ycombinator.com/companies/cleartax",
+        "https://www.clear.in"
+      ],
+      "recent_hook": [
+        "https://www.clear.in",
+        "https://www.ycombinator.com/companies/cleartax"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "smallcase",
+    "company": "smallcase",
+    "domain": "smallcase.com",
+    "website": "https://www.smallcase.com",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": false,
+    "stage": "Series C",
+    "sector": "WealthTech & Capital Markets",
+    "one_liner": "Indian wealth management platform enabling thematic stock and ETF portfolios alongside mutual funds via brokers.",
+    "why_work_here": "Clean fintech API integrations across Zerodha, Groww, and Indian brokerages built from Bengaluru.",
+    "tech_stack": [
+      "Node.js",
+      "TypeScript",
+      "React.js",
+      "Python",
+      "PostgreSQL",
+      "REST APIs",
+      "Docker"
+    ],
+    "domain_tags": [
+      "FinTech",
+      "WealthTech",
+      "Capital Markets",
+      "Consumer Tech"
+    ],
+    "recent_hook": "Powering thematic stock and ETF smallcases, direct mutual funds, and broker ecosystems across Indian retail investing.",
+    "source_notes": "Official smallcase.com/about, Peak XV Partners profile, and StartupMap Bengaluru entry.",
+    "founder": {
+      "name": "Vasanth Kamath",
+      "role": "Founder & CEO",
+      "co_founders": [
+        "Anugrah Shrivastava",
+        "Rohan Gupta"
+      ],
+      "education": "IIT Kharagpur (unverified static note)",
+      "university_short": "IIT Kharagpur",
+      "past_companies": [
+        "Equities Analytics"
+      ],
+      "bio": "Co-founder building retail equity portfolio infrastructure in India.",
+      "interests": [
+        "Capital Markets",
+        "FinTech",
+        "Product Engineering"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "v***@smallcase.com",
+      "experience_timeline": [
+        {
+          "title": "Founder & CEO",
+          "org": "smallcase",
+          "period": "2015 - Present",
+          "location": "Bengaluru"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.smallcase.com",
+      "https://www.smallcase.com/about",
+      "https://www.peakxv.com/companies/smallcase",
+      "https://startupmap.in/startups/smallcase"
+    ],
+    "field_sources": {
+      "founder": [
+        "https://www.peakxv.com/companies/smallcase",
+        "https://startupmap.in/startups/smallcase"
+      ],
+      "stage_and_location": [
+        "https://startupmap.in/startups/smallcase",
+        "https://www.smallcase.com/about"
+      ],
+      "product_and_stack": [
+        "https://www.peakxv.com/companies/smallcase",
+        "https://www.smallcase.com/about"
+      ],
+      "recent_hook": [
+        "https://www.peakxv.com/companies/smallcase",
+        "https://www.smallcase.com/about"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "khatabook",
+    "company": "Khatabook",
+    "domain": "khatabook.com",
+    "website": "https://khatabook.com",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": false,
+    "stage": "Series C",
+    "sector": "SMB FinTech & Lending",
+    "one_liner": "Digital ledger, bookkeeping, and financial services app empowering millions of Indian SMBs and merchants.",
+    "why_work_here": "YC S18 Bharat fintech platform solving multilingual Android, offline sync, and credit underwriting at scale.",
+    "tech_stack": [
+      "Kotlin",
+      "Android",
+      "Python",
+      "TypeScript",
+      "PostgreSQL",
+      "REST APIs"
+    ],
+    "domain_tags": [
+      "FinTech",
+      "MSME",
+      "Lending",
+      "Consumer Tech"
+    ],
+    "recent_hook": "Scaling digital business ledgers and financial lending services for small Indian merchants.",
+    "source_notes": "Official khatabook.com/about/, Y Combinator S18 directory, Peak XV portfolio, and StartupMap.",
+    "founder": {
+      "name": "Ravish Naresh",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Vaibhav Kalpe",
+        "Jaideep Poonia",
+        "Dhanesh Kumar",
+        "Ashish Sonone"
+      ],
+      "education": "IIT Bombay (unverified static note)",
+      "university_short": "IIT Bombay",
+      "past_companies": [
+        "Housing.com"
+      ],
+      "bio": "Co-founder leading MSME bookkeeping and lending tools at Khatabook.",
+      "interests": [
+        "Bharat FinTech",
+        "MSME Software",
+        "Credit"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "r***@khatabook.com",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Khatabook",
+          "period": "2019 - Present",
+          "location": "Bengaluru"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://khatabook.com",
+      "https://www.ycombinator.com/companies/khatabook",
+      "https://www.peakxv.com/companies/khatabook",
+      "https://startupmap.in/startups/khatabook"
+    ],
+    "field_sources": {
+      "founder": [
+        "https://www.ycombinator.com/companies/khatabook",
+        "https://www.peakxv.com/companies/khatabook"
+      ],
+      "stage_and_location": [
+        "https://startupmap.in/startups/khatabook",
+        "https://www.ycombinator.com/companies/khatabook"
+      ],
+      "product_and_stack": [
+        "https://www.ycombinator.com/companies/khatabook"
+      ],
+      "recent_hook": [
+        "https://www.ycombinator.com/companies/khatabook"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "darwinbox",
+    "company": "Darwinbox",
+    "domain": "darwinbox.com",
+    "website": "https://darwinbox.com",
+    "hq_city": "Hyderabad",
+    "india_hubs": [
+      "Hyderabad",
+      "Bengaluru"
+    ],
+    "remote_friendly": false,
+    "stage": "Series D",
+    "sector": "Enterprise HR SaaS",
+    "one_liner": "AI-native human capital management (HCM) SaaS covering core HR, payroll, talent, and Super Agent workflows.",
+    "why_work_here": "Hyderabad enterprise SaaS unicorn building workflow automation, Microsoft Teams integrations, and HR AI agents.",
+    "tech_stack": [
+      "Java",
+      "Python",
+      "React.js",
+      "TypeScript",
+      "SQL",
+      "PostgreSQL",
+      "AI Agents",
+      "REST APIs"
+    ],
+    "domain_tags": [
+      "Enterprise SaaS",
+      "HR Tech",
+      "AI Agents",
+      "B2B SaaS"
+    ],
+    "recent_hook": "Rolling out Darwinbox Super Agent, unified payroll, and enterprise AI workflows backed by Partners Group and KKR.",
+    "source_notes": "Official newsroom.darwinbox.com, darwinbox.com/contact-us, Peak XV profile, and StartupMap Hyderabad.",
+    "founder": {
+      "name": "Chaitanya Peddi",
+      "role": "Co-Founder",
+      "co_founders": [
+        "Jayant Paleti",
+        "Rohit Chennamaneni"
+      ],
+      "education": "XLRI Jamshedpur / NIT (unverified static note)",
+      "university_short": "Hyderabad / India",
+      "past_companies": [
+        "EY"
+      ],
+      "bio": "Co-founder leading product and engineering strategy at Darwinbox.",
+      "interests": [
+        "Enterprise SaaS",
+        "HR Automation",
+        "Agentic Workflows"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "c***@darwinbox.com",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder",
+          "org": "Darwinbox",
+          "period": "2015 - Present",
+          "location": "Hyderabad"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://darwinbox.com",
+      "https://darwinbox.com/contact-us",
+      "https://newsroom.darwinbox.com/press-release/partners-group-and-kkr-invest-140-million-in-darwinbox",
+      "https://www.peakxv.com/companies/darwinbox",
+      "https://startupmap.in/startups/darwinbox"
+    ],
+    "field_sources": {
+      "founder": [
+        "https://www.peakxv.com/companies/darwinbox"
+      ],
+      "stage_and_location": [
+        "https://startupmap.in/startups/darwinbox",
+        "https://darwinbox.com/contact-us"
+      ],
+      "product_and_stack": [
+        "https://www.peakxv.com/companies/darwinbox",
+        "https://newsroom.darwinbox.com/press-release/partners-group-and-kkr-invest-140-million-in-darwinbox"
+      ],
+      "recent_hook": [
+        "https://newsroom.darwinbox.com/press-release/partners-group-and-kkr-invest-140-million-in-darwinbox"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "chargebee",
+    "company": "Chargebee",
+    "domain": "chargebee.com",
+    "website": "https://www.chargebee.com",
+    "hq_city": "Chennai",
+    "india_hubs": [
+      "Chennai",
+      "Bengaluru"
+    ],
+    "remote_friendly": true,
+    "stage": "Growth",
+    "sector": "Subscription Billing & Monetization SaaS",
+    "one_liner": "Global subscription billing, metering, revenue recognition, and monetization infrastructure founded in Chennai.",
+    "why_work_here": "Strong Chennai/Bengaluru SaaS systems engineering culture solving usage-based AI billing and enterprise rev-rec.",
+    "tech_stack": [
+      "Java",
+      "TypeScript",
+      "React.js",
+      "PostgreSQL",
+      "REST APIs",
+      "Docker",
+      "Kubernetes"
+    ],
+    "domain_tags": [
+      "B2B SaaS",
+      "Billing Infrastructure",
+      "FinTech",
+      "Enterprise"
+    ],
+    "recent_hook": "Powering recurring subscription billing, revenue recognition, pricing experiments, and retention for global SaaS teams.",
+    "source_notes": "Official chargebee.com/company/, chargebee.com/contact/, and Peak XV Partners Growth portfolio.",
+    "founder": {
+      "name": "Krish Subramanian",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Rajaraman Santhanam",
+        "Saravanan KP",
+        "Thiyagarajan Thiyagu"
+      ],
+      "education": "Madras Institute (unverified static note)",
+      "university_short": "Chennai",
+      "past_companies": [
+        "Zoho"
+      ],
+      "bio": "Co-founder and CEO scaling global SaaS monetization at Chargebee.",
+      "interests": [
+        "B2B SaaS",
+        "Billing Systems",
+        "Chennai SaaS Ecosystem"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "k***@chargebee.com",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Chargebee",
+          "period": "2011 - Present",
+          "location": "Chennai"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.chargebee.com",
+      "https://www.chargebee.com/company/",
+      "https://www.chargebee.com/contact/",
+      "https://www.peakxv.com/companies/chargebee"
+    ],
+    "field_sources": {
+      "founder": [
+        "https://www.chargebee.com/company/",
+        "https://www.peakxv.com/companies/chargebee"
+      ],
+      "stage_and_location": [
+        "https://www.chargebee.com/contact/",
+        "https://www.peakxv.com/companies/chargebee"
+      ],
+      "product_and_stack": [
+        "https://www.peakxv.com/companies/chargebee",
+        "https://www.chargebee.com"
+      ],
+      "recent_hook": [
+        "https://www.peakxv.com/companies/chargebee",
+        "https://www.chargebee.com/company/"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "druva",
+    "company": "Druva",
+    "domain": "druva.com",
+    "website": "https://www.druva.com",
+    "hq_city": "Pune",
+    "india_hubs": [
+      "Pune",
+      "Bengaluru"
+    ],
+    "remote_friendly": false,
+    "stage": "Growth",
+    "sector": "Cloud Data Security & Resilience",
+    "one_liner": "Cloud-native SaaS data resilience, enterprise backup, ransomware recovery, and AI endpoint protection founded in Pune.",
+    "why_work_here": "Deep distributed storage, AWS infrastructure, and cyber-resilience engineering team anchored in Pune.",
+    "tech_stack": [
+      "Python",
+      "Go",
+      "C++",
+      "Docker",
+      "Kubernetes",
+      "PostgreSQL",
+      "Linux",
+      "AI Agents"
+    ],
+    "domain_tags": [
+      "Cloud Security",
+      "Infrastructure",
+      "Cybersecurity",
+      "B2B SaaS"
+    ],
+    "recent_hook": "Delivering fully managed cloud data resilience, SaaS backup, and cyber-recovery across AWS endpoints and workloads.",
+    "source_notes": "Official druva.com and Wikipedia entry documenting Pune founding, Jaspreet Singh CEO, and unicorn growth.",
+    "founder": {
+      "name": "Jaspreet Singh",
+      "role": "Founder & CEO",
+      "co_founders": [
+        "Milind Borate",
+        "Ramani Kothandaraman"
+      ],
+      "education": "IIT Guwahati (unverified static note)",
+      "university_short": "IIT Guwahati",
+      "past_companies": [
+        "Veritas"
+      ],
+      "bio": "Co-founder leading cloud backup and security engineering at Druva.",
+      "interests": [
+        "Cloud Architecture",
+        "Data Resilience",
+        "Security",
+        "Storage"
+      ],
+      "email_pattern": "{first}.{last}@{domain}",
+      "masked_email": "j***.s***@druva.com",
+      "experience_timeline": [
+        {
+          "title": "Founder & CEO",
+          "org": "Druva",
+          "period": "2008 - Present",
+          "location": "Pune"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.druva.com",
+      "https://en.wikipedia.org/wiki/Druva"
+    ],
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/Druva"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/Druva"
+      ],
+      "product_and_stack": [
+        "https://en.wikipedia.org/wiki/Druva",
+        "https://www.druva.com"
+      ],
+      "recent_hook": [
+        "https://www.druva.com",
+        "https://en.wikipedia.org/wiki/Druva"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "uniphore",
+    "company": "Uniphore",
+    "domain": "uniphore.com",
+    "website": "https://www.uniphore.com",
+    "hq_city": "Chennai",
+    "india_hubs": [
+      "Chennai",
+      "Bengaluru"
+    ],
+    "remote_friendly": false,
+    "stage": "Growth",
+    "sector": "Enterprise Conversational & Voice AI",
+    "one_liner": "Enterprise Business AI Cloud and multimodal conversational voice AI platform founded out of Chennai.",
+    "why_work_here": "Early Indian speech/NLP unicorn deploying enterprise agentic workflows, knowledge layers, and multimodal voice AI.",
+    "tech_stack": [
+      "Python",
+      "PyTorch",
+      "Voice AI",
+      "LLMs",
+      "NLP",
+      "Kubernetes",
+      "REST APIs"
+    ],
+    "domain_tags": [
+      "Conversational AI",
+      "Voice AI",
+      "Enterprise AI",
+      "NLP"
+    ],
+    "recent_hook": "Scaling Business AI Cloud with agentic workflow automation, enterprise knowledge layers, and multimodal speech models.",
+    "source_notes": "Official uniphore.com and Wikipedia entry documenting Chennai roots, Umesh Sachdev CEO, and unicorn status.",
+    "founder": {
+      "name": "Umesh Sachdev",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Ravi Saraogi"
+      ],
+      "education": "NSIT / Delhi University (unverified static note)",
+      "university_short": "NSIT Delhi",
+      "past_companies": [
+        "Singular Telecom"
+      ],
+      "bio": "Co-founder leading enterprise conversational automation at Uniphore.",
+      "interests": [
+        "Voice AI",
+        "Enterprise Agents",
+        "Multimodal NLP"
+      ],
+      "email_pattern": "{first}.{last}@{domain}",
+      "masked_email": "u***.s***@uniphore.com",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Uniphore",
+          "period": "2008 - Present",
+          "location": "Chennai"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.uniphore.com",
+      "https://en.wikipedia.org/wiki/Uniphore"
+    ],
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/Uniphore"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/Uniphore"
+      ],
+      "product_and_stack": [
+        "https://www.uniphore.com",
+        "https://en.wikipedia.org/wiki/Uniphore"
+      ],
+      "recent_hook": [
+        "https://www.uniphore.com",
+        "https://en.wikipedia.org/wiki/Uniphore"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "cred",
+    "company": "CRED",
+    "domain": "cred.club",
+    "website": "https://cred.club",
+    "hq_city": "Bengaluru",
+    "india_hubs": [
+      "Bengaluru"
+    ],
+    "remote_friendly": false,
+    "stage": "Growth",
+    "sector": "Consumer FinTech & Payments",
+    "one_liner": "Bengaluru members-only fintech platform spanning credit card bill payments, UPI, credit, and spend intelligence.",
+    "why_work_here": "High craft design/frontend and distributed payments engineering in Indiranagar, Bengaluru.",
+    "tech_stack": [
+      "Java",
+      "Kotlin",
+      "Go",
+      "Python",
+      "TypeScript",
+      "React.js",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "domain_tags": [
+      "FinTech",
+      "Consumer Tech",
+      "Payments",
+      "Craft UX"
+    ],
+    "recent_hook": "Expanding members-only credit card payments, CRED protect spend intelligence, and credit products across India.",
+    "source_notes": "Official cred.club/about, Peak XV Partners Growth profile, and Wikipedia entry.",
+    "founder": {
+      "name": "Kunal Shah",
+      "role": "Founder & CEO",
+      "co_founders": [],
+      "education": "Wilson College / NMIMS (unverified static note)",
+      "university_short": "Mumbai / Bengaluru",
+      "past_companies": [
+        "Freecharge"
+      ],
+      "bio": "Founder building high-trust consumer fintech infrastructure at CRED.",
+      "interests": [
+        "Consumer FinTech",
+        "Product Craft",
+        "Trust Systems"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "k***@cred.club",
+      "experience_timeline": [
+        {
+          "title": "Founder & CEO",
+          "org": "CRED",
+          "period": "2018 - Present",
+          "location": "Bengaluru"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://cred.club",
+      "https://cred.club/about",
+      "https://www.peakxv.com/companies/cred",
+      "https://en.wikipedia.org/wiki/CRED"
+    ],
+    "field_sources": {
+      "founder": [
+        "https://www.peakxv.com/companies/cred",
+        "https://en.wikipedia.org/wiki/CRED"
+      ],
+      "stage_and_location": [
+        "https://www.peakxv.com/companies/cred",
+        "https://en.wikipedia.org/wiki/CRED"
+      ],
+      "product_and_stack": [
+        "https://cred.club/about",
+        "https://www.peakxv.com/companies/cred"
+      ],
+      "recent_hook": [
+        "https://cred.club/about",
+        "https://www.peakxv.com/companies/cred"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
     }
   }
 ]

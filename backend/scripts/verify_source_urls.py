@@ -36,6 +36,19 @@ TRUSTED_EXTERNAL_HOSTS = {
     "stellarisvp.com",
     "piventures.in",
     "lsip.com",
+    "kalaari.com",
+    "fossunited.org",
+    "wellfound.com",
+    "entrackr.com",
+    "thesaasnews.com",
+    "indianstartuptimes.com",
+    "digitalhealthnews.com",
+    "startupmap.in",
+    "promptql.io",
+    "theventurecodex.com",
+    "vamsikurama.com",
+    "newsroom.darwinbox.com",
+    "clear.in",
 }
 
 KNOWN_EXTRA_SOURCES: dict[str, list[str]] = {
@@ -263,7 +276,9 @@ def _check_field_against_pages(
             city_aliases.append("bangalore")
         stage = s.get("stage", "").lower()
         if stage == "growth":
-            stage_aliases = ["growth stage", "series d", "series e", "series f", "series g", "late stage", "unicorn"]
+            stage_aliases = ["growth stage", "stage growth", "series d", "series e", "series f", "series g", "late stage", "unicorn"]
+        elif stage == "acquired":
+            stage_aliases = ["acquired", "acquisition"]
         else:
             stage_aliases = [stage] if stage else []
 
@@ -401,6 +416,9 @@ def main() -> None:
                         page_cache[url] = (resp.status_code, str(resp.url), "")
                     else:
                         vis_text = _extract_visible_text(resp.text)
+                        for tail_marker in ("Related Startup Deep Dives", "Similar startups"):
+                            if tail_marker in vis_text:
+                                vis_text = vis_text.split(tail_marker, 1)[0]
                         page_cache[url] = (resp.status_code, str(resp.url), vis_text)
                 except Exception as exc:
                     page_cache[url] = (type(exc).__name__, url, "")
@@ -521,6 +539,11 @@ def main() -> None:
         "founder_html_tokens_screened_count": founder_matched,
         "all_four_fields_html_tokens_screened_count": full_4of4,
         "records_url_only": len(startups) - len(cited_records),
+        "human_reviewed_count": 0,
+        "human_verification_note": (
+            "Zero entries have formal manual verification recorded yet; automated HTML keyword "
+            "co-occurrence confirms passage proximity only and does not prove freshness or factual truth."
+        ),
         "note": (
             "Automated HTML keyword screening aid ONLY — does NOT constitute full claim verification. "
             "Requires word-bounded co-located name+role (<=250ch) for founder, BOTH city and exact stage "

@@ -229,7 +229,7 @@ def test_dataset_auditable_sources_field_sources_and_nuplay() -> None:
     from app.matcher import HybridStartupMatcher
 
     matcher = HybridStartupMatcher()
-    assert len(matcher.startups) == 35
+    assert len(matcher.startups) == 50
     for s in matcher.startups:
         assert len(s.source_urls) >= 1, f"{s.company} missing clickable source_urls"
         assert s.last_verified or s.last_checked
@@ -243,6 +243,7 @@ def test_dataset_auditable_sources_field_sources_and_nuplay() -> None:
         "sarvam-ai", "composio", "truefoundry", "portkey", "maxim-ai",
         "raga-ai", "signoz", "appsmith", "smallest-ai", "limechat",
         "sprinto", "gushwork", "nurix-ai", "scapia", "postman", "devrev",
+        "chatwoot", "keploy", "frappe", "plane", "zerodha", "cashfree",
     ):
         rec = matcher.by_id[top_id]
         assert rec.field_sources, f"{top_id} missing per-field citations"
@@ -253,9 +254,11 @@ def test_dataset_auditable_sources_field_sources_and_nuplay() -> None:
     audit_path = ROOT_DIR / "data" / "source_content_audit.json"
     assert audit_path.exists()
     audit_data = json.loads(audit_path.read_text(encoding="utf-8"))
-    assert audit_data["records_with_field_sources"] >= 34
-    assert audit_data["founder_html_tokens_screened_count"] >= 32
-    assert audit_data["all_four_fields_html_tokens_screened_count"] >= 17
+    assert audit_data["total_startups"] == 50
+    assert audit_data["records_with_field_sources"] >= 49
+    assert audit_data["founder_html_tokens_screened_count"] >= 48
+    assert audit_data["all_four_fields_html_tokens_screened_count"] >= 43
+    assert audit_data.get("human_reviewed_count") == 0
     # Verify "India" alone never validates stage_and_location (NuPlay AI stays non-screened while SigNoz & Convin pass)
     audit_by_id = {r["id"]: r for r in audit_data["records"]}
     assert audit_by_id["nurix-ai"]["field_checks"]["stage_and_location"] != "html_tokens_screened"
@@ -477,7 +480,7 @@ def test_multi_cv_layouts_project_picker_and_uncited_hook_guard() -> None:
         created_at="2026-12-06T00:00:00Z",
     )
     ranked1 = matcher.rank(prof1)
-    assert len(ranked1) == 35
+    assert len(ranked1) == 50
 
     # Test noisy CV without city where an Experience title shares tokens vs a Projects entry
     noisy_cv = (
@@ -577,9 +580,12 @@ def test_end_to_end_api_flow_and_simulated_followup_copy(tmp_path: Path) -> None
     client = _make_client(tmp_path, public_demo_mode=True, embedding_mode="auto")
 
     health = client.get("/api/health").json()
-    assert health["startups_count"] == 35
+    assert health["startups_count"] == 50
     assert health["public_demo_mode"] is True
     assert health["smtp_self_enabled"] is False
+    assert health["data_scope"]["total_startups"] == 50
+    assert health["data_scope"]["oss_indexed_count"] >= 17
+    assert health["data_scope"]["human_reviewed_count"] == 0
 
     samples = client.get("/api/sample-profiles").json()
     pid = client.post(
@@ -592,7 +598,7 @@ def test_end_to_end_api_flow_and_simulated_followup_copy(tmp_path: Path) -> None
     ).json()["id"]
 
     matches = client.post("/api/matches", json={"profile_id": pid}).json()
-    assert len(matches) == 35
+    assert len(matches) == 50
     assert "pool-relative" in matches[0]["score_note"].lower()
 
     drafts = client.post(
@@ -813,7 +819,7 @@ def test_draft_grounding_provenance_and_ollama_mode(tmp_path: Path, monkeypatch)
     assert uncited_draft["grounding"]["citations_used"] == []
     assert "curated static notes" in uncited_draft["grounding"]["qualitative_caution"].lower()
 
-    # 4. Priority 4/4 startup (Composio) and genuine partial startup (NuPlay AI: 2/4 partial)
+    # 4. Priority 4/4 startup (Composio) and genuine partial startup (NuPlay AI: 3/4 partial — city missing)
     composio_draft = client.post(
         "/api/drafts/generate",
         json={"profile_id": pid, "startup_ids": ["composio"], "angle": "founder_chat", "use_ollama": False},
@@ -829,8 +835,8 @@ def test_draft_grounding_provenance_and_ollama_mode(tmp_path: Path, monkeypatch)
     caution_low = partial_draft["grounding"]["qualitative_caution"].lower()
     assert "stage_and_location" in caution_low
     prov_by_field = {p["field"]: p for p in partial_draft["grounding"]["claim_provenance"]}
-    assert prov_by_field["founder"]["status"] == "http_ok_partial_match"
-    assert prov_by_field["stage_and_location"]["status"] == "http_ok_token_not_found"
+    assert prov_by_field["founder"]["status"] == "html_tokens_screened"
+    assert prov_by_field["stage_and_location"]["status"] == "http_ok_partial_match"
 
 
 def test_source_audit_excerpts_strictly_contain_claimed_tokens() -> None:
@@ -1260,11 +1266,12 @@ def test_pattern_inference_whole_token_attribution_and_bounded_domain_cache(monk
     assert cands[0].pattern == "{first}{last}@{domain}"
     assert any(c.pattern == "{first}{last}@{domain}" for c in cands)
 
-    # 2. Whole-token matching rejects substring collisions (Ann Lee vs Joanne Doe / joannedoe)
+    # 2. Whole-token matching rejects substring collisions (Ann Lee vs Joanne Doe / joannedoe) while matching abbreviated handles (nehagup -> Neha Gupta)
     assert email_finder_mod._matches_founder_identity("ann", "lee", "Joanne Doe", "joannedoe", "joanne") is False
     assert email_finder_mod._matches_founder_identity("ann", "lee", "Ann Smith", "annsmith", "ann.smith") is False
     assert email_finder_mod._matches_founder_identity("ann", "lee", "Ann Lee", "annlee", "ann") is True
     assert email_finder_mod._matches_founder_identity("karan", "vaidya", "sampark_inc", "composio-core", "karan.v") is True
+    assert email_finder_mod._matches_founder_identity("neha", "gupta", "nehagup", "@keploy/sdk", "neha") is True
 
     # 3. Domain-keyed LRU+TTL cache reuses one HTTP fetch across varied founder names and stays bounded
     with email_finder_mod._LIVE_DISCOVERY_LOCK:
@@ -1372,7 +1379,7 @@ def test_check_hosted_health_asserts_embedding_mode_and_blind_eval_kappa(monkeyp
         "status": "ok",
         "public_demo_mode": True,
         "smtp_self_enabled": False,
-        "startups_count": 35,
+        "startups_count": 50,
         "deployed_commit": "abc1234",
         "embedding_mode": "tfidf-cosine",
     }

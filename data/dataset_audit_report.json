@@ -1,16 +1,17 @@
 {
-  "audited_at": "2026-12-06T18:38:44.117766+00:00",
-  "total_startups": 35,
-  "http_reachable_2xx_3xx": 32,
+  "audited_at": "2026-12-07T06:29:56.972824+00:00",
+  "total_startups": 50,
+  "http_reachable_2xx_3xx": 47,
   "redirect_host_changed_count": 0,
-  "mx_valid_domains": 35,
-  "spf_present_domains": 35,
-  "dmarc_present_domains": 35,
-  "public_mailto_on_homepage": 3,
+  "mx_valid_domains": 50,
+  "spf_present_domains": 50,
+  "dmarc_present_domains": 50,
+  "public_mailto_on_homepage": 5,
   "mail_provider_breakdown": {
-    "Google Workspace": 32,
+    "Google Workspace": 43,
     "Proofpoint / Enterprise": 1,
-    "Microsoft 365": 2
+    "Microsoft 365": 4,
+    "Custom / Other MX": 2
   },
   "note": "DNS MX/SPF/DMARC confirms domain-level mail infrastructure only; it does NOT confirm individual founder mailbox existence or catch-all status.",
   "records": [
@@ -692,6 +693,294 @@
         "alt1.aspmx.l.google.com",
         "alt2.aspmx.l.google.com",
         "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "chatwoot",
+      "company": "Chatwoot",
+      "domain": "chatwoot.com",
+      "website": "https://www.chatwoot.com",
+      "final_url": "https://www.chatwoot.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "keploy",
+      "company": "Keploy",
+      "domain": "keploy.io",
+      "website": "https://keploy.io",
+      "final_url": "https://keploy.io",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "frappe",
+      "company": "Frappe",
+      "domain": "frappe.io",
+      "website": "https://frappe.io",
+      "final_url": "https://frappe.io",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "mail.bom.frappemail.com"
+      ],
+      "inferred_provider": "Custom / Other MX",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "plane",
+      "company": "Plane",
+      "domain": "plane.so",
+      "website": "https://plane.so",
+      "final_url": "https://plane.so",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "tooljet",
+      "company": "ToolJet",
+      "domain": "tooljet.com",
+      "website": "https://tooljet.com",
+      "final_url": "https://tooljet.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": [
+        "hello@tooljet.com",
+        "support@tooljet.com"
+      ]
+    },
+    {
+      "id": "zerodha",
+      "company": "Zerodha",
+      "domain": "zerodha.com",
+      "website": "https://zerodha.com",
+      "final_url": "https://zerodha.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx2.googlemail.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "cashfree",
+      "company": "Cashfree Payments",
+      "domain": "cashfree.com",
+      "website": "https://www.cashfree.com",
+      "final_url": "https://www.cashfree.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "smtp.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "clear",
+      "company": "Clear (ClearTax)",
+      "domain": "clear.in",
+      "website": "https://www.clear.in",
+      "final_url": "https://www.clear.in",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "smallcase",
+      "company": "smallcase",
+      "domain": "smallcase.com",
+      "website": "https://www.smallcase.com",
+      "final_url": "https://www.smallcase.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": [
+        "support@smallcase.com"
+      ]
+    },
+    {
+      "id": "khatabook",
+      "company": "Khatabook",
+      "domain": "khatabook.com",
+      "website": "https://khatabook.com",
+      "final_url": "https://khatabook.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "d366665a.ess.barracudanetworks.com",
+        "d366665b.ess.barracudanetworks.com"
+      ],
+      "inferred_provider": "Custom / Other MX",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "darwinbox",
+      "company": "Darwinbox",
+      "domain": "darwinbox.com",
+      "website": "https://darwinbox.com",
+      "final_url": "https://darwinbox.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "darwinbox-com.mail.protection.outlook.com"
+      ],
+      "inferred_provider": "Microsoft 365",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "chargebee",
+      "company": "Chargebee",
+      "domain": "chargebee.com",
+      "website": "https://www.chargebee.com",
+      "final_url": "https://www.chargebee.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "druva",
+      "company": "Druva",
+      "domain": "druva.com",
+      "website": "https://www.druva.com",
+      "final_url": "https://www.druva.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "smtp.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "uniphore",
+      "company": "Uniphore",
+      "domain": "uniphore.com",
+      "website": "https://www.uniphore.com",
+      "final_url": "https://www.uniphore.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "uniphore-com.mail.protection.outlook.com"
+      ],
+      "inferred_provider": "Microsoft 365",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "cred",
+      "company": "CRED",
+      "domain": "cred.club",
+      "website": "https://cred.club",
+      "final_url": "https://cred.club",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "smtp.google.com"
       ],
       "inferred_provider": "Google Workspace",
       "has_spf": true,

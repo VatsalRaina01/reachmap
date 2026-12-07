@@ -45,7 +45,10 @@ def check_health(
     assert payload.get("status") == "ok", f"Bad status: {payload}"
     assert payload.get("public_demo_mode") is True, f"public_demo_mode must be True: {payload}"
     assert payload.get("smtp_self_enabled") is False, f"smtp_self_enabled must be False: {payload}"
-    assert payload.get("startups_count") == 35, f"Expected 35 startups: {payload}"
+    startups_count = payload.get("startups_count")
+    assert isinstance(startups_count, int) and startups_count >= 50, (
+        f"Expected >= 50 startups: {payload}"
+    )
     if expect_commit:
         actual = str(payload.get("deployed_commit", ""))
         assert actual and actual != "unknown" and (
@@ -87,8 +90,8 @@ def check_health(
                 session_id=session_id,
                 body={"profile_id": profile_id},
             )
-            assert isinstance(matches, list) and len(matches) == 35, (
-                f"Expected 35 ranked matches, got {len(matches) if isinstance(matches, list) else type(matches)}"
+            assert isinstance(matches, list) and len(matches) == startups_count, (
+                f"Expected {startups_count} ranked matches, got {len(matches) if isinstance(matches, list) else type(matches)}"
             )
             top_sem = float((matches[0].get("score_breakdown") or {}).get("semantic_score", 0.0))
             assert top_sem > 0, f"Expected non-zero semantic_score from matcher, got {top_sem}"
@@ -145,7 +148,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "--verify-rank",
         action="store_true",
-        help="Create a temporary synthetic profile, verify POST /api/rank returns 35 matches, and clean up",
+        help="Create a temporary synthetic profile, verify POST /api/matches returns all curated startups, and clean up",
     )
     parser.add_argument(
         "--verify-live-oss",

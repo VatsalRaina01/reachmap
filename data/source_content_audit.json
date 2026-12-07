@@ -1,11 +1,13 @@
 {
-  "audited_at": "2026-12-07T05:34:34.271345+00:00",
+  "audited_at": "2026-12-07T06:35:47.585941+00:00",
   "audit_method": "automated_html_keyword_screening_aid",
-  "total_startups": 35,
-  "records_with_field_sources": 34,
-  "founder_html_tokens_screened_count": 32,
-  "all_four_fields_html_tokens_screened_count": 17,
+  "total_startups": 50,
+  "records_with_field_sources": 49,
+  "founder_html_tokens_screened_count": 49,
+  "all_four_fields_html_tokens_screened_count": 46,
   "records_url_only": 1,
+  "human_reviewed_count": 0,
+  "human_verification_note": "Zero entries have formal manual verification recorded yet; automated HTML keyword co-occurrence confirms passage proximity only and does not prove freshness or factual truth.",
   "note": "Automated HTML keyword screening aid ONLY — does NOT constitute full claim verification. Requires word-bounded co-located name+role (<=250ch) for founder, BOTH city and exact stage for stage_and_location, word-bounded brand+>=2 stack/product terms, and >=3 hook keywords within one 280ch passage window. Verbatim excerpts are saved per field for manual review.",
   "records": [
     {
@@ -592,20 +594,23 @@
         "https://raga.ai",
         "https://github.com/raga-ai-hub/RagaAI-Catalyst",
         "https://www.piventures.in/portfolio/raga-ai",
-        "https://raga.ai/about"
+        "https://www.thesaasnews.com/news/ragaai-raises-4-7-million-in-seed-round/"
       ],
       "field_checks": {
         "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
         "product_and_stack": "html_tokens_screened",
         "recent_hook": "html_tokens_screened"
       },
       "field_evidence": {
         "founder": {
           "urls": [
-            "https://www.piventures.in/portfolio/raga-ai"
+            "https://www.piventures.in/portfolio/raga-ai",
+            "https://www.thesaasnews.com/news/ragaai-raises-4-7-million-in-seed-round/"
           ],
           "http_ok_urls": [
-            "https://www.piventures.in/portfolio/raga-ai"
+            "https://www.piventures.in/portfolio/raga-ai",
+            "https://www.thesaasnews.com/news/ragaai-raises-4-7-million-in-seed-round/"
           ],
           "status": "html_tokens_screened",
           "matched_tokens": [
@@ -615,6 +620,36 @@
           "missing_components": [],
           "evidence_url": "https://www.piventures.in/portfolio/raga-ai",
           "evidence_excerpt": "...ntions for continuous improvements. founders Gaurav Agarwal founded 2022 year of investment Jan 2024 \" why we in..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://www.thesaasnews.com/news/ragaai-raises-4-7-million-in-seed-round/"
+          ],
+          "http_ok_urls": [
+            "https://www.thesaasnews.com/news/ragaai-raises-4-7-million-in-seed-round/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "seed"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.thesaasnews.com/news/ragaai-raises-4-7-million-in-seed-round/",
+          "evidence_excerpt": "[city @ thesaasnews.com] ...Partners. Founded in 2016, pi Ventures is a venture capital firm based in Bengaluru, India. The firm seeks to invest in companies operating in machine learnin... | [stage @ thesaasnews.com] RagaAI Raises $4.7 Million in Seed Round The SaaS News Sign in Subscribe Home Funding News Database...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://www.thesaasnews.com/news/ragaai-raises-4-7-million-in-seed-round/",
+              "excerpt": "...Partners. Founded in 2016, pi Ventures is a venture capital firm based in Bengaluru, India. The firm seeks to invest in companies operating in machine learnin..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "seed",
+              "url": "https://www.thesaasnews.com/news/ragaai-raises-4-7-million-in-seed-round/",
+              "excerpt": "RagaAI Raises $4.7 Million in Seed Round The SaaS News Sign in Subscribe Home Funding News Database..."
+            }
+          }
         },
         "product_and_stack": {
           "urls": [
@@ -655,7 +690,7 @@
           "evidence_excerpt": "GitHub - raga-ai-hub/RagaAI-Catalyst: Python SDK for Agent AI Observability, Monitoring and Evaluation Framework. Includes features like agent, llm and tools tracing, debugging multi-agentic system, self-hosted dashboard and advanced analytics with timeline and execution graph view · GitHub Skip to content Navigati..."
         }
       },
-      "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)"
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
     },
     {
       "id": "signoz",
@@ -1238,20 +1273,24 @@
       "verified_source_urls": [
         "https://last9.io",
         "https://last9.io/about",
-        "https://last9.io/about-us"
+        "https://last9.io/blog/announcing-our-series-a/",
+        "https://www.peakxv.com/companies/last9"
       ],
       "field_checks": {
         "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
         "product_and_stack": "html_tokens_screened",
         "recent_hook": "html_tokens_screened"
       },
       "field_evidence": {
         "founder": {
           "urls": [
-            "https://last9.io/about"
+            "https://last9.io/about",
+            "https://last9.io/blog/announcing-our-series-a/"
           ],
           "http_ok_urls": [
-            "https://last9.io/about"
+            "https://last9.io/about",
+            "https://last9.io/blog/announcing-our-series-a/"
           ],
           "status": "html_tokens_screened",
           "matched_tokens": [
@@ -1261,6 +1300,36 @@
           "missing_components": [],
           "evidence_url": "https://last9.io/about",
           "evidence_excerpt": "...a better way, so we built Last9 to find it. Nishant Modak Co-founder, CEO 3x founder CEO. 18 years of leadership..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://last9.io/blog/announcing-our-series-a/"
+          ],
+          "http_ok_urls": [
+            "https://last9.io/blog/announcing-our-series-a/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "pune",
+            "series a"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://last9.io/blog/announcing-our-series-a/",
+          "evidence_excerpt": "[city @ last9.io] ...e . We’re also adding fantastic folks to our team! While we’ve got hubs in Pune and Bengaluru in India and Mountain View in the USA—a fair amount of us ar... | [stage @ last9.io] We’ve raised a $11M Series A led by Sequoia Capital India! | Last9 We use cookies to customiz...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "pune",
+              "url": "https://last9.io/blog/announcing-our-series-a/",
+              "excerpt": "...e . We’re also adding fantastic folks to our team! While we’ve got hubs in Pune and Bengaluru in India and Mountain View in the USA—a fair amount of us ar..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series a",
+              "url": "https://last9.io/blog/announcing-our-series-a/",
+              "excerpt": "We’ve raised a $11M Series A led by Sequoia Capital India! | Last9 We use cookies to customiz..."
+            }
+          }
         },
         "product_and_stack": {
           "urls": [
@@ -1303,7 +1372,7 @@
           "evidence_excerpt": "...ogs, traces, and profiles. Run Last9 in your cloud with control over telemetry costs. Book demo Last9 platform use cases Control plane A single control plane to manage telemetry pipelines across logs, metrics, and traces — route, transform, and apply cost controls before data hits storage. Agentic DX An AI-native developer experienc..."
         }
       },
-      "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)"
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
     },
     {
       "id": "atlan",
@@ -1311,22 +1380,25 @@
       "founder": "Prukalpa Sankar",
       "verified_source_urls": [
         "https://atlan.com",
-        "https://atlan.com/about",
-        "https://atlan.com/about-us",
-        "https://www.peakxv.com/companies/atlan"
+        "https://atlan.com/atlan-raises-105m-funding/",
+        "https://www.peakxv.com/companies/atlan",
+        "https://startupmap.in/startups/atlan"
       ],
       "field_checks": {
         "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
         "product_and_stack": "html_tokens_screened",
         "recent_hook": "html_tokens_screened"
       },
       "field_evidence": {
         "founder": {
           "urls": [
-            "https://www.peakxv.com/companies/atlan"
+            "https://www.peakxv.com/companies/atlan",
+            "https://startupmap.in/startups/atlan"
           ],
           "http_ok_urls": [
-            "https://www.peakxv.com/companies/atlan"
+            "https://www.peakxv.com/companies/atlan",
+            "https://startupmap.in/startups/atlan"
           ],
           "status": "html_tokens_screened",
           "matched_tokens": [
@@ -1334,8 +1406,40 @@
             "founded"
           ],
           "missing_components": [],
-          "evidence_url": "https://www.peakxv.com/companies/atlan",
-          "evidence_excerpt": ".../ social media LinkedIn sector AI Enterprise Founded 2019 Partnered 2020 current Stage Growth investment stage Seed ; Growth ; region India Founders Prukalpa Sankar Varun Banka For media inquiries, please emai..."
+          "evidence_url": "https://startupmap.in/startups/atlan",
+          "evidence_excerpt": "...AI agents can trust what they are querying. Prukalpa Sankar and Varun Banka founded the company in 2019, and it has raised about..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://startupmap.in/startups/atlan",
+            "https://atlan.com/atlan-raises-105m-funding/"
+          ],
+          "http_ok_urls": [
+            "https://startupmap.in/startups/atlan",
+            "https://atlan.com/atlan-raises-105m-funding/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "new delhi",
+            "series c"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://startupmap.in/startups/atlan",
+          "evidence_excerpt": "[city @ startupmap.in] Atlan — SaaS startup in New Delhi | StartupMap.in Explore Submit Contact Sign in ← Map / Startups in New Del... | [stage @ startupmap.in] ...in ← Map / Startups in New Delhi Atlan Saket, New Delhi · SaaS · Series C Website ↗ Metadata and governance layer for enterprise data Atla...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "new delhi",
+              "url": "https://startupmap.in/startups/atlan",
+              "excerpt": "Atlan — SaaS startup in New Delhi | StartupMap.in Explore Submit Contact Sign in ← Map / Startups in New Del..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series c",
+              "url": "https://startupmap.in/startups/atlan",
+              "excerpt": "...in ← Map / Startups in New Delhi Atlan Saket, New Delhi · SaaS · Series C Website ↗ Metadata and governance layer for enterprise data Atla..."
+            }
+          }
         },
         "product_and_stack": {
           "urls": [
@@ -1375,7 +1479,7 @@
           "evidence_excerpt": "...O2 CME Group DigiKey Blog The CIO's Guide to Context Graphs Context Engineering for AI Analysts Context Layer vs Semantic Layer Implementing a Context Layer Context Layer 101 Semantic Views for AI Analysts Subscribe to Context & Chaos The weekly newsletter on what broke, what worked, and what's next in enterprise AI — context engineering from the practitioners actually..."
         }
       },
-      "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)"
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
     },
     {
       "id": "hasura",
@@ -1383,18 +1487,77 @@
       "founder": "Tanmai Gopal",
       "verified_source_urls": [
         "https://hasura.io",
-        "https://github.com/hasura/graphql-engine"
+        "https://github.com/hasura/graphql-engine",
+        "https://hasura.io/blog/seriesc-100m-graphql-for-everyone",
+        "https://promptql.io/about",
+        "https://startupmap.in/startups/hasura",
+        "https://promptql.io"
       ],
       "field_checks": {
-        "product_and_stack": "html_tokens_screened"
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
       },
       "field_evidence": {
-        "product_and_stack": {
+        "founder": {
           "urls": [
-            "https://github.com/hasura/graphql-engine"
+            "https://hasura.io/blog/seriesc-100m-graphql-for-everyone",
+            "https://startupmap.in/startups/hasura"
           ],
           "http_ok_urls": [
-            "https://github.com/hasura/graphql-engine"
+            "https://hasura.io/blog/seriesc-100m-graphql-for-everyone",
+            "https://startupmap.in/startups/hasura"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Tanmai Gopal",
+            "founded"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://startupmap.in/startups/hasura",
+          "evidence_excerpt": "...is a SaaS startup in Koramangala, Bengaluru. Founded in 2017. Series C stage. About Hasura Hasura generates instant GraphQL and REST APIs over a team's existing databases, cutting the backend work needed to connect apps to data, and it reached unicorn status in 2022. Tanmai Gopal and Rajoshi Ghosh founded it and ran the bus..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://startupmap.in/startups/hasura",
+            "https://hasura.io/blog/seriesc-100m-graphql-for-everyone"
+          ],
+          "http_ok_urls": [
+            "https://startupmap.in/startups/hasura",
+            "https://hasura.io/blog/seriesc-100m-graphql-for-everyone"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "series c"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://startupmap.in/startups/hasura",
+          "evidence_excerpt": "[city @ startupmap.in] Hasura — SaaS startup in Bengaluru | StartupMap.in Explore Submit Contact Sign in ← Map / Startups in Bengalu... | [stage @ startupmap.in] ...p / Startups in Bengaluru Hasura Koramangala, Bengaluru · SaaS · Series C Website ↗ Instant GraphQL APIs over existing databases Hasura is...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://startupmap.in/startups/hasura",
+              "excerpt": "Hasura — SaaS startup in Bengaluru | StartupMap.in Explore Submit Contact Sign in ← Map / Startups in Bengalu..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series c",
+              "url": "https://startupmap.in/startups/hasura",
+              "excerpt": "...p / Startups in Bengaluru Hasura Koramangala, Bengaluru · SaaS · Series C Website ↗ Instant GraphQL APIs over existing databases Hasura is..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://github.com/hasura/graphql-engine",
+            "https://promptql.io/about"
+          ],
+          "http_ok_urls": [
+            "https://github.com/hasura/graphql-engine",
+            "https://promptql.io/about"
           ],
           "status": "html_tokens_screened",
           "matched_tokens": [
@@ -1407,9 +1570,30 @@
           "missing_components": [],
           "evidence_url": "https://github.com/hasura/graphql-engine",
           "evidence_excerpt": "...cense MIT license Security More items Hasura GraphQL Engine The Hasura engine is an open source project which supercharges the building of modern applications by providing access to data via a single, composable, secure API endpoint. Hasura V3 The future of data delivery is GA: Supporting PostgreSQL (and its flavors), MongoDB, ClickHouse, and MS SQL Server. Also supports writing custom business logic using the Typescript, Python, and Go Connector SDKs. Here is the..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://promptql.io/about",
+            "https://promptql.io"
+          ],
+          "http_ok_urls": [
+            "https://promptql.io/about",
+            "https://promptql.io"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "promptql",
+            "data",
+            "shared",
+            "context",
+            "architecture"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://promptql.io/about",
+          "evidence_excerpt": "PromptQL | About us Cisco case study. What if leaders could ask their data instead of requesting another report? See how Shared Context Architecture Security Pricing Docs Resources Blog Insights, updates & stories SDK Build multiplayer AI agents How it works How and why it works App The Cl..."
         }
       },
-      "last_verified": "Automated HTML screening: 1/1 fields (founder unmapped; 2026-12-07)"
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
     },
     {
       "id": "convin",
@@ -1424,7 +1608,7 @@
         "founder": "html_tokens_screened",
         "stage_and_location": "html_tokens_screened",
         "product_and_stack": "html_tokens_screened",
-        "recent_hook": "http_ok_partial_match"
+        "recent_hook": "html_tokens_screened"
       },
       "field_evidence": {
         "founder": {
@@ -1502,19 +1686,20 @@
           "http_ok_urls": [
             "https://convin.ai/about-us"
           ],
-          "status": "http_ok_partial_match",
+          "status": "html_tokens_screened",
           "matched_tokens": [
-            "healthcare",
-            "edtech"
+            "call",
+            "phone",
+            "agent",
+            "human-like",
+            "voicebot"
           ],
-          "missing_components": [
-            "need_3_hook_tokens_in_280ch_window"
-          ],
+          "missing_components": [],
           "evidence_url": "https://convin.ai/about-us",
-          "evidence_excerpt": "...omer before the discount is needed. Industry Healthcare Deliver patient-first experience. Banking & Finance Drive faster debt collection. BPO Get a competitive edge with unique insights. Insurance Close deals and improve policy renewals. Edtech Improve student admissions. Real Estate AI t..."
+          "evidence_excerpt": "The Team Making Call Centers Smarter Everyday India Insurance 2026. Crowd sourced insights from the industry. Get the report COnvin logo Pricing Products PLatform Product Overview This is a short description of that particular sub heading. AI Phone Call Agent Human-like AI Voicebot Real-Time Assist Agent Help agents and managers in real-time..."
         }
       },
-      "last_verified": "Automated HTML screening: 3/4 fields (founder+role co-located; 2026-12-07)"
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
     },
     {
       "id": "observe-ai",
@@ -1523,21 +1708,24 @@
       "verified_source_urls": [
         "https://www.observe.ai",
         "https://www.ycombinator.com/companies/observe-ai",
-        "https://www.observe.ai/about-us"
+        "https://www.observe.ai/about-us",
+        "https://www.observe.ai/blog/125m-series-c-to-accelerate-every-contact-center-into-the-ai-empowered-era"
       ],
       "field_checks": {
         "founder": "html_tokens_screened",
-        "stage_and_location": "http_ok_partial_match",
+        "stage_and_location": "html_tokens_screened",
         "product_and_stack": "html_tokens_screened",
         "recent_hook": "html_tokens_screened"
       },
       "field_evidence": {
         "founder": {
           "urls": [
-            "https://www.ycombinator.com/companies/observe-ai"
+            "https://www.ycombinator.com/companies/observe-ai",
+            "https://www.observe.ai/blog/125m-series-c-to-accelerate-every-contact-center-into-the-ai-empowered-era"
           ],
           "http_ok_urls": [
-            "https://www.ycombinator.com/companies/observe-ai"
+            "https://www.ycombinator.com/companies/observe-ai",
+            "https://www.observe.ai/blog/125m-series-c-to-accelerate-every-contact-center-into-the-ai-empowered-era"
           ],
           "status": "html_tokens_screened",
           "matched_tokens": [
@@ -1550,20 +1738,21 @@
         },
         "stage_and_location": {
           "urls": [
-            "https://www.ycombinator.com/companies/observe-ai"
+            "https://www.ycombinator.com/companies/observe-ai",
+            "https://www.observe.ai/blog/125m-series-c-to-accelerate-every-contact-center-into-the-ai-empowered-era"
           ],
           "http_ok_urls": [
-            "https://www.ycombinator.com/companies/observe-ai"
+            "https://www.ycombinator.com/companies/observe-ai",
+            "https://www.observe.ai/blog/125m-series-c-to-accelerate-every-contact-center-into-the-ai-empowered-era"
           ],
-          "status": "http_ok_partial_match",
+          "status": "html_tokens_screened",
           "matched_tokens": [
-            "bangalore"
+            "bangalore",
+            "series c"
           ],
-          "missing_components": [
-            "stage:Series C"
-          ],
-          "evidence_url": "https://www.ycombinator.com/companies/observe-ai",
-          "evidence_excerpt": "...ombinator, Observe.AI’s headquarters is in San Francisco with an office in Bangalore, India. For more information, visit www.observe.ai. Latest News Observe.ai...",
+          "missing_components": [],
+          "evidence_url": "https://www.ycombinator.com/companies/observe-ai | https://www.observe.ai/blog/125m-series-c-to-accelerate-every-contact-center-into-the-ai-empowered-era",
+          "evidence_excerpt": "[city @ ycombinator.com] ...ombinator, Observe.AI’s headquarters is in San Francisco with an office in Bangalore, India. For more information, visit www.observe.ai. Latest News Observe.ai... | [stage @ observe.ai] $125M Series C to Accelerate Every Contact Center into the AI-Empowered Era AI...",
           "components": {
             "city": {
               "matched": true,
@@ -1572,10 +1761,10 @@
               "excerpt": "...ombinator, Observe.AI’s headquarters is in San Francisco with an office in Bangalore, India. For more information, visit www.observe.ai. Latest News Observe.ai..."
             },
             "stage": {
-              "matched": false,
-              "token": "",
-              "url": "",
-              "excerpt": ""
+              "matched": true,
+              "token": "series c",
+              "url": "https://www.observe.ai/blog/125m-series-c-to-accelerate-every-contact-center-into-the-ai-empowered-era",
+              "excerpt": "$125M Series C to Accelerate Every Contact Center into the AI-Empowered Era AI..."
             }
           }
         },
@@ -1619,7 +1808,7 @@
           "evidence_excerpt": "Discover the Future of Agentic Customer Experience - Observe.AI AI Agents For customers AI Agents That Handle Customer Support End-to-End Voice AI Autonomous voice resolution Chat AI Digital & messaging resolution Frontline AI Agent That Empowers Every Frontline Employee companion Agent Real-time assist for live agents Headless Agent Embedd..."
         }
       },
-      "last_verified": "Automated HTML screening: 3/4 fields (founder+role co-located; 2026-12-07)"
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
     },
     {
       "id": "murf-ai",
@@ -1628,29 +1817,66 @@
       "verified_source_urls": [
         "https://murf.ai",
         "https://murf.ai/about",
-        "https://murf.ai/about-us"
+        "https://murf.ai/blog/series-a-announcement",
+        "https://www.elevationcapital.com/investment/murf-ai"
       ],
       "field_checks": {
         "founder": "html_tokens_screened",
+        "stage_and_location": "http_ok_partial_match",
         "product_and_stack": "html_tokens_screened",
         "recent_hook": "html_tokens_screened"
       },
       "field_evidence": {
         "founder": {
           "urls": [
-            "https://murf.ai/about"
+            "https://murf.ai/about",
+            "https://www.elevationcapital.com/investment/murf-ai"
           ],
           "http_ok_urls": [
-            "https://murf.ai/about"
+            "https://murf.ai/about",
+            "https://www.elevationcapital.com/investment/murf-ai"
           ],
           "status": "html_tokens_screened",
           "matched_tokens": [
             "Ankur Edkie",
-            "started"
+            "founded"
           ],
           "missing_components": [],
-          "evidence_url": "https://murf.ai/about",
-          "evidence_excerpt": "...actors and we protect their data rigorously. Ankur Edkie & Sneha Roy Watch the full episode Our Scale Today What started with one customer's belief in us has grown i..."
+          "evidence_url": "https://www.elevationcapital.com/investment/murf-ai",
+          "evidence_excerpt": "...urf.ai Site Read Investment Memo Murf.ai was founded in October 2020 by IIT-Kharagpur batchmates Sneha Roy, Ankur Edkie, and Divyanshu Pandey. It is an AI-enabled S..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://www.elevationcapital.com/investment/murf-ai",
+            "https://murf.ai/blog/series-a-announcement"
+          ],
+          "http_ok_urls": [
+            "https://www.elevationcapital.com/investment/murf-ai",
+            "https://murf.ai/blog/series-a-announcement"
+          ],
+          "status": "http_ok_partial_match",
+          "matched_tokens": [
+            "series a"
+          ],
+          "missing_components": [
+            "city:Bengaluru"
+          ],
+          "evidence_url": "https://murf.ai/blog/series-a-announcement",
+          "evidence_excerpt": "Murf has raised $10Mn Series A Funding - Murf Blog Agents Back AGENTS Build production-ready AI...",
+          "components": {
+            "city": {
+              "matched": false,
+              "token": "",
+              "url": "",
+              "excerpt": ""
+            },
+            "stage": {
+              "matched": true,
+              "token": "series a",
+              "url": "https://murf.ai/blog/series-a-announcement",
+              "excerpt": "Murf has raised $10Mn Series A Funding - Murf Blog Agents Back AGENTS Build production-ready AI..."
+            }
+          }
         },
         "product_and_stack": {
           "urls": [
@@ -1689,7 +1915,7 @@
           "evidence_excerpt": "...and Localization Teams From production-grade APIs to studio-quality voiceovers and dubbing, our solutions plug seamlessly into every workflow. The Fastest Text-to-Speech API. Ranked Among the Most Natural. With Mur..."
         }
       },
-      "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)"
+      "last_verified": "Automated HTML screening: 3/4 fields (founder+role co-located; 2026-12-07)"
     },
     {
       "id": "hoppscotch",
@@ -1698,30 +1924,65 @@
       "verified_source_urls": [
         "https://hoppscotch.io",
         "https://github.com/hoppscotch/hoppscotch",
-        "https://hoppscotch.io/about",
-        "https://dev.to/liyasthomas"
+        "https://dev.to/liyasthomas",
+        "https://fossunited.org/blog/interview/liyas-thomas",
+        "https://www.indianstartuptimes.com/startup-deep-dive/hoppscotch-deep-dive/"
       ],
       "field_checks": {
         "founder": "html_tokens_screened",
+        "stage_and_location": "http_ok_partial_match",
         "product_and_stack": "html_tokens_screened",
         "recent_hook": "html_tokens_screened"
       },
       "field_evidence": {
         "founder": {
           "urls": [
-            "https://dev.to/liyasthomas"
+            "https://dev.to/liyasthomas",
+            "https://fossunited.org/blog/interview/liyas-thomas"
           ],
           "http_ok_urls": [
-            "https://dev.to/liyasthomas"
+            "https://dev.to/liyasthomas",
+            "https://fossunited.org/blog/interview/liyas-thomas"
           ],
           "status": "html_tokens_screened",
           "matched_tokens": [
             "Liyas Thomas",
-            "ceo"
+            "started"
           ],
           "missing_components": [],
-          "evidence_url": "https://dev.to/liyasthomas",
-          "evidence_excerpt": "...a Log in Create account DEV Community Follow Liyas Thomas Titles don't mean anything. That's why I removed mine. I do what I love. Have a vision and everything is possible. Space ✨ Joined on Aug 7, 2018 liyascthomas@gmail.com https://liyasthomas.com Education Computer Science Engineering Work CEO, Hoppscotch Eight Year Club This badge celeb..."
+          "evidence_url": "https://fossunited.org/blog/interview/liyas-thomas",
+          "evidence_excerpt": "...uture of the open-source community in India. Liyas Thomas started his programming and web development journey..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://www.indianstartuptimes.com/startup-deep-dive/hoppscotch-deep-dive/"
+          ],
+          "http_ok_urls": [
+            "https://www.indianstartuptimes.com/startup-deep-dive/hoppscotch-deep-dive/"
+          ],
+          "status": "http_ok_partial_match",
+          "matched_tokens": [
+            "seed"
+          ],
+          "missing_components": [
+            "city:Thrissur"
+          ],
+          "evidence_url": "https://www.indianstartuptimes.com/startup-deep-dive/hoppscotch-deep-dive/",
+          "evidence_excerpt": "...st 20, 2026 Startup Deep Dive : Hoppscotch — Raised a $3 million seed led by OSS Capital in December 2021 Hoppscotch is an Indian-foun...",
+          "components": {
+            "city": {
+              "matched": false,
+              "token": "",
+              "url": "",
+              "excerpt": ""
+            },
+            "stage": {
+              "matched": true,
+              "token": "seed",
+              "url": "https://www.indianstartuptimes.com/startup-deep-dive/hoppscotch-deep-dive/",
+              "excerpt": "...st 20, 2026 Startup Deep Dive : Hoppscotch — Raised a $3 million seed led by OSS Capital in December 2021 Hoppscotch is an Indian-foun..."
+            }
+          }
         },
         "product_and_stack": {
           "urls": [
@@ -1760,7 +2021,7 @@
           "evidence_excerpt": "...pscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Buil..."
         }
       },
-      "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)"
+      "last_verified": "Automated HTML screening: 3/4 fields (founder+role co-located; 2026-12-07)"
     },
     {
       "id": "100ms",
@@ -1768,10 +2029,13 @@
       "founder": "Kshitij Gupta",
       "verified_source_urls": [
         "https://www.100ms.live",
-        "https://www.100ms.live/about"
+        "https://www.100ms.live/about",
+        "https://www.100ms.live/blog/series-a-funding-announcement",
+        "https://entrackr.com/2022/01/exclusive-accel-backed-100ms-in-talks-to-raise-over-15-mn-in-a-new-round/"
       ],
       "field_checks": {
         "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
         "product_and_stack": "html_tokens_screened",
         "recent_hook": "html_tokens_screened"
       },
@@ -1791,6 +2055,38 @@
           "missing_components": [],
           "evidence_url": "https://www.100ms.live/about",
           "evidence_excerpt": "...ng Product Customer Success People Ops Sales Kshitij Gupta Chief Executive Officer Kshitij has spent 20 years in video...."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://entrackr.com/2022/01/exclusive-accel-backed-100ms-in-talks-to-raise-over-15-mn-in-a-new-round/",
+            "https://www.100ms.live/blog/series-a-funding-announcement"
+          ],
+          "http_ok_urls": [
+            "https://entrackr.com/2022/01/exclusive-accel-backed-100ms-in-talks-to-raise-over-15-mn-in-a-new-round/",
+            "https://www.100ms.live/blog/series-a-funding-announcement"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "series a"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://entrackr.com/2022/01/exclusive-accel-backed-100ms-in-talks-to-raise-over-15-mn-in-a-new-round/ | https://www.100ms.live/blog/series-a-funding-announcement",
+          "evidence_excerpt": "[city @ entrackr.com] ...nvestors, according to two people aware of the deal. Three months ago, the Bengaluru-based startup had raised a $4.5 million seed fund led by Accel with partic... | [stage @ 100ms.live] $20M Series A Funding to Craft Truly Interactive Virtual Experiences Solutions...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://entrackr.com/2022/01/exclusive-accel-backed-100ms-in-talks-to-raise-over-15-mn-in-a-new-round/",
+              "excerpt": "...nvestors, according to two people aware of the deal. Three months ago, the Bengaluru-based startup had raised a $4.5 million seed fund led by Accel with partic..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series a",
+              "url": "https://www.100ms.live/blog/series-a-funding-announcement",
+              "excerpt": "$20M Series A Funding to Craft Truly Interactive Virtual Experiences Solutions..."
+            }
+          }
         },
         "product_and_stack": {
           "urls": [
@@ -1815,10 +2111,12 @@
         },
         "recent_hook": {
           "urls": [
-            "https://www.100ms.live"
+            "https://www.100ms.live",
+            "https://www.100ms.live/about"
           ],
           "http_ok_urls": [
-            "https://www.100ms.live"
+            "https://www.100ms.live",
+            "https://www.100ms.live/about"
           ],
           "status": "html_tokens_screened",
           "matched_tokens": [
@@ -1831,7 +2129,7 @@
           "evidence_excerpt": "...astructure for the world Solutions Use Cases Video Conferencing Customizable video experiences Live Streaming High-performance live events Virtual Classrooms Engaging remote learning Audio Rooms Seamless audio chat rooms Virtual Events Immersive virtual events Video KYC Frictionless video onboarding Industry EdTech Interactive online learning Fitness At-home fitness solu..."
         }
       },
-      "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)"
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
     },
     {
       "id": "emergent",
@@ -2051,48 +2349,53 @@
       "founder": "Mukesh Bansal",
       "verified_source_urls": [
         "https://www.nuplay.ai",
+        "https://www.nuplay.ai/company",
         "https://www.nuplay.ai/recognitions/gartner-names-nuplay-ai-in-its-2026-emerging-tech-impact-radar-india",
         "https://en.wikipedia.org/wiki/Mukesh_Bansal"
       ],
       "field_checks": {
-        "founder": "http_ok_partial_match",
-        "stage_and_location": "http_ok_token_not_found",
+        "founder": "html_tokens_screened",
+        "stage_and_location": "http_ok_partial_match",
         "product_and_stack": "html_tokens_screened",
         "recent_hook": "html_tokens_screened"
       },
       "field_evidence": {
         "founder": {
           "urls": [
+            "https://www.nuplay.ai/company",
             "https://en.wikipedia.org/wiki/Mukesh_Bansal"
           ],
           "http_ok_urls": [
+            "https://www.nuplay.ai/company",
             "https://en.wikipedia.org/wiki/Mukesh_Bansal"
           ],
-          "status": "http_ok_partial_match",
+          "status": "html_tokens_screened",
           "matched_tokens": [
-            "Mukesh Bansal"
+            "Mukesh Bansal",
+            "founder"
           ],
-          "missing_components": [
-            "founder_role_near_name"
-          ],
-          "evidence_url": "https://en.wikipedia.org/wiki/Mukesh_Bansal",
-          "evidence_excerpt": "Mukesh Bansal - Wikipedia Jump to content Main menu Main menu move to sidebar hide..."
+          "missing_components": [],
+          "evidence_url": "https://www.nuplay.ai/company",
+          "evidence_excerpt": "...operations and measurable value. LEADERSHIP Mukesh Bansal Founder & CEO, NuPlay AI Our Investors Let’s meet up..."
         },
         "stage_and_location": {
           "urls": [
+            "https://www.nuplay.ai/company",
             "https://www.nuplay.ai"
           ],
           "http_ok_urls": [
+            "https://www.nuplay.ai/company",
             "https://www.nuplay.ai"
           ],
-          "status": "http_ok_token_not_found",
-          "matched_tokens": [],
-          "missing_components": [
-            "city:Bengaluru",
-            "stage:Seed"
+          "status": "http_ok_partial_match",
+          "matched_tokens": [
+            "series a"
           ],
-          "evidence_url": "",
-          "evidence_excerpt": "",
+          "missing_components": [
+            "city:Bengaluru"
+          ],
+          "evidence_url": "https://www.nuplay.ai/company",
+          "evidence_excerpt": "...elligence solutions for companies, has raised $27.5 million in a Series A funding round led by Accel and General Catalyst. Read more Aug 2...",
           "components": {
             "city": {
               "matched": false,
@@ -2101,10 +2404,10 @@
               "excerpt": ""
             },
             "stage": {
-              "matched": false,
-              "token": "",
-              "url": "",
-              "excerpt": ""
+              "matched": true,
+              "token": "series a",
+              "url": "https://www.nuplay.ai/company",
+              "excerpt": "...elligence solutions for companies, has raised $27.5 million in a Series A funding round led by Accel and General Catalyst. Read more Aug 2..."
             }
           }
         },
@@ -2148,7 +2451,7 @@
           "evidence_excerpt": "...every independent analysis of the enterprise voice AI space. NuPlay AI profiled in Everest Group's Voice AI Agents spotlight. NuPlay AI named in the CMP Research Prism for Conversational IVR / Voicebot 2025. NuPlay AI named in the CMP Research Prism for Conversational IVR / Voicebot 2025. Everest Group 2026 What Everest Group research says about us in..."
         }
       },
-      "last_verified": "Automated HTML screening: 2/4 fields (founder name only (role token missing nearby); 2026-12-07)"
+      "last_verified": "Automated HTML screening: 3/4 fields (founder+role co-located; 2026-12-07)"
     },
     {
       "id": "neysa",
@@ -2170,11 +2473,12 @@
       "verified_source_urls": [
         "https://setu.co",
         "https://setu.co/about",
-        "https://setu.co/team",
+        "https://setu.co/contact-sales",
         "https://lsip.com/company/setu/"
       ],
       "field_checks": {
         "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
         "product_and_stack": "html_tokens_screened",
         "recent_hook": "html_tokens_screened"
       },
@@ -2194,6 +2498,38 @@
           "missing_components": [],
           "evidence_url": "https://lsip.com/company/setu/",
           "evidence_excerpt": "...uired by Pine Labs Leadership Nikhil Kumar - Co-founder Sahil Kini - Co-founder LSIP Investment 2022 Stage Inve..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://setu.co/contact-sales",
+            "https://lsip.com/company/setu/"
+          ],
+          "http_ok_urls": [
+            "https://setu.co/contact-sales",
+            "https://lsip.com/company/setu/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "acquired"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://setu.co/contact-sales | https://lsip.com/company/setu/",
+          "evidence_excerpt": "[city @ setu.co] ...angalore Setu HQ 2nd Floor, Embassy Icon, 2, Infantry Road, Vasanth Nagar, Bengaluru, Karnataka 560001 sales@setu.co Full-stack fintech that bridges every fina... | [stage @ lsip.com] ...e Contact Pine Labs LSVP and LSIP Investment Founded 2018 Status Acquired by Pine Labs Leadership Nikhil Kumar - Co-founder Sahil Kini - C...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://setu.co/contact-sales",
+              "excerpt": "...angalore Setu HQ 2nd Floor, Embassy Icon, 2, Infantry Road, Vasanth Nagar, Bengaluru, Karnataka 560001 sales@setu.co Full-stack fintech that bridges every fina..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "acquired",
+              "url": "https://lsip.com/company/setu/",
+              "excerpt": "...e Contact Pine Labs LSVP and LSIP Investment Founded 2018 Status Acquired by Pine Labs Leadership Nikhil Kumar - Co-founder Sahil Kini - C..."
+            }
+          }
         },
         "product_and_stack": {
           "urls": [
@@ -2216,10 +2552,12 @@
         },
         "recent_hook": {
           "urls": [
-            "https://setu.co/about"
+            "https://setu.co/about",
+            "https://setu.co/contact-sales"
           ],
           "http_ok_urls": [
-            "https://setu.co/about"
+            "https://setu.co/about",
+            "https://setu.co/contact-sales"
           ],
           "status": "html_tokens_screened",
           "matched_tokens": [
@@ -2232,7 +2570,7 @@
           "evidence_excerpt": "...ia’s market needs and myriad use cases. Data Account Aggregator Access financial data with user consent Explore Account Aggregator Signal IQ AI-powered Bank Statement Analyser..."
         }
       },
-      "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)"
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
     },
     {
       "id": "ultrahuman",
@@ -2240,11 +2578,12 @@
       "founder": "Mohit Kumar",
       "verified_source_urls": [
         "https://www.ultrahuman.com",
-        "https://en.wikipedia.org/wiki/Ultrahuman"
+        "https://en.wikipedia.org/wiki/Ultrahuman",
+        "https://www.digitalhealthnews.com/wearable-healthtech-startup-ultrahuman-set-to-raise-60-mn-in-funding-led-by-qualcomm-ventures"
       ],
       "field_checks": {
         "founder": "html_tokens_screened",
-        "stage_and_location": "http_ok_partial_match",
+        "stage_and_location": "html_tokens_screened",
         "product_and_stack": "html_tokens_screened",
         "recent_hook": "html_tokens_screened"
       },
@@ -2267,34 +2606,33 @@
         },
         "stage_and_location": {
           "urls": [
-            "https://www.ultrahuman.com",
-            "https://en.wikipedia.org/wiki/Ultrahuman"
+            "https://en.wikipedia.org/wiki/Ultrahuman",
+            "https://www.digitalhealthnews.com/wearable-healthtech-startup-ultrahuman-set-to-raise-60-mn-in-funding-led-by-qualcomm-ventures"
           ],
           "http_ok_urls": [
-            "https://www.ultrahuman.com",
-            "https://en.wikipedia.org/wiki/Ultrahuman"
+            "https://en.wikipedia.org/wiki/Ultrahuman",
+            "https://www.digitalhealthnews.com/wearable-healthtech-startup-ultrahuman-set-to-raise-60-mn-in-funding-led-by-qualcomm-ventures"
           ],
-          "status": "http_ok_partial_match",
+          "status": "html_tokens_screened",
           "matched_tokens": [
-            "bengaluru"
+            "bengaluru",
+            "series c"
           ],
-          "missing_components": [
-            "stage:Series C"
-          ],
-          "evidence_url": "https://www.ultrahuman.com",
-          "evidence_excerpt": "...lp you rest better. Buy now Performance Lab Train, test and recover at our Bengaluru facility. Explore Protocols designed for longevity & athletic performance....",
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Ultrahuman | https://www.digitalhealthnews.com/wearable-healthtech-startup-ultrahuman-set-to-raise-60-mn-in-funding-led-by-qualcomm-ventures",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...ge ) Ultrahuman Healthcare Founder Mohit Kumar Vatsal Singhal Headquarters Bengaluru, India Products Ultrahuman Ring Ultrahuman M1 Number of employees 51-200 U... | [stage @ digitalhealthnews.com] Ultrahuman to Raise $60 Mn Series C Funding Featured | About Us | Our Partners | Press Release | Adv...",
           "components": {
             "city": {
               "matched": true,
               "token": "bengaluru",
-              "url": "https://www.ultrahuman.com",
-              "excerpt": "...lp you rest better. Buy now Performance Lab Train, test and recover at our Bengaluru facility. Explore Protocols designed for longevity & athletic performance...."
+              "url": "https://en.wikipedia.org/wiki/Ultrahuman",
+              "excerpt": "...ge ) Ultrahuman Healthcare Founder Mohit Kumar Vatsal Singhal Headquarters Bengaluru, India Products Ultrahuman Ring Ultrahuman M1 Number of employees 51-200 U..."
             },
             "stage": {
-              "matched": false,
-              "token": "",
-              "url": "",
-              "excerpt": ""
+              "matched": true,
+              "token": "series c",
+              "url": "https://www.digitalhealthnews.com/wearable-healthtech-startup-ultrahuman-set-to-raise-60-mn-in-funding-led-by-qualcomm-ventures",
+              "excerpt": "Ultrahuman to Raise $60 Mn Series C Funding Featured | About Us | Our Partners | Press Release | Adv..."
             }
           }
         },
@@ -2340,7 +2678,7 @@
           "evidence_excerpt": "...Ultrasignal UltraWork Ultrahuman: Real-time sleep and recovery tracking Christmas Special Our holiday offer is here Save up to ₹8,500. Ends on 14th December. Shop the offer Free shipping, free returns* Ring PRO Power Moves. The biggest leap in power a..."
         }
       },
-      "last_verified": "Automated HTML screening: 3/4 fields (founder+role co-located; 2026-12-07)"
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
     },
     {
       "id": "plum",
@@ -2349,20 +2687,24 @@
       "verified_source_urls": [
         "https://www.plumhq.com",
         "https://www.plumhq.com/about",
-        "https://www.plumhq.com/team"
+        "https://www.peakxv.com/companies/plum",
+        "https://startupmap.in/startups/plum"
       ],
       "field_checks": {
         "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
         "product_and_stack": "html_tokens_screened",
         "recent_hook": "html_tokens_screened"
       },
       "field_evidence": {
         "founder": {
           "urls": [
-            "https://www.plumhq.com/about"
+            "https://www.plumhq.com/about",
+            "https://www.peakxv.com/companies/plum"
           ],
           "http_ok_urls": [
-            "https://www.plumhq.com/about"
+            "https://www.plumhq.com/about",
+            "https://www.peakxv.com/companies/plum"
           ],
           "status": "html_tokens_screened",
           "matched_tokens": [
@@ -2372,6 +2714,38 @@
           "missing_components": [],
           "evidence_url": "https://www.plumhq.com/about",
           "evidence_excerpt": "...a sense of humanity, empathy and community. Abhishek Poddar Co-Founder , Plum Saurabh Arora Co-Founder , Plum Plum..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://www.plumhq.com/about",
+            "https://startupmap.in/startups/plum"
+          ],
+          "http_ok_urls": [
+            "https://www.plumhq.com/about",
+            "https://startupmap.in/startups/plum"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "series c"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.plumhq.com/about | https://startupmap.in/startups/plum",
+          "evidence_excerpt": "[city @ plumhq.com] ...es: media@plumhq.com Primeco Union City, Block B, 6th Floor, ITPL Main Rd, Bengaluru, Karnataka 560067 ISO/IEC 27001:2013, SOC 2 Type 2, and GDPR certified Ins... | [stage @ startupmap.in] ...p / Startups in Bengaluru Plum Whitefield, Bengaluru · FinTech · Series C Website ↗ Group health insurance and employee benefits platform...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://www.plumhq.com/about",
+              "excerpt": "...es: media@plumhq.com Primeco Union City, Block B, 6th Floor, ITPL Main Rd, Bengaluru, Karnataka 560067 ISO/IEC 27001:2013, SOC 2 Type 2, and GDPR certified Ins..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series c",
+              "url": "https://startupmap.in/startups/plum",
+              "excerpt": "...p / Startups in Bengaluru Plum Whitefield, Bengaluru · FinTech · Series C Website ↗ Group health insurance and employee benefits platform..."
+            }
+          }
         },
         "product_and_stack": {
           "urls": [
@@ -2396,10 +2770,12 @@
         },
         "recent_hook": {
           "urls": [
-            "https://www.plumhq.com"
+            "https://www.plumhq.com",
+            "https://www.peakxv.com/companies/plum"
           ],
           "http_ok_urls": [
-            "https://www.plumhq.com"
+            "https://www.plumhq.com",
+            "https://www.peakxv.com/companies/plum"
           ],
           "status": "html_tokens_screened",
           "matched_tokens": [
@@ -2412,7 +2788,7 @@
           "evidence_excerpt": "...your team to live healthier, happier lives. Care Programs TeleHealth Health Checkups Mental Health Tech that turns benefits into breakthroughs Made for the modern HR Made for the modern HR Designed to delight talent Designed to delight talent Benefits management Seamless endorsements of your team and their loved ones. Claims analytics Real-time claims tracking and anal..."
         }
       },
-      "last_verified": "Automated HTML screening: 3/3 fields (founder+role co-located; 2026-12-07)"
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
     },
     {
       "id": "scapia",
@@ -2529,19 +2905,23 @@
       "verified_source_urls": [
         "https://www.myjar.app",
         "https://www.myjar.app/about",
-        "https://www.myjar.app/about-us"
+        "https://entrackr.com/2022/10/decoding-tiger-global-backed-jar-series-b-round/"
       ],
       "field_checks": {
         "founder": "html_tokens_screened",
-        "product_and_stack": "html_tokens_screened"
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
       },
       "field_evidence": {
         "founder": {
           "urls": [
-            "https://www.myjar.app/about"
+            "https://www.myjar.app/about",
+            "https://entrackr.com/2022/10/decoding-tiger-global-backed-jar-series-b-round/"
           ],
           "http_ok_urls": [
-            "https://www.myjar.app/about"
+            "https://www.myjar.app/about",
+            "https://entrackr.com/2022/10/decoding-tiger-global-backed-jar-series-b-round/"
           ],
           "status": "html_tokens_screened",
           "matched_tokens": [
@@ -2552,12 +2932,44 @@
           "evidence_url": "https://www.myjar.app/about",
           "evidence_excerpt": "...Co-founder & Chief Product Officer LINKEDIN Nishchay AG Co-founder & Chief Executive Officer LINKEDIN Akashdeep Singal VP, Market..."
         },
-        "product_and_stack": {
+        "stage_and_location": {
           "urls": [
-            "https://www.myjar.app"
+            "https://entrackr.com/2022/10/decoding-tiger-global-backed-jar-series-b-round/"
           ],
           "http_ok_urls": [
-            "https://www.myjar.app"
+            "https://entrackr.com/2022/10/decoding-tiger-global-backed-jar-series-b-round/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "series b"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://entrackr.com/2022/10/decoding-tiger-global-backed-jar-series-b-round/",
+          "evidence_excerpt": "[city @ entrackr.com] ...he newsletter. Fintrackr Decoding Tiger Global-backed Jar’s Series B round Bengaluru-based gold savings platform Jar recently announced a $22.6 million Series... | [stage @ entrackr.com] Decoding Tiger Global-backed Jar’s Series B round Subscribe 0 Login Join Entrackr. Sign In with Google Sign...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://entrackr.com/2022/10/decoding-tiger-global-backed-jar-series-b-round/",
+              "excerpt": "...he newsletter. Fintrackr Decoding Tiger Global-backed Jar’s Series B round Bengaluru-based gold savings platform Jar recently announced a $22.6 million Series..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series b",
+              "url": "https://entrackr.com/2022/10/decoding-tiger-global-backed-jar-series-b-round/",
+              "excerpt": "Decoding Tiger Global-backed Jar’s Series B round Subscribe 0 Login Join Entrackr. Sign In with Google Sign..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.myjar.app",
+            "https://www.myjar.app/about"
+          ],
+          "http_ok_urls": [
+            "https://www.myjar.app",
+            "https://www.myjar.app/about"
           ],
           "status": "html_tokens_screened",
           "matched_tokens": [
@@ -2569,9 +2981,29 @@
           "missing_components": [],
           "evidence_url": "https://www.myjar.app",
           "evidence_excerpt": "...By India’s Top Insurance Provider Backed by Millions. Recognised by Leaders. Global Fintech Awards Best WealthTech Startup INDIAA Awards Winner Banking And Finance Pride Of India Brands The Best Of Bharat The MOMMYS The Best Copywriting Savings Made Simple in 3 Steps! 1 Select Your Amount. Choose an amount you want to save. 2 Choose Savings Option. Select Daily, Weekly, or Monthly Savings. 3 Enjoy Savings..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.myjar.app/about",
+            "https://entrackr.com/2022/10/decoding-tiger-global-backed-jar-series-b-round/"
+          ],
+          "http_ok_urls": [
+            "https://www.myjar.app/about",
+            "https://entrackr.com/2022/10/decoding-tiger-global-backed-jar-series-b-round/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "gold",
+            "savings",
+            "daily",
+            "automatic"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.myjar.app/about",
+          "evidence_excerpt": "About Jar - India's No. 1 Gold Savings App | Trusted By 4 Cr+ Indians Features Daily Saving Automatic, effortless saving per day. Start with just ₹10. Weekly Saving Automatic, effortless saving per week. Start with just ₹50. Monthly Saving Automatic, effortless saving per month. Start with jus..."
         }
       },
-      "last_verified": "Automated HTML screening: 2/2 fields (founder+role co-located; 2026-12-07)"
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
     },
     {
       "id": "dukaan",
@@ -2580,19 +3012,24 @@
       "verified_source_urls": [
         "https://mydukaan.io",
         "https://mydukaan.io/about",
-        "https://mydukaan.io/company"
+        "https://startupmap.in/startups/dukaan",
+        "https://entrackr.com/2021/09/dukaan-raises-11-mn-in-pre-series-a-round/"
       ],
       "field_checks": {
         "founder": "html_tokens_screened",
-        "product_and_stack": "html_tokens_screened"
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
       },
       "field_evidence": {
         "founder": {
           "urls": [
-            "https://mydukaan.io/about"
+            "https://mydukaan.io/about",
+            "https://startupmap.in/startups/dukaan"
           ],
           "http_ok_urls": [
-            "https://mydukaan.io/about"
+            "https://mydukaan.io/about",
+            "https://startupmap.in/startups/dukaan"
           ],
           "status": "html_tokens_screened",
           "matched_tokens": [
@@ -2602,6 +3039,38 @@
           "missing_components": [],
           "evidence_url": "https://mydukaan.io/about",
           "evidence_excerpt": "...n merchants online — and keeping them there. Suumit Shah Founder & CEO Subhash Choudhary Co-founder & CTO Piy..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://mydukaan.io/about",
+            "https://startupmap.in/startups/dukaan"
+          ],
+          "http_ok_urls": [
+            "https://mydukaan.io/about",
+            "https://startupmap.in/startups/dukaan"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "seed"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://mydukaan.io/about | https://startupmap.in/startups/dukaan",
+          "evidence_excerpt": "[city @ mydukaan.io] .... For every seller. A small team focused on making online selling simpler. Bengaluru · remote About Why we are building a 1-person e-commerce stack. Press Anno... | [stage @ startupmap.in] ...ap / Startups in Bengaluru Dukaan HSR Layout, Bengaluru · SaaS · Seed Website ↗ No-code online store builder for small merchants Dukaa...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://mydukaan.io/about",
+              "excerpt": ".... For every seller. A small team focused on making online selling simpler. Bengaluru · remote About Why we are building a 1-person e-commerce stack. Press Anno..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "seed",
+              "url": "https://startupmap.in/startups/dukaan",
+              "excerpt": "...ap / Startups in Bengaluru Dukaan HSR Layout, Bengaluru · SaaS · Seed Website ↗ No-code online store builder for small merchants Dukaa..."
+            }
+          }
         },
         "product_and_stack": {
           "urls": [
@@ -2619,9 +3088,28 @@
           "missing_components": [],
           "evidence_url": "https://mydukaan.io/about",
           "evidence_excerpt": "...seconds No code. No fees. No gatekeepers. A storefront that loads in milliseconds on a 2G phone in a tier-3 town. Free to start, free to stay. 02 In progress Give the chai stall a Fortune-500 arsenal UPI & cards, COD, logistics, one-tap checkout, 99 plugins and AI support — the same firepower a $1B brand has, at cha..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://mydukaan.io/about"
+          ],
+          "http_ok_urls": [
+            "https://mydukaan.io/about"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "storefront",
+            "products",
+            "checkout",
+            "assistance",
+            "whatsapp"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://mydukaan.io/about",
+          "evidence_excerpt": "...erything to sell online. Nothing extra. Your storefront and daily operations, together. Free plan · no card Features Products, checkout, orders and AI assistance. Themes & templates Choose a theme. Preview your changes, then publish. Integrations & plugins Connect supported tools for your business. WhatsApp automations New Customer notifications through supported..."
         }
       },
-      "last_verified": "Automated HTML screening: 2/2 fields (founder+role co-located; 2026-12-07)"
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
     },
     {
       "id": "qure-ai",
@@ -2629,11 +3117,15 @@
       "founder": "Prashant Warier",
       "verified_source_urls": [
         "https://www.qure.ai",
-        "https://www.qure.ai/about-us"
+        "https://www.qure.ai/about-us",
+        "https://www.qure.ai/contact-us",
+        "https://lsip.com/company/qure-ai/"
       ],
       "field_checks": {
         "founder": "html_tokens_screened",
-        "product_and_stack": "html_tokens_screened"
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
       },
       "field_evidence": {
         "founder": {
@@ -2652,12 +3144,46 @@
           "evidence_url": "https://www.qure.ai/about-us",
           "evidence_excerpt": "...to achieve shared goals. Board of Directors Prashant Warier Founder & CEO Amit Kakar Senior Partner, Head of Nov..."
         },
-        "product_and_stack": {
+        "stage_and_location": {
           "urls": [
-            "https://www.qure.ai/about-us"
+            "https://www.qure.ai/contact-us",
+            "https://lsip.com/company/qure-ai/"
           ],
           "http_ok_urls": [
-            "https://www.qure.ai/about-us"
+            "https://www.qure.ai/contact-us",
+            "https://lsip.com/company/qure-ai/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "mumbai",
+            "series d"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.qure.ai/contact-us | https://lsip.com/company/qure-ai/",
+          "evidence_excerpt": "[city @ qure.ai] ...th Floor, Wing E, Times Square, Andheri-Kurla Road, Marol, Andheri (East), Mumbai - 400059, Maharashtra Get directions Mumbai Corporate Office: 6th Floor, W... | [stage @ lsip.com] ...Founded 2016 Status Private LSIP Investment 2024 Stage Invested Series D Lightspeed Team Dev Khare - Partner Shreyam Desai - VP - Growth...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "mumbai",
+              "url": "https://www.qure.ai/contact-us",
+              "excerpt": "...th Floor, Wing E, Times Square, Andheri-Kurla Road, Marol, Andheri (East), Mumbai - 400059, Maharashtra Get directions Mumbai Corporate Office: 6th Floor, W..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series d",
+              "url": "https://lsip.com/company/qure-ai/",
+              "excerpt": "...Founded 2016 Status Private LSIP Investment 2024 Stage Invested Series D Lightspeed Team Dev Khare - Partner Shreyam Desai - VP - Growth..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.qure.ai/about-us",
+            "https://lsip.com/company/qure-ai/"
+          ],
+          "http_ok_urls": [
+            "https://www.qure.ai/about-us",
+            "https://lsip.com/company/qure-ai/"
           ],
           "status": "html_tokens_screened",
           "matched_tokens": [
@@ -2668,9 +3194,30 @@
           "missing_components": [],
           "evidence_url": "https://www.qure.ai/about-us",
           "evidence_excerpt": "...out to us Global Qure.ai’s vision is to make healthcare more equitable through AI. About Qure.ai Qure.ai is a health tech company that uses deep learning and artificial intelligence to make healthcare more equitable for patients worldwide. Our solutions – backed by multiple FDA clear..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://lsip.com/company/qure-ai/",
+            "https://www.qure.ai/about-us"
+          ],
+          "http_ok_urls": [
+            "https://lsip.com/company/qure-ai/",
+            "https://www.qure.ai/about-us"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "efficient",
+            "detection",
+            "management",
+            "tuberculosis",
+            "lung"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://lsip.com/company/qure-ai/",
+          "evidence_excerpt": "...quitable globally. Their AI solutions enable efficient detection and management of conditions like Tuberculosis (TB), Lung Cancer, and Stroke, supporting clinicians and advancing innovat..."
         }
       },
-      "last_verified": "Automated HTML screening: 2/2 fields (founder+role co-located; 2026-12-07)"
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
     },
     {
       "id": "pixxel",
@@ -3120,7 +3667,7 @@
         "founder": "html_tokens_screened",
         "stage_and_location": "html_tokens_screened",
         "product_and_stack": "html_tokens_screened",
-        "recent_hook": "http_ok_partial_match"
+        "recent_hook": "html_tokens_screened"
       },
       "field_evidence": {
         "founder": {
@@ -3201,19 +3748,1672 @@
             "https://razorpay.com/about",
             "https://www.ycombinator.com/companies/razorpay"
           ],
-          "status": "http_ok_partial_match",
+          "status": "html_tokens_screened",
           "matched_tokens": [
+            "upi",
+            "payments",
+            "magic",
             "checkout",
-            "payments."
+            "instant"
           ],
-          "missing_components": [
-            "need_3_hook_tokens_in_280ch_window"
-          ],
+          "missing_components": [],
           "evidence_url": "https://razorpay.com/about",
-          "evidence_excerpt": "...f payments and offer your customers the best checkout experience. Quick onboarding Access to entire product suite API access 24x7 support Sign Up Now A comprehensive payments suite in India designed to help businesses seamlessly accept, process, and disburse payments. It gives you access to all payment modes inc..."
+          "evidence_excerpt": "...QR Codes Multi-feature QR for your business UPI Payments NEW Discover the complete UPI stack Magic Checkout NEW Improve Order Conversions & Reduce RTOs Subscriptions Collect recurring subscription payments Instant Settlement Customer payments settled faster Optimizer Manage multiple payment gateways ACCEPT PAYMENTS OFFLINE Razorpay POS NEW Accept Payments In-..."
         }
       },
-      "last_verified": "Automated HTML screening: 3/4 fields (founder+role co-located; 2026-12-07)"
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "chatwoot",
+      "company": "Chatwoot",
+      "founder": "Pranav Raj",
+      "verified_source_urls": [
+        "https://www.chatwoot.com",
+        "https://www.ycombinator.com/companies/chatwoot",
+        "https://www.chatwoot.com/blog/chatwoot-august-update",
+        "https://github.com/chatwoot/chatwoot",
+        "https://www.indianstartuptimes.com/startup-deep-dive/chatwoot-deep-dive/"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.ycombinator.com/companies/chatwoot",
+            "https://www.chatwoot.com/blog/chatwoot-august-update"
+          ],
+          "http_ok_urls": [
+            "https://www.ycombinator.com/companies/chatwoot",
+            "https://www.chatwoot.com/blog/chatwoot-august-update"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Pranav Raj",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.ycombinator.com/companies/chatwoot",
+          "evidence_excerpt": "...a single, unified platform. Active Founders Pranav Raj Founder CEO, Chatwoot Pranav Raj Founder CEO, Chatwo..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://www.indianstartuptimes.com/startup-deep-dive/chatwoot-deep-dive/",
+            "https://www.chatwoot.com/blog/chatwoot-august-update"
+          ],
+          "http_ok_urls": [
+            "https://www.indianstartuptimes.com/startup-deep-dive/chatwoot-deep-dive/",
+            "https://www.chatwoot.com/blog/chatwoot-august-update"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "seed"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.indianstartuptimes.com/startup-deep-dive/chatwoot-deep-dive/",
+          "evidence_excerpt": "[city @ indianstartuptimes.com] ...support software company based in Reports differ: San Francisco, Delaware, Bengaluru. Who it serves: businesses, institutions, consumers, learners and public-s... | [stage @ indianstartuptimes.com] ...p Deep Dive : Chatwoot — FY25 revenue Rs 2.2 crore; raised $1.6M seed in August 2021 from Y Combinator, Goat Capital and others Chatwo...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://www.indianstartuptimes.com/startup-deep-dive/chatwoot-deep-dive/",
+              "excerpt": "...support software company based in Reports differ: San Francisco, Delaware, Bengaluru. Who it serves: businesses, institutions, consumers, learners and public-s..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "seed",
+              "url": "https://www.indianstartuptimes.com/startup-deep-dive/chatwoot-deep-dive/",
+              "excerpt": "...p Deep Dive : Chatwoot — FY25 revenue Rs 2.2 crore; raised $1.6M seed in August 2021 from Y Combinator, Goat Capital and others Chatwo..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.ycombinator.com/companies/chatwoot",
+            "https://github.com/chatwoot/chatwoot"
+          ],
+          "http_ok_urls": [
+            "https://www.ycombinator.com/companies/chatwoot",
+            "https://github.com/chatwoot/chatwoot"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "open source",
+            "self-hosted",
+            "customer",
+            "customer support",
+            "support"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.ycombinator.com/companies/chatwoot",
+          "evidence_excerpt": "...0 News https://www.chatwoot.com The modern, open source, self-hosted AI customer support platform Chatwoot is an AI-powered customer support platform that enables businesses to deliver exceptional support experiences. Built as a modern, open-source, and self-hosted alternative to tools like Intercom and Zendesk, Chatwoot brings all your customer conversations into one place. You can connect email, website live chat, social media accounts, WhatsApp, and more, making i..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.chatwoot.com",
+            "https://www.ycombinator.com/companies/chatwoot"
+          ],
+          "http_ok_urls": [
+            "https://www.chatwoot.com",
+            "https://www.ycombinator.com/companies/chatwoot"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "open-source",
+            "customer",
+            "support",
+            "help",
+            "center"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.chatwoot.com",
+          "evidence_excerpt": "Chatwoot: AI-Powered, Open-Source Customer Support Platform Product Solutions Resources Pricing Help center Sign in Request a demo Sign up Open menu Introducing voice calls The modern customer support tool for your business Your AI agent, channels and help center, together in one place. Easy to set up, and..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "keploy",
+      "company": "Keploy",
+      "founder": "Neha Gupta",
+      "verified_source_urls": [
+        "https://keploy.io",
+        "https://github.com/keploy/keploy",
+        "https://keploy.io/blog/authors/neha-gupta",
+        "https://www.indianstartuptimes.com/startup-deep-dive/keploy-deep-dive/"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.indianstartuptimes.com/startup-deep-dive/keploy-deep-dive/",
+            "https://keploy.io/blog/authors/neha-gupta"
+          ],
+          "http_ok_urls": [
+            "https://www.indianstartuptimes.com/startup-deep-dive/keploy-deep-dive/",
+            "https://keploy.io/blog/authors/neha-gupta"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Neha Gupta",
+            "founded"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.indianstartuptimes.com/startup-deep-dive/keploy-deep-dive/",
+          "evidence_excerpt": "...learns. Founders: Neha Gupta, Shubham Jain. Founded in 2021 by Neha Gupta and Shubham Jain, who had prior experience a..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://www.indianstartuptimes.com/startup-deep-dive/keploy-deep-dive/"
+          ],
+          "http_ok_urls": [
+            "https://www.indianstartuptimes.com/startup-deep-dive/keploy-deep-dive/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "seed"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.indianstartuptimes.com/startup-deep-dive/keploy-deep-dive/",
+          "evidence_excerpt": "[city @ indianstartuptimes.com] ...an open-source, AI-native software testing platform founded in 2021 with a Bengaluru team that turns real application traffic into replayable tests. This Start... | [stage @ indianstartuptimes.com] ...funding About $1.3M (one tracker says undisclosed) Latest round Seed, about $1.3M, around late 2021 to March 2022, led by Chiratae Ve...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://www.indianstartuptimes.com/startup-deep-dive/keploy-deep-dive/",
+              "excerpt": "...an open-source, AI-native software testing platform founded in 2021 with a Bengaluru team that turns real application traffic into replayable tests. This Start..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "seed",
+              "url": "https://www.indianstartuptimes.com/startup-deep-dive/keploy-deep-dive/",
+              "excerpt": "...funding About $1.3M (one tracker says undisclosed) Latest round Seed, about $1.3M, around late 2021 to March 2022, led by Chiratae Ve..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://github.com/keploy/keploy",
+            "https://www.indianstartuptimes.com/startup-deep-dive/keploy-deep-dive/"
+          ],
+          "http_ok_urls": [
+            "https://github.com/keploy/keploy",
+            "https://www.indianstartuptimes.com/startup-deep-dive/keploy-deep-dive/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "developer",
+            "developer tools",
+            "api testing",
+            "testing",
+            "open-source"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.indianstartuptimes.com/startup-deep-dive/keploy-deep-dive/",
+          "evidence_excerpt": "...loy in Brief What it is: Keploy is an Indian Developer tools / API testing company based in Reports differ: New Delhi (entity), Bengaluru (team), US parent in Delaware. Who it serves: businesses, institutions, consumers, learners and public-sector buyers. Open-source tool that converts real application traffic into replayable regression tests and mocks. Generates tests for unit, integration and API testing and digital-twin sandboxes for CI/CD pipelin..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://github.com/keploy/keploy",
+            "https://www.indianstartuptimes.com/startup-deep-dive/keploy-deep-dive/"
+          ],
+          "http_ok_urls": [
+            "https://github.com/keploy/keploy",
+            "https://www.indianstartuptimes.com/startup-deep-dive/keploy-deep-dive/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "open-source",
+            "creating",
+            "safe",
+            "isolated",
+            "sandboxes"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://github.com/keploy/keploy",
+          "evidence_excerpt": "GitHub - keploy/keploy: Open-source platform for creating safe, isolated production sandboxes for API, integration, and E2E testing. · GitHub Skip to content Navigation Menu Sig..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "frappe",
+      "company": "Frappe",
+      "founder": "Rushabh Mehta",
+      "verified_source_urls": [
+        "https://frappe.io",
+        "https://frappe.io/about",
+        "https://frappe.io/contact",
+        "https://frappe.io/blog/announcements/frappe-zerodha",
+        "https://github.com/frappe/frappe",
+        "https://en.wikipedia.org/wiki/ERPNext"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://frappe.io/about"
+          ],
+          "http_ok_urls": [
+            "https://frappe.io/about"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Rushabh Mehta",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://frappe.io/about",
+          "evidence_excerpt": "...y years. Learn more Team Members Team Frappe Rushabh Mehta Founder Nabin Hait VP - Products Mohammad Umair Saye..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://frappe.io/contact",
+            "https://en.wikipedia.org/wiki/ERPNext"
+          ],
+          "http_ok_urls": [
+            "https://frappe.io/contact",
+            "https://en.wikipedia.org/wiki/ERPNext"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "mumbai",
+            "bootstrapped"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://frappe.io/contact | https://en.wikipedia.org/wiki/ERPNext",
+          "evidence_excerpt": "[city @ frappe.io] ...e Technologies Pvt. Ltd., C/205, Neelkanth Business Park, Vidyavihar West, Mumbai, Maharashtra 400086 United States +1 209 813 4824 United Kingdom +44 29 22... | [stage @ en.wikipedia.org] ...olumns in report 13.0 2020 Custom Desk, SLA on custom documents, Bootstrapped Dashboards for each module, In-patient module in Healthcare, Mod...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "mumbai",
+              "url": "https://frappe.io/contact",
+              "excerpt": "...e Technologies Pvt. Ltd., C/205, Neelkanth Business Park, Vidyavihar West, Mumbai, Maharashtra 400086 United States +1 209 813 4824 United Kingdom +44 29 22..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "bootstrapped",
+              "url": "https://en.wikipedia.org/wiki/ERPNext",
+              "excerpt": "...olumns in report 13.0 2020 Custom Desk, SLA on custom documents, Bootstrapped Dashboards for each module, In-patient module in Healthcare, Mod..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://github.com/frappe/frappe",
+            "https://frappe.io"
+          ],
+          "http_ok_urls": [
+            "https://github.com/frappe/frappe",
+            "https://frappe.io"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "frappe",
+            "python",
+            "javascript",
+            "erpnext",
+            "low-code"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://github.com/frappe/frappe",
+          "evidence_excerpt": "...ty and quality 98 ( 98 ) Insights More items frappe Public Notifications You must be signed in to change notification settings Fork 5.6k ( 5.6k ) Star 11.2k ( 11.2k ) You must be signed in to star a repository About Low code web framework for real world applications, in Python and Javascript frappe.io/framework Topics cms email erpnext frappe full-stack javascript low-code mariadb multitenant postgres python rest-api security socket-io web-framework we..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://github.com/frappe/frappe",
+            "https://frappe.io/blog/announcements/frappe-zerodha"
+          ],
+          "http_ok_urls": [
+            "https://github.com/frappe/frappe",
+            "https://frappe.io/blog/announcements/frappe-zerodha"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "framework",
+            "python",
+            "javascript",
+            "frappe",
+            "erpnext"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://github.com/frappe/frappe",
+          "evidence_excerpt": "...d in to star a repository About Low code web framework for real world applications, in Python and Javascript frappe.io/framework Topics cms email erpnext frappe full-stack javascript low-code mariadb multitenant postgres python rest-api security socket-io web-framework webhooks Resources Readme MIT license Code o..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "plane",
+      "company": "Plane",
+      "founder": "Vamsi Kurama",
+      "verified_source_urls": [
+        "https://plane.so",
+        "https://vamsikurama.com/about/",
+        "https://github.com/makeplane/plane",
+        "https://startupmap.in/startups/plane",
+        "https://www.indianstartuptimes.com/startup-deep-dive/plane-deep-dive/"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://vamsikurama.com/about/",
+            "https://www.indianstartuptimes.com/startup-deep-dive/plane-deep-dive/"
+          ],
+          "http_ok_urls": [
+            "https://vamsikurama.com/about/",
+            "https://www.indianstartuptimes.com/startup-deep-dive/plane-deep-dive/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Vamsi Kurama",
+            "ceo"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.indianstartuptimes.com/startup-deep-dive/plane-deep-dive/",
+          "evidence_excerpt": "...d whether commitments to customers are kept. Vamsi Kurama CEO and Vihar Kurama COO. Plane Competitors: Com..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://startupmap.in/startups/plane",
+            "https://www.indianstartuptimes.com/startup-deep-dive/plane-deep-dive/"
+          ],
+          "http_ok_urls": [
+            "https://startupmap.in/startups/plane",
+            "https://www.indianstartuptimes.com/startup-deep-dive/plane-deep-dive/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "hyderabad",
+            "seed"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://startupmap.in/startups/plane",
+          "evidence_excerpt": "[city @ startupmap.in] Plane — SaaS startup in Hyderabad | StartupMap.in Explore Submit Contact Sign in ← Map / Startups in Hyderab... | [stage @ startupmap.in] ...← Map / Startups in Hyderabad Plane Narsingi, Hyderabad · SaaS · Seed Website ↗ Open-source, extensible project management and issue-t...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "hyderabad",
+              "url": "https://startupmap.in/startups/plane",
+              "excerpt": "Plane — SaaS startup in Hyderabad | StartupMap.in Explore Submit Contact Sign in ← Map / Startups in Hyderab..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "seed",
+              "url": "https://startupmap.in/startups/plane",
+              "excerpt": "...← Map / Startups in Hyderabad Plane Narsingi, Hyderabad · SaaS · Seed Website ↗ Open-source, extensible project management and issue-t..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://github.com/makeplane/plane",
+            "https://plane.so"
+          ],
+          "http_ok_urls": [
+            "https://github.com/makeplane/plane",
+            "https://plane.so"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "open-source",
+            "jira",
+            "linear",
+            "alternative.",
+            "project"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://github.com/makeplane/plane",
+          "evidence_excerpt": "...be signed in to star a repository About 🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage. plane.so Topics boards bug-tracker django docker gantt issue-tracker jira jira-alternative kanban linear postgresql product-management project-management project-planning python react redis typescipt vite work-management Resources Readme AGPL-3.0 license Code of co..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://plane.so",
+            "https://www.indianstartuptimes.com/startup-deep-dive/plane-deep-dive/"
+          ],
+          "http_ok_urls": [
+            "https://plane.so",
+            "https://www.indianstartuptimes.com/startup-deep-dive/plane-deep-dive/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "plane",
+            "project",
+            "management",
+            "cycles",
+            "modules"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.indianstartuptimes.com/startup-deep-dive/plane-deep-dive/",
+          "evidence_excerpt": "...vestment advice. Last updated: October 2026. Plane in Brief What it is: Plane is an Indian Project management software (open source) company based in Hyderabad. Who it serves: businesses, institutions, consumers, learners and public-sector buyers. Project management with projects, tasks, Cycles and Modules. Open-core: self-hosted community edition pl..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "tooljet",
+      "company": "ToolJet",
+      "founder": "Navaneeth PK",
+      "verified_source_urls": [
+        "https://tooljet.com",
+        "https://github.com/ToolJet/ToolJet",
+        "https://wellfound.com/company/tooljet/jobs",
+        "https://www.thesaasnews.com/news/tooljet-raises-1-5-million-in-seed-round/"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.thesaasnews.com/news/tooljet-raises-1-5-million-in-seed-round/"
+          ],
+          "http_ok_urls": [
+            "https://www.thesaasnews.com/news/tooljet-raises-1-5-million-in-seed-round/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Navaneeth PK",
+            "ceo"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.thesaasnews.com/news/tooljet-raises-1-5-million-in-seed-round/",
+          "evidence_excerpt": "...tomize and extend,” said ToolJet Founder and CEO Navaneeth PK. The company's technology enables companies..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://www.thesaasnews.com/news/tooljet-raises-1-5-million-in-seed-round/",
+            "https://wellfound.com/company/tooljet/jobs"
+          ],
+          "http_ok_urls": [
+            "https://www.thesaasnews.com/news/tooljet-raises-1-5-million-in-seed-round/",
+            "https://wellfound.com/company/tooljet/jobs"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "seed"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.thesaasnews.com/news/tooljet-raises-1-5-million-in-seed-round/",
+          "evidence_excerpt": "[city @ thesaasnews.com] ...Ok, Thanks Seed Round ToolJet Raises $1.5 Million in Seed Round ToolJet, a Bengaluru, India-based open-source low-code software for building internal tools, ra... | [stage @ thesaasnews.com] ToolJet Raises $1.5 Million in Seed Round The SaaS News Sign in Subscribe Home Funding News Database...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://www.thesaasnews.com/news/tooljet-raises-1-5-million-in-seed-round/",
+              "excerpt": "...Ok, Thanks Seed Round ToolJet Raises $1.5 Million in Seed Round ToolJet, a Bengaluru, India-based open-source low-code software for building internal tools, ra..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "seed",
+              "url": "https://www.thesaasnews.com/news/tooljet-raises-1-5-million-in-seed-round/",
+              "excerpt": "ToolJet Raises $1.5 Million in Seed Round The SaaS News Sign in Subscribe Home Funding News Database..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://tooljet.com",
+            "https://github.com/ToolJet/ToolJet"
+          ],
+          "http_ok_urls": [
+            "https://tooljet.com",
+            "https://github.com/ToolJet/ToolJet"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "internal",
+            "react",
+            "apis",
+            "postgresql",
+            "ai agents"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://tooljet.com",
+          "evidence_excerpt": "ToolJet | AI App Builder for Internal Tools Skip to content Platform App Builder Build business apps with AI, a visual canvas or React React Builder Build React business apps with AI and your IDE Integrations Connect 100+ databases, APIs and SaaS tools to your apps ToolJet Database Scalable in-built no-code database built on top of PostgreSQL AI Agents Automate complicated manual business process..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://tooljet.com"
+          ],
+          "http_ok_urls": [
+            "https://tooljet.com"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "tooljet",
+            "builder",
+            "internal",
+            "visual",
+            "canvas"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://tooljet.com",
+          "evidence_excerpt": "ToolJet | AI App Builder for Internal Tools Skip to content Platform App Builder Build business apps with AI, a visual canvas or React React Builder Build React business apps with AI and your IDE Integrations Connect 100+ databases, APIs and SaaS tools to your apps ToolJet Database Scalable in-built no-code database built on..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "zerodha",
+      "company": "Zerodha",
+      "founder": "Nithin Kamath",
+      "verified_source_urls": [
+        "https://zerodha.com",
+        "https://zerodha.com/about/",
+        "https://zerodha.tech/",
+        "https://en.wikipedia.org/wiki/Zerodha"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://zerodha.com/about/",
+            "https://en.wikipedia.org/wiki/Zerodha"
+          ],
+          "http_ok_urls": [
+            "https://zerodha.com/about/",
+            "https://en.wikipedia.org/wiki/Zerodha"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Nithin Kamath",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://zerodha.com/about/",
+          "evidence_excerpt": "...r business and product philosophies . People Nithin Kamath Founder, CEO Nithin bootstrapped and founded Zerodha..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://zerodha.com/about/",
+            "https://en.wikipedia.org/wiki/Zerodha"
+          ],
+          "http_ok_urls": [
+            "https://zerodha.com/about/",
+            "https://en.wikipedia.org/wiki/Zerodha"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "bootstrapped"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://zerodha.com/about/",
+          "evidence_excerpt": "[city @ zerodha.com] ...h Cross, Dollars Colony, Opp. Clarence Public School, J.P Nagar 4th Phase, Bengaluru - 560078, Karnataka, India. For any complaints pertaining to securities br... | [stage @ zerodha.com] ...product philosophies . People Nithin Kamath Founder, CEO Nithin bootstrapped and founded Zerodha in 2010 to overcome the hurdles he faced dur...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://zerodha.com/about/",
+              "excerpt": "...h Cross, Dollars Colony, Opp. Clarence Public School, J.P Nagar 4th Phase, Bengaluru - 560078, Karnataka, India. For any complaints pertaining to securities br..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "bootstrapped",
+              "url": "https://zerodha.com/about/",
+              "excerpt": "...product philosophies . People Nithin Kamath Founder, CEO Nithin bootstrapped and founded Zerodha in 2010 to overcome the hurdles he faced dur..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://zerodha.com/about/",
+            "https://zerodha.tech/"
+          ],
+          "http_ok_urls": [
+            "https://zerodha.com/about/",
+            "https://zerodha.tech/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "kite",
+            "trading",
+            "console",
+            "connect",
+            "brokerage"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://zerodha.com/about/",
+          "evidence_excerpt": "...Open account About Products Pricing Support Kite Trading platform Console Backoffice Kite Connect Trading APIs Coin Mutual funds Varsity Trading Q&A Utilities Calculators Brokerage calculator Margin calculator SIP calculator Updates Z-Connect blog Circulars / Bulletin IPOs Markets Education Varsity Trading Q&A We pioneered the discount broking model..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://zerodha.com/about/",
+            "https://en.wikipedia.org/wiki/Zerodha"
+          ],
+          "http_ok_urls": [
+            "https://zerodha.com/about/",
+            "https://en.wikipedia.org/wiki/Zerodha"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "kite",
+            "connect",
+            "trading",
+            "apis",
+            "broking"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://zerodha.com/about/",
+          "evidence_excerpt": "...ort Kite Trading platform Console Backoffice Kite Connect Trading APIs Coin Mutual funds Varsity Trading Q&A Utilities Calculators Brokerage calculator Margin calculator SIP calculator Updates Z-Connect blog Circulars / Bulletin IPOs Markets Education Varsity Trading Q&A We pioneered the discount broking model in India. Now, we are breaking ground..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "cashfree",
+      "company": "Cashfree Payments",
+      "founder": "Akash Sinha",
+      "verified_source_urls": [
+        "https://www.cashfree.com",
+        "https://www.ycombinator.com/companies/cashfree-payments",
+        "https://startupmap.in/startups/cashfree-payments"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.ycombinator.com/companies/cashfree-payments"
+          ],
+          "http_ok_urls": [
+            "https://www.ycombinator.com/companies/cashfree-payments"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Akash Sinha",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.ycombinator.com/companies/cashfree-payments",
+          "evidence_excerpt": "...y, Ola Money and Google Pay. Active Founders Akash Sinha Founder Founder at Cashfree (S17) Akash Sinha Founde..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://startupmap.in/startups/cashfree-payments",
+            "https://www.ycombinator.com/companies/cashfree-payments"
+          ],
+          "http_ok_urls": [
+            "https://startupmap.in/startups/cashfree-payments",
+            "https://www.ycombinator.com/companies/cashfree-payments"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "series c"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://startupmap.in/startups/cashfree-payments",
+          "evidence_excerpt": "[city @ startupmap.in] Cashfree Payments — FinTech startup in Bengaluru | StartupMap.in Explore Submit Contact Sign in ← Map / Startups in Bengalu... | [stage @ startupmap.in] ...in Bengaluru Cashfree Payments Bellandur, Bengaluru · FinTech · Series C Website ↗ Payment gateway and API banking platform for businesse...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://startupmap.in/startups/cashfree-payments",
+              "excerpt": "Cashfree Payments — FinTech startup in Bengaluru | StartupMap.in Explore Submit Contact Sign in ← Map / Startups in Bengalu..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series c",
+              "url": "https://startupmap.in/startups/cashfree-payments",
+              "excerpt": "...in Bengaluru Cashfree Payments Bellandur, Bengaluru · FinTech · Series C Website ↗ Payment gateway and API banking platform for businesse..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.ycombinator.com/companies/cashfree-payments",
+            "https://www.cashfree.com"
+          ],
+          "http_ok_urls": [
+            "https://www.ycombinator.com/companies/cashfree-payments",
+            "https://www.cashfree.com"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "payments",
+            "businesses.",
+            "payment",
+            "gateway",
+            "payouts"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.ycombinator.com/companies/cashfree-payments",
+          "evidence_excerpt": "...der for India. Cashfree is a next-generation payments company for Indian businesses. Cashfree helps 50,000+ businesses collect and send money with solutions such as an easy to integrate payment gateway that supports instant settlements & refunds; Payouts - an API banking platform for bulk disbursals; a split payment solution for marketplaces; a Bank Account Verification API; a dedicated UPI stack for businesses and Auto Collect - a virtual..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.cashfree.com",
+            "https://www.ycombinator.com/companies/cashfree-payments"
+          ],
+          "http_ok_urls": [
+            "https://www.cashfree.com",
+            "https://www.ycombinator.com/companies/cashfree-payments"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "cashfree",
+            "payments",
+            "payment",
+            "instant",
+            "bulk"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.ycombinator.com/companies/cashfree-payments",
+          "evidence_excerpt": "...ext-gen digital payments provider for India. Cashfree is a next-generation payments company for Indian businesses. Cashfree helps 50,000+ businesses collect and send money with solutions such as an easy to integrate payment gateway that supports instant settlements & refunds; Payouts - an API banking platform for bulk disbursals; a split payment solution for mar..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "clear",
+      "company": "Clear (ClearTax)",
+      "founder": "Archit Gupta",
+      "verified_source_urls": [
+        "https://www.clear.in",
+        "https://www.clear.in/s/press-release-2021-10-25/",
+        "https://www.ycombinator.com/companies/cleartax",
+        "https://www.indianstartuptimes.com/startup-deep-dive/clear-deep-dive/"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.ycombinator.com/companies/cleartax",
+            "https://www.clear.in/s/press-release-2021-10-25/"
+          ],
+          "http_ok_urls": [
+            "https://www.ycombinator.com/companies/cleartax",
+            "https://www.clear.in/s/press-release-2021-10-25/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Archit Gupta",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.ycombinator.com/companies/cleartax",
+          "evidence_excerpt": "...: Active Location: Bengaluru, India Founders Archit Gupta Founder/CEO Archit Gupta Founder/CEO Srivatsan Chari..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://www.clear.in/s/press-release-2021-10-25/",
+            "https://www.ycombinator.com/companies/cleartax"
+          ],
+          "http_ok_urls": [
+            "https://www.clear.in/s/press-release-2021-10-25/",
+            "https://www.ycombinator.com/companies/cleartax"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bangalore",
+            "series c"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.clear.in/s/press-release-2021-10-25/",
+          "evidence_excerpt": "[city @ clear.in] ...pport Request a demo Login Clear raises $75 million in Series C investment Bangalore, 25th October, 2021 Clear (née ClearTax), India’s leading fintech SaaS com... | [stage @ clear.in] ...Safety Support Request a demo Login Clear raises $75 million in Series C investment Bangalore, 25th October, 2021 Clear (née ClearTax), I...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bangalore",
+              "url": "https://www.clear.in/s/press-release-2021-10-25/",
+              "excerpt": "...pport Request a demo Login Clear raises $75 million in Series C investment Bangalore, 25th October, 2021 Clear (née ClearTax), India’s leading fintech SaaS com..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series c",
+              "url": "https://www.clear.in/s/press-release-2021-10-25/",
+              "excerpt": "...Safety Support Request a demo Login Clear raises $75 million in Series C investment Bangalore, 25th October, 2021 Clear (née ClearTax), I..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.ycombinator.com/companies/cleartax",
+            "https://www.clear.in"
+          ],
+          "http_ok_urls": [
+            "https://www.ycombinator.com/companies/cleartax",
+            "https://www.clear.in"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "e-invoicing",
+            "accounts",
+            "payable",
+            "automation"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.clear.in",
+          "evidence_excerpt": "...implify Finances for Indians | Solutions for e-Invoicing, TDS, GST, ITR Filing Products INDIVIDUAL PRODUCTS GST G1-G9 filing ASP/GSP solution Accounts Payable Elevate processes with AI automation and vendor delight Vendor Management Streamline vendor management and collaboration in one unified portal MaxITC Optimise ITC for profitability E-Invoicing & E-Way Bill Bulk invoicing within any ERP T..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.clear.in",
+            "https://www.ycombinator.com/companies/cleartax"
+          ],
+          "http_ok_urls": [
+            "https://www.clear.in",
+            "https://www.ycombinator.com/companies/cleartax"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "clear",
+            "e-invoicing",
+            "gst",
+            "accounts",
+            "automation"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.clear.in",
+          "evidence_excerpt": "Clear | Simplify Finances for Indians | Solutions for e-Invoicing, TDS, GST, ITR Filing Products INDIVIDUAL PRODUCTS GST G1-G9 filing ASP/GSP solution Accounts Payable Elevate processes with AI automation and vendor delight Vendor Management Streaml..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "smallcase",
+      "company": "smallcase",
+      "founder": "Vasanth Kamath",
+      "verified_source_urls": [
+        "https://www.smallcase.com",
+        "https://www.smallcase.com/about",
+        "https://www.peakxv.com/companies/smallcase",
+        "https://startupmap.in/startups/smallcase"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.peakxv.com/companies/smallcase",
+            "https://startupmap.in/startups/smallcase"
+          ],
+          "http_ok_urls": [
+            "https://www.peakxv.com/companies/smallcase",
+            "https://startupmap.in/startups/smallcase"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Vasanth Kamath",
+            "founded"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.peakxv.com/companies/smallcase",
+          "evidence_excerpt": "...ase.com social media LinkedIn sector FinTech Founded 2015 Partnered 2018 current Stage Venture investment stage Venture ; region India Founders Vasanth Kamath Anugrah Shrivastava Rohan Gupta For media in..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://startupmap.in/startups/smallcase",
+            "https://www.smallcase.com/about"
+          ],
+          "http_ok_urls": [
+            "https://startupmap.in/startups/smallcase",
+            "https://www.smallcase.com/about"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "series c"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://startupmap.in/startups/smallcase",
+          "evidence_excerpt": "[city @ startupmap.in] smallcase — FinTech startup in Bengaluru | StartupMap.in Explore Submit Contact Sign in ← Map / Startups in Bengalu... | [stage @ startupmap.in] .../ Startups in Bengaluru smallcase MG Road, Bengaluru · FinTech · Series C Website ↗ Marketplace for thematic baskets of stocks and ETFs sm...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://startupmap.in/startups/smallcase",
+              "excerpt": "smallcase — FinTech startup in Bengaluru | StartupMap.in Explore Submit Contact Sign in ← Map / Startups in Bengalu..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series c",
+              "url": "https://startupmap.in/startups/smallcase",
+              "excerpt": ".../ Startups in Bengaluru smallcase MG Road, Bengaluru · FinTech · Series C Website ↗ Marketplace for thematic baskets of stocks and ETFs sm..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.peakxv.com/companies/smallcase",
+            "https://www.smallcase.com/about"
+          ],
+          "http_ok_urls": [
+            "https://www.peakxv.com/companies/smallcase",
+            "https://www.smallcase.com/about"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "thematic",
+            "stock",
+            "portfolios",
+            "mutual",
+            "funds"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.peakxv.com/companies/smallcase",
+          "evidence_excerpt": "...mallcase Indian investment platform offering thematic stock and ETF portfolios (smallcases), direct mutual funds, and expert-managed portfolios to retail investors through partnerships with brokers and asset managers. Website https://www.smallcase.com social media LinkedIn sector FinTech Founded 2015 Partnered 2018 current Stage Ve..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.peakxv.com/companies/smallcase",
+            "https://www.smallcase.com/about"
+          ],
+          "http_ok_urls": [
+            "https://www.peakxv.com/companies/smallcase",
+            "https://www.smallcase.com/about"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "thematic",
+            "stock",
+            "etf",
+            "smallcases",
+            "direct"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.peakxv.com/companies/smallcase",
+          "evidence_excerpt": "...mallcase Indian investment platform offering thematic stock and ETF portfolios (smallcases), direct mutual funds, and expert-managed portfolios to retail investors through partnerships with brokers..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "khatabook",
+      "company": "Khatabook",
+      "founder": "Ravish Naresh",
+      "verified_source_urls": [
+        "https://khatabook.com",
+        "https://www.ycombinator.com/companies/khatabook",
+        "https://www.peakxv.com/companies/khatabook",
+        "https://startupmap.in/startups/khatabook"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.ycombinator.com/companies/khatabook",
+            "https://www.peakxv.com/companies/khatabook"
+          ],
+          "http_ok_urls": [
+            "https://www.ycombinator.com/companies/khatabook",
+            "https://www.peakxv.com/companies/khatabook"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Ravish Naresh",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.ycombinator.com/companies/khatabook",
+          "evidence_excerpt": "...a Primary Partner: Gustaf Alstromer Founders Ravish Naresh Founder/CEO Ravish Naresh Founder/CEO Footer Y Combi..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://startupmap.in/startups/khatabook",
+            "https://www.ycombinator.com/companies/khatabook"
+          ],
+          "http_ok_urls": [
+            "https://startupmap.in/startups/khatabook",
+            "https://www.ycombinator.com/companies/khatabook"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "series c"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://startupmap.in/startups/khatabook",
+          "evidence_excerpt": "[city @ startupmap.in] Khatabook — FinTech startup in Bengaluru | StartupMap.in Explore Submit Contact Sign in ← Map / Startups in Bengalu... | [stage @ startupmap.in] ...tartups in Bengaluru Khatabook HSR Layout, Bengaluru · FinTech · Series C Website ↗ Digital ledger and payments app for small merchants Kh...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://startupmap.in/startups/khatabook",
+              "excerpt": "Khatabook — FinTech startup in Bengaluru | StartupMap.in Explore Submit Contact Sign in ← Map / Startups in Bengalu..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series c",
+              "url": "https://startupmap.in/startups/khatabook",
+              "excerpt": "...tartups in Bengaluru Khatabook HSR Layout, Bengaluru · FinTech · Series C Website ↗ Digital ledger and payments app for small merchants Kh..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.ycombinator.com/companies/khatabook"
+          ],
+          "http_ok_urls": [
+            "https://www.ycombinator.com/companies/khatabook"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "financial",
+            "services",
+            "lending",
+            "fintech",
+            "digital"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.ycombinator.com/companies/khatabook",
+          "evidence_excerpt": "...book Khatabook Manage your ledgers and avail Financial Services like Lending on your… Summer 2018 Active Fintech Company Jobs 0 News https://khatabook.com/ Manage your ledgers and avail Financial Services like Lending on your… Replace your traditional ledgers with new digital Khatabook and Avail financial services like Lending for your business. Business owners can use t..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.ycombinator.com/companies/khatabook"
+          ],
+          "http_ok_urls": [
+            "https://www.ycombinator.com/companies/khatabook"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "lending",
+            "ledgers",
+            "financial",
+            "services",
+            "digital"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.ycombinator.com/companies/khatabook",
+          "evidence_excerpt": "...ur ledgers and avail Financial Services like Lending on your… Summer 2018 Active Fintech Company Jobs 0 News https://khatabook.com/ Manage your ledgers and avail Financial Services like Lending on your… Replace your traditional ledgers with new digital Khatabook and Avail financial services like Lending for your business. Business owners can use the app to record credit (Jam..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "darwinbox",
+      "company": "Darwinbox",
+      "founder": "Chaitanya Peddi",
+      "verified_source_urls": [
+        "https://darwinbox.com",
+        "https://darwinbox.com/contact-us",
+        "https://newsroom.darwinbox.com/press-release/partners-group-and-kkr-invest-140-million-in-darwinbox",
+        "https://www.peakxv.com/companies/darwinbox",
+        "https://startupmap.in/startups/darwinbox"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.peakxv.com/companies/darwinbox"
+          ],
+          "http_ok_urls": [
+            "https://www.peakxv.com/companies/darwinbox"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Chaitanya Peddi",
+            "founded"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.peakxv.com/companies/darwinbox",
+          "evidence_excerpt": "....com social media LinkedIn sector Enterprise Founded 2015 Partnered 2019 current Stage Venture investment stage Venture ; region India Founders Rohit Chennamaneni Jayant Paleti Chaitanya Peddi For media inquiries, please email: pr@peakxv..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://startupmap.in/startups/darwinbox",
+            "https://darwinbox.com/contact-us"
+          ],
+          "http_ok_urls": [
+            "https://startupmap.in/startups/darwinbox",
+            "https://darwinbox.com/contact-us"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "hyderabad",
+            "series d"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://startupmap.in/startups/darwinbox",
+          "evidence_excerpt": "[city @ startupmap.in] Darwinbox — HRTech startup in Hyderabad | StartupMap.in Explore Submit Contact Sign in ← Map / Startups in Hyderab... | [stage @ startupmap.in] ...Startups in Hyderabad Darwinbox HITEC City, Hyderabad · HRTech · Series D Website ↗ Cloud-based HCM platform for the Asia-to-world enterpr...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "hyderabad",
+              "url": "https://startupmap.in/startups/darwinbox",
+              "excerpt": "Darwinbox — HRTech startup in Hyderabad | StartupMap.in Explore Submit Contact Sign in ← Map / Startups in Hyderab..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series d",
+              "url": "https://startupmap.in/startups/darwinbox",
+              "excerpt": "...Startups in Hyderabad Darwinbox HITEC City, Hyderabad · HRTech · Series D Website ↗ Cloud-based HCM platform for the Asia-to-world enterpr..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.peakxv.com/companies/darwinbox",
+            "https://newsroom.darwinbox.com/press-release/partners-group-and-kkr-invest-140-million-in-darwinbox"
+          ],
+          "http_ok_urls": [
+            "https://www.peakxv.com/companies/darwinbox",
+            "https://newsroom.darwinbox.com/press-release/partners-group-and-kkr-invest-140-million-in-darwinbox"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "ai-native",
+            "human",
+            "capital",
+            "management",
+            "covering"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.peakxv.com/companies/darwinbox",
+          "evidence_excerpt": "...Surge News & Insights About ← Back Darwinbox AI-native human capital management (HCM) platform serving large enterprises across Asia with end-to-end HR software covering core HR, talent management, payroll, and employee experience. Website https://ww..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://newsroom.darwinbox.com/press-release/partners-group-and-kkr-invest-140-million-in-darwinbox"
+          ],
+          "http_ok_urls": [
+            "https://newsroom.darwinbox.com/press-release/partners-group-and-kkr-invest-140-million-in-darwinbox"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "unified",
+            "payroll",
+            "darwinbox",
+            "super",
+            "agent"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://newsroom.darwinbox.com/press-release/partners-group-and-kkr-invest-140-million-in-darwinbox",
+          "evidence_excerpt": "...esia Malaysia Philippines Singapore Thailand Unified Payroll Employee Experience Employee Journey Management Enterprise Social Network Employee Engagement HR Service Management Employee Helpdesk Innovations Darwinbox Extensibility Suite Skills Mobile HRMS Darwinbox on MS Teams Multilingual Darwinbox Super Agent AI in Recruitment Employee Support Agent Ind..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "chargebee",
+      "company": "Chargebee",
+      "founder": "Krish Subramanian",
+      "verified_source_urls": [
+        "https://www.chargebee.com",
+        "https://www.chargebee.com/company/",
+        "https://www.chargebee.com/contact/",
+        "https://www.peakxv.com/companies/chargebee"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.chargebee.com/company/",
+            "https://www.peakxv.com/companies/chargebee"
+          ],
+          "http_ok_urls": [
+            "https://www.chargebee.com/company/",
+            "https://www.peakxv.com/companies/chargebee"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Krish Subramanian",
+            "ceo"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.chargebee.com/company/",
+          "evidence_excerpt": "...Us - Our Team & The Story behind Chargebee × Krish Subramanian CEO & Co-founder Krish Subramanian, CEO & Co-fou..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://www.chargebee.com/contact/",
+            "https://www.peakxv.com/companies/chargebee"
+          ],
+          "http_ok_urls": [
+            "https://www.chargebee.com/contact/",
+            "https://www.peakxv.com/companies/chargebee"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "chennai",
+            "stage growth"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.chargebee.com/contact/ | https://www.peakxv.com/companies/chargebee",
+          "evidence_excerpt": "[city @ chargebee.com] ...terdam Netherlands Dublin Hennebique Studios, 5 Dame Lane, Dublin D02 HC67 Chennai 10th Floor, Littlewood Tower, Ramanujan IT Park, Taramani, Chennai 600113.... | [stage @ peakxv.com] ...a LinkedIn sector Enterprise Founded 2011 Partnered 2021 current Stage Growth investment stage Venture ; Growth ; region India Global Founders...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "chennai",
+              "url": "https://www.chargebee.com/contact/",
+              "excerpt": "...terdam Netherlands Dublin Hennebique Studios, 5 Dame Lane, Dublin D02 HC67 Chennai 10th Floor, Littlewood Tower, Ramanujan IT Park, Taramani, Chennai 600113...."
+            },
+            "stage": {
+              "matched": true,
+              "token": "stage growth",
+              "url": "https://www.peakxv.com/companies/chargebee",
+              "excerpt": "...a LinkedIn sector Enterprise Founded 2011 Partnered 2021 current Stage Growth investment stage Venture ; Growth ; region India Global Founders..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.peakxv.com/companies/chargebee",
+            "https://www.chargebee.com"
+          ],
+          "http_ok_urls": [
+            "https://www.peakxv.com/companies/chargebee",
+            "https://www.chargebee.com"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "subscription",
+            "billing",
+            "revenue",
+            "recognition",
+            "enterprise"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.peakxv.com/companies/chargebee",
+          "evidence_excerpt": "...ights About ← Back Chargebee Chargebee helps subscription businesses manage billing, revenue recognition, pricing and retention. Website https://www.chargebee.com social media LinkedIn sector Enterprise Founded 2011 Partnered 2021 current Stage Growth investment stage Venture ; Growth ; region India Global Founders Rajaraman Santhanam; Krishnamoorthy..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.peakxv.com/companies/chargebee",
+            "https://www.chargebee.com/company/"
+          ],
+          "http_ok_urls": [
+            "https://www.peakxv.com/companies/chargebee",
+            "https://www.chargebee.com/company/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "subscription",
+            "billing",
+            "revenue",
+            "recognition",
+            "pricing"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.peakxv.com/companies/chargebee",
+          "evidence_excerpt": "...ights About ← Back Chargebee Chargebee helps subscription businesses manage billing, revenue recognition, pricing and retention. Website https://www.chargebee.com social media LinkedIn sector Enterprise Founded 2011 Partnered 2021 current Stage Growth investment stage Venture ; Growth ; region India Global Founders Rajaraman Santhanam; Krishnamoorthy..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "druva",
+      "company": "Druva",
+      "founder": "Jaspreet Singh",
+      "verified_source_urls": [
+        "https://www.druva.com",
+        "https://en.wikipedia.org/wiki/Druva"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Druva"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Druva"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Jaspreet Singh",
+            "ceo"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Druva",
+          "evidence_excerpt": "...lara , California , United States Key people Jaspreet Singh (CEO) Milind Borate (CTO) Products Druva Phoenix..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Druva"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Druva"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "pune",
+            "series d"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Druva",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...) Druva Inc. Type Private Industry Cloud computing Backup Founded 2008 in Pune , India Founders Jaspreet Singh, Milind Borate, Ramani Kothandaraman Headq... | [stage @ en.wikipedia.org] ...a released its Phoenix server backup product [ 11 ] and received Series D funding. [ 12 ] By 2016, the company set up a subsidiary in Japa...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "pune",
+              "url": "https://en.wikipedia.org/wiki/Druva",
+              "excerpt": "...) Druva Inc. Type Private Industry Cloud computing Backup Founded 2008 in Pune , India Founders Jaspreet Singh, Milind Borate, Ramani Kothandaraman Headq..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series d",
+              "url": "https://en.wikipedia.org/wiki/Druva",
+              "excerpt": "...a released its Phoenix server backup product [ 11 ] and received Series D funding. [ 12 ] By 2016, the company set up a subsidiary in Japa..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Druva",
+            "https://www.druva.com"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Druva",
+            "https://www.druva.com"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "cloud-native",
+            "saas",
+            "backup",
+            "data",
+            "resilience"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.druva.com",
+          "evidence_excerpt": "...iance and accelerate eDiscovery with Druva’s cloud-native SaaS. Instantly search backup data, apply legal holds, and simplify governance. eDiscovery & Legal Hold Compliance & Sensitive Data Governance Data Resilience Data Resilience Discover Druva's data resilience solutions to protect, backup, and recover your enterprise data effortlessly in the cloud. Ensure business continuity with secure, scalable, and automated data protection solutions. Cloud Native Data Center/Hybrid S..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.druva.com",
+            "https://en.wikipedia.org/wiki/Druva"
+          ],
+          "http_ok_urls": [
+            "https://www.druva.com",
+            "https://en.wikipedia.org/wiki/Druva"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "resilience",
+            "cloud",
+            "fully",
+            "managed",
+            "saas"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.druva.com",
+          "evidence_excerpt": "Druva Resilience Cloud | Fully Managed SaaS Platform | Druva Use Cases AI Resilience AI Resilience AI AI Claude Copilot MCP Endpoints Endpoints Endpoints Cloud Native Cloud Native AWS AWS Amazon EC2 Amazon RDS Amazon S3 Amazon EFS M..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "uniphore",
+      "company": "Uniphore",
+      "founder": "Umesh Sachdev",
+      "verified_source_urls": [
+        "https://www.uniphore.com",
+        "https://en.wikipedia.org/wiki/Uniphore"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Uniphore"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Uniphore"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Umesh Sachdev",
+            "ceo"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Uniphore",
+          "evidence_excerpt": "...rnia , U.S. Area served Worldwide Key people Umesh Sachdev (CEO) Ravi Saraogi (president, APAC) Services Art..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Uniphore"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Uniphore"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "chennai",
+            "series d"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Uniphore",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...u BusinessLine . Retrieved 21 June 2021 . ↑ Pahwa, Akanksha (7 May 2015). \"Chennai Based Speech Recognition Solutions Startup Uniphore Grabs Funding From Kri... | [stage @ en.wikipedia.org] ...ret emotions. [ 25 ] [ 26 ] The company received $140 million in Series D funding, led by Sorenson Capital Partners, in March 2021, bringi...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "chennai",
+              "url": "https://en.wikipedia.org/wiki/Uniphore",
+              "excerpt": "...u BusinessLine . Retrieved 21 June 2021 . ↑ Pahwa, Akanksha (7 May 2015). \"Chennai Based Speech Recognition Solutions Startup Uniphore Grabs Funding From Kri..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "series d",
+              "url": "https://en.wikipedia.org/wiki/Uniphore",
+              "excerpt": "...ret emotions. [ 25 ] [ 26 ] The company received $140 million in Series D funding, led by Sorenson Capital Partners, in March 2021, bringi..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://www.uniphore.com",
+            "https://en.wikipedia.org/wiki/Uniphore"
+          ],
+          "http_ok_urls": [
+            "https://www.uniphore.com",
+            "https://en.wikipedia.org/wiki/Uniphore"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "business",
+            "cloud",
+            "enterprise ai",
+            "voice"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Uniphore",
+          "evidence_excerpt": "...[ 2 ] [ 3 ] [ 4 ] Uniphore is known for its \"Business AI Cloud,\" an enterprise AI platform that combines data, knowledge, models, and software agents for use in sales, marketing, and service. [ 5 ] [ 6 ] The company has also acquired firms in video emotion AI, AI agents, low-code automation, knowledge automation, voice and screen capture, customer data platforms,..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.uniphore.com",
+            "https://en.wikipedia.org/wiki/Uniphore"
+          ],
+          "http_ok_urls": [
+            "https://www.uniphore.com",
+            "https://en.wikipedia.org/wiki/Uniphore"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "agentic",
+            "business",
+            "cloud",
+            "knowledge",
+            "layers"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Uniphore",
+          "evidence_excerpt": "...e Business AI Cloud and Business AI Suite of agentic AI applications. [ 5 ] Business AI Cloud [ edit ] Uniphore’s Business AI Cloud is a full-stack platform that organizes enterprise data and knowledge for agentic AI applications. The platform enables deployment across clouds and existing data sources. Key layers and capabilities include the following. [ 5..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "cred",
+      "company": "CRED",
+      "founder": "Kunal Shah",
+      "verified_source_urls": [
+        "https://cred.club",
+        "https://cred.club/about",
+        "https://www.peakxv.com/companies/cred",
+        "https://en.wikipedia.org/wiki/CRED"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://www.peakxv.com/companies/cred",
+            "https://en.wikipedia.org/wiki/CRED"
+          ],
+          "http_ok_urls": [
+            "https://www.peakxv.com/companies/cred",
+            "https://en.wikipedia.org/wiki/CRED"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Kunal Shah",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/CRED",
+          "evidence_excerpt": "...re [ 1 ] Founded 2018 ; 8 years ago ( 2018 ) Founder Kunal Shah Headquarters Bengaluru , Karnataka , India R..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://www.peakxv.com/companies/cred",
+            "https://en.wikipedia.org/wiki/CRED"
+          ],
+          "http_ok_urls": [
+            "https://www.peakxv.com/companies/cred",
+            "https://en.wikipedia.org/wiki/CRED"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "bengaluru",
+            "stage growth"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/CRED | https://www.peakxv.com/companies/cred",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...[ 1 ] Founded 2018 ; 8 years ago ( 2018 ) Founder Kunal Shah Headquarters Bengaluru , Karnataka , India Revenue ₹ 2,473 crore (US$260 million) (FY24) [ 2 ] Ne... | [stage @ peakxv.com] ...edia LinkedIn sector FinTech Founded 2018 Partnered 2018 current Stage Growth investment stage Venture ; region India Founders Kunal Shah For...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "bengaluru",
+              "url": "https://en.wikipedia.org/wiki/CRED",
+              "excerpt": "...[ 1 ] Founded 2018 ; 8 years ago ( 2018 ) Founder Kunal Shah Headquarters Bengaluru , Karnataka , India Revenue ₹ 2,473 crore (US$260 million) (FY24) [ 2 ] Ne..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "stage growth",
+              "url": "https://www.peakxv.com/companies/cred",
+              "excerpt": "...edia LinkedIn sector FinTech Founded 2018 Partnered 2018 current Stage Growth investment stage Venture ; region India Founders Kunal Shah For..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://cred.club/about",
+            "https://www.peakxv.com/companies/cred"
+          ],
+          "http_ok_urls": [
+            "https://cred.club/about",
+            "https://www.peakxv.com/companies/cred"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "go",
+            "members-only",
+            "credit",
+            "card",
+            "bill"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://cred.club/about",
+          "evidence_excerpt": "about us - CRED Go back to website about CRED CRED is a members-only club that rewards individuals for their timely credit card bill payments by providing them with exclusive offers and access to premium experiences. It is a platform that allows credit card users to manage multiple cards along with an analysis of their credit score. Members with a high Experian or CRIF..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://cred.club/about",
+            "https://www.peakxv.com/companies/cred"
+          ],
+          "http_ok_urls": [
+            "https://cred.club/about",
+            "https://www.peakxv.com/companies/cred"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "cred",
+            "members-only",
+            "credit",
+            "card",
+            "payments"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.peakxv.com/companies/cred",
+          "evidence_excerpt": "CRED | Peak XV Partners Portfolio Company Team Companies Surge News & Insights About ← Back CRED CRED is a members-only fintech platform offering credit card payments, rewards, credit and financial products. Website https://www.cred.club social media LinkedIn sector FinTech Fo..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
     }
   ]
 }

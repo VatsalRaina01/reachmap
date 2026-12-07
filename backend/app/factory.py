@@ -20,10 +20,10 @@ from fastapi.responses import FileResponse, HTMLResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 import httpx
 
-from .config import FRONTEND_DIST_DIR, SAMPLE_PROFILES_PATH, Settings
+from .config import DATA_DIR, FRONTEND_DIST_DIR, SAMPLE_PROFILES_PATH, Settings
 from .cv_parser import extract_pdf_text, parse_profile_facts
 from .db import Database, utc_now_iso
-from .email_finder import get_founder_email_research_sample, verify_email_pattern
+from .email_finder import OSS_SOURCE_SPECS, get_founder_email_research_sample, verify_email_pattern
 from .email_generator import generate_cold_email, verify_draft_grounding
 from .matcher import HybridStartupMatcher
 from .schemas import (
@@ -207,6 +207,40 @@ def create_app(settings: Optional[Settings] = None) -> FastAPI:
 
     deployed_commit = _resolve_deployed_commit()
 
+    def _compute_data_scope() -> dict:
+        total = len(matcher.startups)
+        with_sources = [s for s in matcher.startups if s.field_sources]
+        all_four = sum(
+            1
+            for s in with_sources
+            if len(s.field_sources) == 4
+            and all((s.field_checks or {}).get(k) == "html_tokens_screened" for k in s.field_sources)
+        )
+        founder_coloc = sum(
+            1 for s in with_sources if (s.field_checks or {}).get("founder") == "html_tokens_screened"
+        )
+        human_reviewed = 0
+        audit_file = DATA_DIR / "source_content_audit.json"
+        if audit_file.exists():
+            try:
+                human_reviewed = int(json.loads(audit_file.read_text(encoding="utf-8")).get("human_reviewed_count", 0))
+            except Exception:
+                human_reviewed = 0
+        oss_domains = sorted(d for d in OSS_SOURCE_SPECS if d in blocked_domains)
+        return {
+            "total_startups": total,
+            "records_with_field_sources": len(with_sources),
+            "all_four_fields_screened": all_four,
+            "founder_role_colocated": founder_coloc,
+            "records_url_only": total - len(with_sources),
+            "human_reviewed_count": human_reviewed,
+            "oss_indexed_count": len(oss_domains),
+            "oss_indexed_domains": oss_domains,
+            "pattern_dns_only_count": total - len(oss_domains),
+        }
+
+    data_scope = _compute_data_scope()
+
     @app.get("/api/health")
     def health() -> dict:
         return {
@@ -224,6 +258,7 @@ def create_app(settings: Optional[Settings] = None) -> FastAPI:
             "public_demo_mode": cfg.public_demo_mode,
             "smtp_self_enabled": smtp_self_enabled,
             "profile_ttl_hours": cfg.profile_ttl_hours,
+            "data_scope": data_scope,
         }
 
     @app.get("/api/sample-profiles")
