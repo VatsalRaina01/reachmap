@@ -11,6 +11,20 @@ fi
 export REACHMAP_GIT_SHA="$SHORT_SHA"
 echo "Deploying ReachMap with REACHMAP_GIT_SHA=${REACHMAP_GIT_SHA}"
 docker rm -f reachmap >/dev/null 2>&1 || true
+
+# On 20 GB EBS hosts, reclaim previous runtime image space before unpacking a fresh image
+AVAIL_KB=$(df -k --output=avail / | tail -1 | tr -d '[:space:]')
+if [ "${AVAIL_KB:-0}" -lt 7340032 ]; then
+  echo "Free disk < 7 GB (${AVAIL_KB} KB); pruning previous image before build..."
+  docker rmi reachmap-reachmap:latest >/dev/null 2>&1 || true
+  docker image prune -f >/dev/null 2>&1 || true
+fi
+AVAIL_KB2=$(df -k --output=avail / | tail -1 | tr -d '[:space:]')
+if [ "${AVAIL_KB2:-0}" -lt 5242880 ]; then
+  echo "Free disk still < 5 GB (${AVAIL_KB2} KB); pruning stale builder cache..."
+  docker builder prune -f --filter "until=1h" >/dev/null 2>&1 || true
+fi
+
 docker compose up -d --build
 for i in $(seq 1 30); do
   if curl -fsS http://127.0.0.1:7860/api/health; then
