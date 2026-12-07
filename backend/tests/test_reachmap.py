@@ -1402,3 +1402,35 @@ def test_check_hosted_health_asserts_embedding_mode_and_blind_eval_kappa(monkeyp
     )
     assert blind_res["cohens_kappa_binary"] == 1.0
     assert blind_res["cv_count"] == 1
+
+    try:
+        sbe.evaluate_blind_annotations(
+            {
+                "ratings": [
+                    {"cv_id": "cv1", "startup_id": "s1", "rater_a": None, "rater_b": None, "model_rank": 1},
+                ]
+            }
+        )
+        assert False, "Expected ValueError for unfilled human ratings"
+    except ValueError as exc:
+        assert "Unfilled human annotation" in str(exc)
+
+
+def test_export_blind_eval_packet_contains_unfilled_held_out_pairs(tmp_path) -> None:
+    import sys
+
+    scripts_dir = str(ROOT_DIR / "backend" / "scripts")
+    if scripts_dir not in sys.path:
+        sys.path.insert(0, scripts_dir)
+    import export_blind_eval_packet as ebep  # type: ignore
+
+    md_path = tmp_path / "packet.md"
+    json_path = tmp_path / "template.json"
+    payload = ebep.generate_blind_packet(packet_md_path=md_path, template_json_path=json_path)
+    assert payload["human_rated_count"] == 0
+    assert payload["status"] == "awaiting_independent_human_raters"
+    assert payload["cv_count"] == 6
+    assert payload["dataset_startup_count"] == 50
+    assert len(payload["ratings"]) >= 30
+    assert all(r["rater_a"] is None and r["rater_b"] is None for r in payload["ratings"])
+    assert "awaiting_independent_human_raters" in md_path.read_text(encoding="utf-8")

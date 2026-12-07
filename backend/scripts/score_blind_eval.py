@@ -32,6 +32,13 @@ def evaluate_blind_annotations(payload: dict) -> dict:
     if not ratings:
         raise ValueError("No blind human annotations provided in payload['ratings']")
 
+    for row in ratings:
+        if row.get("rater_a") is None or row.get("rater_b") is None:
+            raise ValueError(
+                f"Unfilled human annotation for cv_id={row.get('cv_id')} item={row.get('startup_id')}; "
+                "independent reviewers must populate integer ratings (0, 1, or 2) before scoring."
+            )
+
     labels_a = [1 if int(r["rater_a"]) >= 1 else 0 for r in ratings]
     labels_b = [1 if int(r["rater_b"]) >= 1 else 0 for r in ratings]
     kappa = compute_cohens_kappa(labels_a, labels_b)

@@ -2,7 +2,7 @@
 
 > Generated automatically by [`backend/scripts/run_sample_walkthrough.py`](backend/scripts/run_sample_walkthrough.py) against an isolated temporary SQLite DB (`create_app` imported from `app.factory` using threadless `httpx.ASGITransport`).
 > Scope Note: Single-fixture demonstration on `sample_profiles[0]`, not a cross-CV ranking benchmark. In this verified run, ranking uses local semantic embeddings (`all-MiniLM-L6-v2`) + `BM25` (RRF $k=60$), while email drafting uses deterministic rule-based synthesis (`grounded-nlg`) rather than a live LLM call.
-> Startup count: **35** curated Indian startups.
+> Startup count: **50** curated Indian startups.
 
 ---
 
@@ -23,12 +23,12 @@
 | Rank | Pool Index | Founder | Startup | Connection Pills | Concrete Match Reason |
 |---|---|---|---|---|---|
 | #1 | 96 | Vaibhavi Gangwar (Co-Founder & CEO) | Maxim AI (`getmaxim.ai`) | Python, TypeScript, AI Evaluation, Bengaluru | CV/project stack: Python, TypeScript, React.js, LLM Evals · Interest/theme overlap: AI Evaluation, AI Agents · Based in Bengaluru |
-| #2 | 94 | Abhishek Nayak (Co-Founder & CEO) | Appsmith (`appsmith.com`) | React.js, TypeScript, Open Source, Bengaluru | CV/project stack: React.js, TypeScript, Java, REST APIs · Interest/theme overlap: Open Source, Full-Stack · Based in Bengaluru |
-| #3 | 91 | Nayrhit Bhattacharya (Co-Founder) | Gushwork (`gushwork.ai`) | Python, FastAPI, AI Agents, Bengaluru | CV/project stack: Python, FastAPI, React.js, Playwright · Interest/theme overlap: AI Agents, Early-Stage · Based in Bengaluru |
-| #4 | 89 | Soham Ganatra (Co-Founder) | Composio (`composio.dev`) | Python, TypeScript, AI Agents, Bengaluru | CV/project stack: Python, TypeScript, AI Agents, LangChain · Interest/theme overlap: AI Agents, Open Source · Based in Bengaluru |
-| #5 | 87 | Rohit Agarwal (Co-Founder) | Portkey (`portkey.ai`) | TypeScript, Python, AI Reliability, Bengaluru | CV/project stack: TypeScript, Python, Guardrails, REST APIs · Interest/theme overlap: AI Reliability, Guardrails · Based in Bengaluru |
+| #2 | 93 | Abhishek Nayak (Co-Founder & CEO) | Appsmith (`appsmith.com`) | React.js, TypeScript, Open Source, Bengaluru | CV/project stack: React.js, TypeScript, Java, REST APIs · Interest/theme overlap: Open Source, Full-Stack · Based in Bengaluru |
+| #3 | 92 | Nayrhit Bhattacharya (Co-Founder) | Gushwork (`gushwork.ai`) | Python, FastAPI, AI Agents, Bengaluru | CV/project stack: Python, FastAPI, React.js, Playwright · Interest/theme overlap: AI Agents, Early-Stage · Based in Bengaluru |
+| #4 | 88 | Soham Ganatra (Co-Founder) | Composio (`composio.dev`) | Python, TypeScript, AI Agents, Bengaluru | CV/project stack: Python, TypeScript, AI Agents, LangChain · Interest/theme overlap: AI Agents, Open Source · Based in Bengaluru |
+| #5 | 88 | Gaurav Agarwal (Founder & CEO) | RagaAI (`raga.ai`) | Python, PyTorch, Agent Reliability, Bengaluru | CV/project stack: Python, PyTorch, FastAPI, React.js · Interest/theme overlap: Agent Reliability, Evaluation · Based in Bengaluru |
 
-*(Important: Pool Index values normalize across the current 35-company set and are not calibrated probabilities of hiring fit.)*
+*(Important: Pool Index values normalize across the current 50-company curated set and are not calibrated probabilities of hiring fit.)*
 
 ---
 
