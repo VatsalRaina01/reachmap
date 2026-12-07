@@ -1,10 +1,10 @@
 {
-  "audited_at": "2026-12-07T06:35:47.585941+00:00",
+  "audited_at": "2026-12-07T08:39:31.551513+00:00",
   "audit_method": "automated_html_keyword_screening_aid",
-  "total_startups": 50,
-  "records_with_field_sources": 49,
-  "founder_html_tokens_screened_count": 49,
-  "all_four_fields_html_tokens_screened_count": 46,
+  "total_startups": 70,
+  "records_with_field_sources": 69,
+  "founder_html_tokens_screened_count": 69,
+  "all_four_fields_html_tokens_screened_count": 66,
   "records_url_only": 1,
   "human_reviewed_count": 0,
   "human_verification_note": "Zero entries have formal manual verification recorded yet; automated HTML keyword co-occurrence confirms passage proximity only and does not prove freshness or factual truth.",
@@ -943,8 +943,8 @@
         "https://smallest.ai",
         "https://smallest.ai/about",
         "https://github.com/smallest-inc",
-        "https://smallest.ai/blog/series-a-funding-13m-next-generation-voice-ai",
-        "https://startupmap.in/startups/smallest-ai"
+        "https://startupmap.in/startups/smallest-ai",
+        "https://smallest.ai/blog/series-a-funding-13m-next-generation-voice-ai"
       ],
       "field_checks": {
         "founder": "html_tokens_screened",
@@ -4547,8 +4547,7 @@
       "verified_source_urls": [
         "https://www.clear.in",
         "https://www.clear.in/s/press-release-2021-10-25/",
-        "https://www.ycombinator.com/companies/cleartax",
-        "https://www.indianstartuptimes.com/startup-deep-dive/clear-deep-dive/"
+        "https://www.ycombinator.com/companies/cleartax"
       ],
       "field_checks": {
         "founder": "html_tokens_screened",
@@ -5411,6 +5410,2095 @@
           "missing_components": [],
           "evidence_url": "https://www.peakxv.com/companies/cred",
           "evidence_excerpt": "CRED | Peak XV Partners Portfolio Company Team Companies Surge News & Insights About ← Back CRED CRED is a members-only fintech platform offering credit card payments, rewards, credit and financial products. Website https://www.cred.club social media LinkedIn sector FinTech Fo..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "zoho",
+      "company": "Zoho Corporation",
+      "founder": "Sridhar Vembu",
+      "verified_source_urls": [
+        "https://www.zoho.com",
+        "https://www.zoho.com/aboutus.html",
+        "https://en.wikipedia.org/wiki/Zoho_Corporation"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Zoho_Corporation"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Zoho_Corporation"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Sridhar Vembu",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Zoho_Corporation",
+          "evidence_excerpt": "...November 2026 . ↑ \"Princeton PhD to Zoho co-founder: Sridhar Vembu's academic journey\" . India Today . 14 Octob..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Zoho_Corporation"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Zoho_Corporation"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "chennai",
+            "private"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Zoho_Corporation",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...cyclopedia Indian technology company Zoho Corporation Zoho headquarters in Chennai , India Formerly AdventNet (1996–2009) Type Private Industry Software Foun... | [stage @ en.wikipedia.org] ...dquarters in Chennai , India Formerly AdventNet (1996–2009) Type Private Industry Software Founded 1996 ; 30 years ago ( 1996 ) Founders...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "chennai",
+              "url": "https://en.wikipedia.org/wiki/Zoho_Corporation",
+              "excerpt": "...cyclopedia Indian technology company Zoho Corporation Zoho headquarters in Chennai , India Formerly AdventNet (1996–2009) Type Private Industry Software Foun..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "private",
+              "url": "https://en.wikipedia.org/wiki/Zoho_Corporation",
+              "excerpt": "...dquarters in Chennai , India Formerly AdventNet (1996–2009) Type Private Industry Software Founded 1996 ; 30 years ago ( 1996 ) Founders..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Zoho_Corporation",
+            "https://www.zoho.com/aboutus.html"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Zoho_Corporation",
+            "https://www.zoho.com/aboutus.html"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "internet",
+            "security",
+            "software",
+            "over",
+            "million"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Zoho_Corporation",
+          "evidence_excerpt": "...sales and marketing, customer service , and internet security . According to Forbes , as of 2025, its software is used by over 120 million users across over a million organisations. [ 6 ] References [ edit ] ↑ Ramnath, N. S. (18 June 2022). \"The Contrarian\" . Founding Fuel . Retrieved 2 November 2026 . ↑ Jacob, Shine (27 January 2025). \"Sridhar Vembu steps down as Zoho CEO; Shailesh Kumar Davey to succeed\" . Business Standard . Retrieved 2 November 2026 . ↑ Dil..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Zoho_Corporation"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Zoho_Corporation"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "software",
+            "sales",
+            "marketing",
+            "customer",
+            "service"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Zoho_Corporation",
+          "evidence_excerpt": "...tin, Texas and Chennai, India . Its range of software tools cater to sales and marketing, customer service , and internet security . According to Forbes , as of 2025, its software is used by over 120 million users across over a million organisations. [ 6 ] References [ edit ] ↑ R..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "paytm",
+      "company": "Paytm",
+      "founder": "Vijay Shekhar Sharma",
+      "verified_source_urls": [
+        "https://paytm.com",
+        "https://paytm.com/about-us",
+        "https://en.wikipedia.org/wiki/Paytm",
+        "https://github.com/paytm"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Paytm"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Paytm"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Vijay Shekhar Sharma",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Paytm",
+          "evidence_excerpt": "...ommerce Founded 2010 ; 16 years ago ( 2010 ) Founder Vijay Shekhar Sharma Headquarters Noida , Uttar Pradesh , India A..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Paytm"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Paytm"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "noida",
+            "public"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Paytm",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...hnology company Not to be confused with Paym . PayTM PayTM headquarters in Noida Trade name PayTM Type Public Traded as NSE : PAYTM BSE : 543396 ISIN INE98... | [stage @ en.wikipedia.org] ...h Paym . PayTM PayTM headquarters in Noida Trade name PayTM Type Public Traded as NSE : PAYTM BSE : 543396 ISIN INE982J01020 Industry Fi...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "noida",
+              "url": "https://en.wikipedia.org/wiki/Paytm",
+              "excerpt": "...hnology company Not to be confused with Paym . PayTM PayTM headquarters in Noida Trade name PayTM Type Public Traded as NSE : PAYTM BSE : 543396 ISIN INE98..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "public",
+              "url": "https://en.wikipedia.org/wiki/Paytm",
+              "excerpt": "...h Paym . PayTM PayTM headquarters in Noida Trade name PayTM Type Public Traded as NSE : PAYTM BSE : 543396 ISIN INE982J01020 Industry Fi..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Paytm",
+            "https://paytm.com/about-us"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Paytm",
+            "https://paytm.com/about-us"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "financial",
+            "technology",
+            "mobile",
+            "mobile payments",
+            "payments"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Paytm",
+          "evidence_excerpt": "...AYTM BSE : 543396 ISIN INE982J01020 Industry Financial technology E-commerce Founded 2010 ; 16 years ago ( 2010 ) Founder Vijay Shekhar Sharma Headquarters Noida , Uttar Pradesh , India Areas served Worldwide Key people Vijay Shekhar Sharma ( CEO ) Products PayTM Insider PayTM PG PayTM Money PayTM Insurance PayTM First Games [ 1 ] Services Payment systems Mobile payments Bill payments Unified Payments Interface Revenue ₹ 2,061 crore (US$220 million) (FY26..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Paytm"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Paytm"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "paytm",
+            "payment",
+            "systems",
+            "mobile",
+            "payments"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Paytm",
+          "evidence_excerpt": "...people Vijay Shekhar Sharma ( CEO ) Products PayTM Insider PayTM PG PayTM Money PayTM Insurance PayTM First Games [ 1 ] Services Payment systems Mobile payments Bill payments Unified Payments Interface Revenue ₹ 2,061 crore (US$220 million) (FY26) [ 2 ] Operating income ₹ 211 crore (US$23 million) (FY24) [..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "pine-labs",
+      "company": "Pine Labs",
+      "founder": "Lokvir Kapoor",
+      "verified_source_urls": [
+        "https://www.pinelabs.com",
+        "https://en.wikipedia.org/wiki/Pine_Labs",
+        "https://www.peakxv.com/companies/pine-labs",
+        "https://github.com/Pine-Labs"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Pine_Labs"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Pine_Labs"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Lokvir Kapoor",
+            "ceo"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Pine_Labs",
+          "evidence_excerpt": "...ia , Middle East , Southeast Asia Key people Lokvir Kapoor (Executive chairman) B. Amrish Rau (CEO) Products myPlutus app, Plutus Smart, Pine L..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Pine_Labs",
+            "https://www.peakxv.com/companies/pine-labs"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Pine_Labs",
+            "https://www.peakxv.com/companies/pine-labs"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "noida",
+            "public"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Pine_Labs",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...998 ; 28 years ago ( 1998 ) Founders Lokvir Kapoor Rajul Garg Headquarters Noida , Uttar Pradesh , India (corporate office) Gurgaon , Haryana , India (regi... | [stage @ en.wikipedia.org] ...clopedia Indian merchant platform company Pine Labs Limited Type Public Traded as NSE : PINELABS BSE : 544606 Industry Fintech Founded 1...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "noida",
+              "url": "https://en.wikipedia.org/wiki/Pine_Labs",
+              "excerpt": "...998 ; 28 years ago ( 1998 ) Founders Lokvir Kapoor Rajul Garg Headquarters Noida , Uttar Pradesh , India (corporate office) Gurgaon , Haryana , India (regi..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "public",
+              "url": "https://en.wikipedia.org/wiki/Pine_Labs",
+              "excerpt": "...clopedia Indian merchant platform company Pine Labs Limited Type Public Traded as NSE : PINELABS BSE : 544606 Industry Fintech Founded 1..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Pine_Labs",
+            "https://www.peakxv.com/companies/pine-labs"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Pine_Labs",
+            "https://www.peakxv.com/companies/pine-labs"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "merchant",
+            "commerce",
+            "payments",
+            "issuing",
+            "fintech"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.peakxv.com/companies/pine-labs",
+          "evidence_excerpt": "...ts About ← Back Pine Labs Pine Labs provides merchant commerce infrastructure across payments, issuing, affordability and loyalty. Website https://www.pinelabs.com social media LinkedIn sector FinTech Founded 1998 Partnered 2009 IPO 2025 current..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.peakxv.com/companies/pine-labs",
+            "https://en.wikipedia.org/wiki/Pine_Labs"
+          ],
+          "http_ok_urls": [
+            "https://www.peakxv.com/companies/pine-labs",
+            "https://en.wikipedia.org/wiki/Pine_Labs"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "pine",
+            "labs",
+            "pos",
+            "systems",
+            "payment"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Pine_Labs",
+          "evidence_excerpt": "...lver Solutions Pvt Ltd. Website pinelabs.com Pine Labs is an Indian multinational Financial Technology company headquartered in Noida, Uttar Pradesh, that provides point of sale (POS) systems and payment systems. Founded in 1998, it facilitates digital payments through Android -based POS machines that are primarily used by retailer..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "indiamart",
+      "company": "IndiaMART",
+      "founder": "Dinesh Agarwal",
+      "verified_source_urls": [
+        "https://www.indiamart.com",
+        "https://corporate.indiamart.com/about-us/",
+        "https://en.wikipedia.org/wiki/IndiaMART"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/IndiaMART"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/IndiaMART"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Dinesh Agarwal",
+            "founded"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/IndiaMART",
+          "evidence_excerpt": "...company started its operations in 1996 when Dinesh Agarwal and Brijesh Agrawal founded the website IndiaMART.com, [ 3 ] a business-..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/IndiaMART"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/IndiaMART"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "noida",
+            "public"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/IndiaMART",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...rs ago ( 1996-04-01 ) Founders Dinesh Agarwal Brijesh Agrawal Headquarters Noida , Uttar Pradesh , India Area served India Revenue ₹ 1,196 crore (US$130 mi... | [stage @ en.wikipedia.org] ...company started from the year 1996 IndiaMART InterMESH Ltd. Type Public Traded as BSE : 542726 NSE : INDIAMART ISIN INE933S01016 Industr...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "noida",
+              "url": "https://en.wikipedia.org/wiki/IndiaMART",
+              "excerpt": "...rs ago ( 1996-04-01 ) Founders Dinesh Agarwal Brijesh Agrawal Headquarters Noida , Uttar Pradesh , India Area served India Revenue ₹ 1,196 crore (US$130 mi..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "public",
+              "url": "https://en.wikipedia.org/wiki/IndiaMART",
+              "excerpt": "...company started from the year 1996 IndiaMART InterMESH Ltd. Type Public Traded as BSE : 542726 NSE : INDIAMART ISIN INE933S01016 Industr..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/IndiaMART",
+            "https://corporate.indiamart.com/about-us/"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/IndiaMART",
+            "https://corporate.indiamart.com/about-us/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "largest",
+            "marketplace",
+            "suppliers",
+            "connecting",
+            "buyers"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://corporate.indiamart.com/about-us/",
+          "evidence_excerpt": "...rtunities for all! Who we are We are India's largest marketplace and a one-stop expert solution for all business needs, empowering 89 lakh suppliers by connecting them with 23.8 crore buyers across the nation. At the heart of IndiaMART..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/IndiaMART"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/IndiaMART"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "indiamart",
+            "online",
+            "b2b",
+            "marketplace",
+            "india."
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/IndiaMART",
+          "evidence_excerpt": "...T invested in ProcMart. [ 12 ] In June 2018, IndiaMART filled draft papers with SEBI to raise ₹600 crore through IPO and list on NSE and BSE . [ 13 ] In July 2019, IndiaMART went public via an IPO of ₹474 crore. [ 14 ] [ 15 ] IndiaMART became the first online B2B marketplace to go public in India. [ 16 ] As of 2019, IndiaMART was the largest Indian B2B marketplace for b..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "physics-wallah",
+      "company": "PhysicsWallah",
+      "founder": "Alakh Pandey",
+      "verified_source_urls": [
+        "https://www.pw.live",
+        "https://www.pw.live/about-us",
+        "https://en.wikipedia.org/wiki/Physics_Wallah"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Physics_Wallah"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Physics_Wallah"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Alakh Pandey",
+            "ceo"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Physics_Wallah",
+          "evidence_excerpt": "..., Ruchika (22 February 2023). \"PhysicsWallah CEO Alakh Pandey started his career at the age of 22, check h..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Physics_Wallah"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Physics_Wallah"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "noida",
+            "public"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Physics_Wallah",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...ago ( 2020 ) (as an edtech company) [ 1 ] Headquarters A-13/5, Sector 62 , Noida , Uttar Pradesh , India Number of locations 180 (May 2025) Area served Ind... | [stage @ en.wikipedia.org] ...ional educational technology company Physics Wallah Limited Type Public Traded as NSE : PWL BSE : 544609 ISIN INE0LP301011 Industry Edte...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "noida",
+              "url": "https://en.wikipedia.org/wiki/Physics_Wallah",
+              "excerpt": "...ago ( 2020 ) (as an edtech company) [ 1 ] Headquarters A-13/5, Sector 62 , Noida , Uttar Pradesh , India Number of locations 180 (May 2025) Area served Ind..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "public",
+              "url": "https://en.wikipedia.org/wiki/Physics_Wallah",
+              "excerpt": "...ional educational technology company Physics Wallah Limited Type Public Traded as NSE : PWL BSE : 544609 ISIN INE0LP301011 Industry Edte..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Physics_Wallah",
+            "https://www.pw.live/about-us"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Physics_Wallah",
+            "https://www.pw.live/about-us"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "digital",
+            "learning",
+            "edtech",
+            "educational",
+            "technology"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Physics_Wallah",
+          "evidence_excerpt": "...PW School of Startups Gyaan-e Physics Wallah Digital University PW Institute of Innovation PW OnlyIAS PW Store PW MedEd Xylem Learning Acadfly Sarrthi IAS CuriousJr Teamlease Edtech Website www .pw .live Physics Wallah Limited ( PW ) is an Indian educational technology company headquartered in Noida . It was started by Alakh Pandey as a YouTub..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Physics_Wallah"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Physics_Wallah"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "physics",
+            "wallah",
+            "noida",
+            "jee",
+            "neet"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Physics_Wallah",
+          "evidence_excerpt": "...ousJr Teamlease Edtech Website www .pw .live Physics Wallah Limited ( PW ) is an Indian educational technology company headquartered in Noida . It was started by Alakh Pandey as a YouTube channel in 2016 and was aimed at teaching physics for the JEE , NEET , and CBSE board (class 9-10) examinations. As the chan..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "delhivery",
+      "company": "Delhivery",
+      "founder": "Sahil Barua",
+      "verified_source_urls": [
+        "https://www.delhivery.com",
+        "https://en.wikipedia.org/wiki/Delhivery"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Delhivery"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Delhivery"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Sahil Barua",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Delhivery",
+          "evidence_excerpt": "...remier League . [ 16 ] Organisation [ edit ] Founder Sahil Barua is the CEO of Delhivery, and co-founder Kapi..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Delhivery"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Delhivery"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "gurgaon",
+            "public"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Delhivery",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...rua Mohit Tandon Bhavesh Manglani Suraj Saharan Kapil Bharati Headquarters Gurgaon , Haryana , India Area served India Key people Sahil Barua ( MD and CEO )... | [stage @ en.wikipedia.org] ...a, the free encyclopedia Indian logistics company Delhivery Type Public Traded as NSE : DELHIVERY BSE : 543529 ISIN INE148O01028 Industr...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "gurgaon",
+              "url": "https://en.wikipedia.org/wiki/Delhivery",
+              "excerpt": "...rua Mohit Tandon Bhavesh Manglani Suraj Saharan Kapil Bharati Headquarters Gurgaon , Haryana , India Area served India Key people Sahil Barua ( MD and CEO )..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "public",
+              "url": "https://en.wikipedia.org/wiki/Delhivery",
+              "excerpt": "...a, the free encyclopedia Indian logistics company Delhivery Type Public Traded as NSE : DELHIVERY BSE : 543529 ISIN INE148O01028 Industr..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Delhivery"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Delhivery"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "logistics",
+            "delivery",
+            "express",
+            "supply",
+            "supply chain"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Delhivery",
+          "evidence_excerpt": "...VERY BSE : 543529 ISIN INE148O01028 Industry Logistics Founded May 2011 (15 years ago) ( May 2011 ) in Delhi Founders Sahil Barua Mohit Tandon Bhavesh Manglani Suraj Saharan Kapil Bharati Headquarters Gurgaon , Haryana , India Area served India Key people Sahil Barua ( MD and CEO ) Ajith Pai ( COO ) Kapil Bharati ( CTO ) Services Delivery , express mail , third-party logistics , supply chain management , truckload shipping , partial tr..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Delhivery"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Delhivery"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "delivery",
+            "express",
+            "logistics",
+            "supply",
+            "chain"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Delhivery",
+          "evidence_excerpt": "...h Pai ( COO ) Kapil Bharati ( CTO ) Services Delivery , express mail , third-party logistics , supply chain management , truckload shipping , partial truckload shipping , freight forwarding Revenue ₹ 9,372 crore (US$1.0 billion) (2025) Operating income ₹ 376 crore (US$40 million) (2025) Ne..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "urban-company",
+      "company": "Urban Company",
+      "founder": "Abhiraj Singh Bhal",
+      "verified_source_urls": [
+        "https://www.urbancompany.com",
+        "https://en.wikipedia.org/wiki/Urban_Company"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Urban_Company"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Urban_Company"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Abhiraj Singh Bhal",
+            "founded"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Urban_Company",
+          "evidence_excerpt": "...home and personal services. The company was founded in 2014 by Abhiraj Singh Bhal, Varun Khaitan, and Raghav Chandra and is he..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Urban_Company"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Urban_Company"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "gurgaon",
+            "public"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Urban_Company",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...11 ) Founders Abhiraj Singh Bhal Varun Khaitan Raghav Chandra Headquarters Gurgaon , Haryana , India Area served India UAE Singapore Saudi Arabia Services Ho... | [stage @ en.wikipedia.org] ...n to remove this message ) Urban Company Formerly UrbanClap Type Public Traded as NSE : URBANCO BSE : 544999 Industry Services Consumer...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "gurgaon",
+              "url": "https://en.wikipedia.org/wiki/Urban_Company",
+              "excerpt": "...11 ) Founders Abhiraj Singh Bhal Varun Khaitan Raghav Chandra Headquarters Gurgaon , Haryana , India Area served India UAE Singapore Saudi Arabia Services Ho..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "public",
+              "url": "https://en.wikipedia.org/wiki/Urban_Company",
+              "excerpt": "...n to remove this message ) Urban Company Formerly UrbanClap Type Public Traded as NSE : URBANCO BSE : 544999 Industry Services Consumer..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Urban_Company"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Urban_Company"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "services",
+            "home",
+            "handyman"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Urban_Company",
+          "evidence_excerpt": "...raded as NSE : URBANCO BSE : 544999 Industry Services Consumer electronics Founded November 2014 ; 12 years ago ( 2014-11 ) Founders Abhiraj Singh Bhal Varun Khaitan Raghav Chandra Headquarters Gurgaon , Haryana , India Area served India UAE Singapore Saudi Arabia Services Home improvement Handyman Beauty salon Home appliances Revenue ₹ 1,144 crore (US$120 mil..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Urban_Company"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Urban_Company"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "services",
+            "home",
+            "beauty",
+            "salon",
+            "appliances"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Urban_Company",
+          "evidence_excerpt": "...Area served India UAE Singapore Saudi Arabia Services Home improvement Handyman Beauty salon Home appliances Revenue ₹ 1,144 crore (US$120 million) (FY25) [ 1 ] Net income ₹ 240 crore (US$26 million) (FY25) [ 1 ] Website urbancompany .com Urban Company Limited , formerly known as UrbanClap , is an Indian multinational company that operates an online platform for booking..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "policybazaar",
+      "company": "Policybazaar",
+      "founder": "Yashish Dahiya",
+      "verified_source_urls": [
+        "https://www.policybazaar.com",
+        "https://www.policybazaar.com/about-us/",
+        "https://en.wikipedia.org/wiki/Policybazaar"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Policybazaar"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Policybazaar"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Yashish Dahiya",
+            "cofounder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Policybazaar",
+          "evidence_excerpt": "...olicyBazaar Rejig: Sarbvir Singh Is New CEO; Cofounder Yashish Dahiya Named Group CEO\" . Inc42 . 20 February 2020...."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Policybazaar"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Policybazaar"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "gurugram",
+            "public"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Policybazaar",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...Beshak Solutions Private Limited. [ 39 ] GST officials raided PB Fintech's Gurugram office on 13 January 2025, focusing on vendors linked to its subsidiary, P... | [stage @ en.wikipedia.org] ...is message ) Policybazaar Insurance Brokers Private Limited Type Public Traded as NSE : POLICYBZR BSE : 543390 ISIN INE417T01026 Industr...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "gurugram",
+              "url": "https://en.wikipedia.org/wiki/Policybazaar",
+              "excerpt": "...Beshak Solutions Private Limited. [ 39 ] GST officials raided PB Fintech's Gurugram office on 13 January 2025, focusing on vendors linked to its subsidiary, P..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "public",
+              "url": "https://en.wikipedia.org/wiki/Policybazaar",
+              "excerpt": "...is message ) Policybazaar Insurance Brokers Private Limited Type Public Traded as NSE : POLICYBZR BSE : 543390 ISIN INE417T01026 Industr..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Policybazaar",
+            "https://www.policybazaar.com/about-us/"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Policybazaar",
+            "https://www.policybazaar.com/about-us/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "digital",
+            "insurance",
+            "largest",
+            "aggregator",
+            "fintech"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Policybazaar",
+          "evidence_excerpt": "...4 ] and Avaneesh Nirjar. [ 5 ] It provides a digital platform, consisting of a website and mobile application, where users can compare insurance policies and other financial services from major insurance companies. The company is India's largest insurance aggregator, [ 6 ] and has expanded its operations to the United Arab Emirates . [ 7 ] [ 8 ] [ 9 ] Policybazaar operates as the flagship subsidiary of PB Fintech Ltd. , which also owns the credit product ma..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Policybazaar"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Policybazaar"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "digital",
+            "insurance",
+            "policybazaar",
+            "policy",
+            "comparison"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Policybazaar",
+          "evidence_excerpt": "..., PolicyBazar holds a 93% market share among digital insurance platforms in India. [ 19 ] By the end of FY24, Policybazar recorded over 16.6 million unique insurance buyers since its inception. [ 19 ] Products [ edit ] In 2021, Policybazaar moved from a policy price comparison website to an insurance selling operation. The company claims to pro..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "mobikwik",
+      "company": "MobiKwik",
+      "founder": "Bipin Preet Singh",
+      "verified_source_urls": [
+        "https://www.mobikwik.com",
+        "https://en.wikipedia.org/wiki/MobiKwik"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/MobiKwik"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/MobiKwik"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Bipin Preet Singh",
+            "founded"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/MobiKwik",
+          "evidence_excerpt": "...ht) at the 2016 Rise Conference MobiKwik was founded in 2009 [ 9 ] by the husband and wife duo, Bipin Preet Singh and Upasana Taku. [ 3 ] [ 10 ] Singh, a 2002..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/MobiKwik"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/MobiKwik"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "gurugram",
+            "public"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/MobiKwik",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...as MobiKwik , is an Indian financial technology company, headquartered in Gurugram, Haryana. Founded in 2009 that provides a mobile phone-based payment syste... | [stage @ en.wikipedia.org] ...e encyclopedia Indian financial technology company MobiKwik Type Public Traded as NSE : MOBIKWIK BSE : 544305 Industry Financial technol...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "gurugram",
+              "url": "https://en.wikipedia.org/wiki/MobiKwik",
+              "excerpt": "...as MobiKwik , is an Indian financial technology company, headquartered in Gurugram, Haryana. Founded in 2009 that provides a mobile phone-based payment syste..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "public",
+              "url": "https://en.wikipedia.org/wiki/MobiKwik",
+              "excerpt": "...e encyclopedia Indian financial technology company MobiKwik Type Public Traded as NSE : MOBIKWIK BSE : 544305 Industry Financial technol..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/MobiKwik"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/MobiKwik"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "financial",
+            "technology",
+            "company",
+            "e-commerce",
+            "digital"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/MobiKwik",
+          "evidence_excerpt": "...From Wikipedia, the free encyclopedia Indian financial technology company MobiKwik Type Public Traded as NSE : MOBIKWIK BSE : 544305 Industry Financial technology Founded April 2009 ; 17 years ago ( 2009-04 ) Founders Bipin Preet Singh Upasana Taku Headquarters Gurgaon , Haryana , India Area served India Products E-commerce payment system Digital wallets Revenue ₹ 875 crore (US$93 million) (FY24) [..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/MobiKwik"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/MobiKwik"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "mobikwik",
+            "e-commerce",
+            "payment",
+            "digital",
+            "wallets"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/MobiKwik",
+          "evidence_excerpt": "...clopedia Indian financial technology company MobiKwik Type Public Traded as NSE : MOBIKWIK BSE : 544305 Industry Financial technology Founded April 2009 ; 17 years ago ( 2009-04 ) Founders Bipin Preet Singh Upasana Taku Headquarters Gurgaon , Haryana , India Area served India Products E-commerce payment system Digital wallets Revenue ₹ 875 crore (US$93 million) (FY24) [..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "zomato",
+      "company": "Zomato",
+      "founder": "Deepinder Goyal",
+      "verified_source_urls": [
+        "https://www.zomato.com",
+        "https://en.wikipedia.org/wiki/Zomato",
+        "https://www.peakxv.com/companies/zomato"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Zomato",
+            "https://www.peakxv.com/companies/zomato"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Zomato",
+            "https://www.peakxv.com/companies/zomato"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Deepinder Goyal",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Zomato",
+          "evidence_excerpt": "...oking for food porn come to Zomato.xxx, says founder Deepinder Goyal\" . The Economic Times . Archived from the or..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Zomato",
+            "https://www.peakxv.com/companies/zomato"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Zomato",
+            "https://www.peakxv.com/companies/zomato"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "gurugram",
+            "ipo"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Zomato | https://www.peakxv.com/companies/zomato",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...ring Founded 10 July 2008 ; 18 years ago ( 2008-07-10 ) [ 1 ] Headquarters Gurugram , Haryana, India Area served India Owner Eternal Limited Founders Deepinde... | [stage @ peakxv.com] ...ocial media LinkedIn sector Consumer Founded 2008 Partnered 2013 IPO 2021 current Stage IPO investment stage Venture ; Growth ; regio...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "gurugram",
+              "url": "https://en.wikipedia.org/wiki/Zomato",
+              "excerpt": "...ring Founded 10 July 2008 ; 18 years ago ( 2008-07-10 ) [ 1 ] Headquarters Gurugram , Haryana, India Area served India Owner Eternal Limited Founders Deepinde..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "ipo",
+              "url": "https://www.peakxv.com/companies/zomato",
+              "excerpt": "...ocial media LinkedIn sector Consumer Founded 2008 Partnered 2013 IPO 2021 current Stage IPO investment stage Venture ; Growth ; regio..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Zomato",
+            "https://www.peakxv.com/companies/zomato"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Zomato",
+            "https://www.peakxv.com/companies/zomato"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "limited",
+            "eternal",
+            "food",
+            "food delivery",
+            "delivery"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Zomato",
+          "evidence_excerpt": "...ice. For its owner, formerly known as Zomato Limited, see Eternal Limited . Zomato Former name Foodiebay (2008–2018) Website type Online food ordering Founded 10 July 2008 ; 18 years ago ( 2008-07-10 ) [ 1 ] Headquarters Gurugram , Haryana, India Area served India Owner Eternal Limited Founders Deepinder Goyal Pankaj Chaddah Key people Deepinder Goyal (CEO & MD) Services Food delivery Table reservation Local search Revenue ₹ 94.18 billion (US$1.0 billion) (FY..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://www.peakxv.com/companies/zomato",
+            "https://en.wikipedia.org/wiki/Zomato"
+          ],
+          "http_ok_urls": [
+            "https://www.peakxv.com/companies/zomato",
+            "https://en.wikipedia.org/wiki/Zomato"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "zomato",
+            "food",
+            "delivery",
+            "dining",
+            "within"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://www.peakxv.com/companies/zomato",
+          "evidence_excerpt": "Zomato | Peak XV Partners Portfolio Company Team Companies Surge News & Insights About ← Back Zomato Zomato is a food delivery and dining platform within Eternal, serving consumers, restaurants and delivery partners. Website https://www.zomato.com social media LinkedIn sector Consumer Fo..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "cars24",
+      "company": "CARS24",
+      "founder": "Vikram Chopra",
+      "verified_source_urls": [
+        "https://www.cars24.com",
+        "https://en.wikipedia.org/wiki/CARS24",
+        "https://www.peakxv.com/companies/cars24"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/CARS24",
+            "https://www.peakxv.com/companies/cars24"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/CARS24",
+            "https://www.peakxv.com/companies/cars24"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Vikram Chopra",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/CARS24",
+          "evidence_excerpt": "...ed cars Founded 2015 ; 11 years ago ( 2015 ) Founder Vikram Chopra Mehul Agrawal Gajendra Jangid Ruchit Agarwal..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/CARS24",
+            "https://www.peakxv.com/companies/cars24"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/CARS24",
+            "https://www.peakxv.com/companies/cars24"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "gurgaon",
+            "unicorn"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/CARS24",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...er Vikram Chopra Mehul Agrawal Gajendra Jangid Ruchit Agarwal Headquarters Gurgaon , Haryana , India Area served India Australia UAE [ 1 ] Key people Vikram... | [stage @ en.wikipedia.org] ...็นท์รถ\" [ Unpacking the closure of the CARS24 empire, a used-car unicorn that failed in Thailand ] . Manager Online (in Thai). 3 May 2024...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "gurgaon",
+              "url": "https://en.wikipedia.org/wiki/CARS24",
+              "excerpt": "...er Vikram Chopra Mehul Agrawal Gajendra Jangid Ruchit Agarwal Headquarters Gurgaon , Haryana , India Area served India Australia UAE [ 1 ] Key people Vikram..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "unicorn",
+              "url": "https://en.wikipedia.org/wiki/CARS24",
+              "excerpt": "...็นท์รถ\" [ Unpacking the closure of the CARS24 empire, a used-car unicorn that failed in Thailand ] . Manager Online (in Thai). 3 May 2024..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/CARS24",
+            "https://www.peakxv.com/companies/cars24"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/CARS24",
+            "https://www.peakxv.com/companies/cars24"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "marketplace",
+            "vehicle",
+            "financing"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/CARS24",
+          "evidence_excerpt": "...rs24.com Cars24 is an Indian online used car marketplace and retailer with its headquarters in Gurgaon , Haryana . [ 3 ] Founded in 2015, it began by buying cars from private owners and selling them to dealers through online auctions, and later added direct sales to consumers, vehicle financing through a non-banking financial company , an..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/CARS24",
+            "https://www.peakxv.com/companies/cars24"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/CARS24",
+            "https://www.peakxv.com/companies/cars24"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "cars24",
+            "used",
+            "marketplace",
+            "vehicle",
+            "financing"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/CARS24",
+          "evidence_excerpt": "...Cars24 Financial Services Website cars24.com Cars24 is an Indian online used car marketplace and retailer with its headquarters in Gurgaon , Haryana . [ 3 ] Founded in 2015, it began by buying cars from private owners and selling them to dealers through online auctions, and later added direct sales to consumers, vehicle financing through a non-banking financial company , an..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "ixigo",
+      "company": "ixigo",
+      "founder": "Aloke Bajpai",
+      "verified_source_urls": [
+        "https://www.ixigo.com",
+        "https://investors.ixigo.com/about/",
+        "https://en.wikipedia.org/wiki/Ixigo"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Ixigo"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Ixigo"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Aloke Bajpai",
+            "ceo"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Ixigo",
+          "evidence_excerpt": "...unders Aloke Bajpai Rajnish Kumar Key people Aloke Bajpai (Chairman, MD & Group CEO) Rajnish Kumar (Director & Group Co-CEO) Ind..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Ixigo"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Ixigo"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "gurgaon",
+            "public"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Ixigo",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...IGO BSE : 544192 Founded June 2007 ; 19 years ago ( 2007-06 ) Headquarters Gurgaon , Haryana , India Owner Le Travenues Technology Ltd Founders Aloke Bajpai... | [stage @ en.wikipedia.org] ...ree encyclopedia Indian online travel company ixigo Website type Public Traded as NSE : IXIGO BSE : 544192 Founded June 2007 ; 19 years...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "gurgaon",
+              "url": "https://en.wikipedia.org/wiki/Ixigo",
+              "excerpt": "...IGO BSE : 544192 Founded June 2007 ; 19 years ago ( 2007-06 ) Headquarters Gurgaon , Haryana , India Owner Le Travenues Technology Ltd Founders Aloke Bajpai..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "public",
+              "url": "https://en.wikipedia.org/wiki/Ixigo",
+              "excerpt": "...ree encyclopedia Indian online travel company ixigo Website type Public Traded as NSE : IXIGO BSE : 544192 Founded June 2007 ; 19 years..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Ixigo",
+            "https://investors.ixigo.com/about/"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Ixigo",
+            "https://investors.ixigo.com/about/"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "travel",
+            "travel tech",
+            "online",
+            "technology"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://investors.ixigo.com/about/",
+          "evidence_excerpt": "...gement, New Delhi. He has experience in GDS, travel tech, metasearch and adventure travel. Prior to joining our Company, he was associated with Amaedeus India Private Limited as an assistant manager – markets, Kale Consultants Limited as a senior manager – practice and market development and Yatra Online Limited as a vice president. Sunil Sharma CISO & Group SVP Technology Operations, ixigo Sunil Sharma guides all te..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Ixigo"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Ixigo"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "travel",
+            "search",
+            "ixigo",
+            "train",
+            "confirmtkt"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Ixigo",
+          "evidence_excerpt": "...1 . ↑ Gooptu, Biswarup (10 September 2018). \"Travel meta-search company Ixigo's next bet is on rail ticket sales\" . The Economic Times . Retrieved 5 May 2020 . ↑ \"Ixigo buys train booking firm Confirmtkt to boost presence in small towns\" . The Economic Times . Retrieved 25 August 2021 . ↑ \"Ixigo acquires AbhiBus as pandemic continues to churn travel indust..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "bharatpe",
+      "company": "BharatPe",
+      "founder": "Shashvat Nakrani",
+      "verified_source_urls": [
+        "https://bharatpe.com",
+        "https://www.peakxv.com/companies/bharatpe",
+        "https://en.wikipedia.org/wiki/BharatPe"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/BharatPe"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/BharatPe"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Shashvat Nakrani",
+            "founded"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/BharatPe",
+          "evidence_excerpt": "...a Abrar of Business Standard , \"BharatPe was founded in 2018 by Ashneer Grover and Shashvat Nakrani , with the vision of making financial inclus..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/BharatPe",
+            "https://www.peakxv.com/companies/bharatpe"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/BharatPe",
+            "https://www.peakxv.com/companies/bharatpe"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "new delhi",
+            "venture"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/BharatPe | https://www.peakxv.com/companies/bharatpe",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...Available in Multilingual Founded 2018 ; 8 years ago ( 2018 ) Headquarters New Delhi , India Area served India Founders Ashneer Grover Shashvat Nakrani Bhavik... | [stage @ peakxv.com] ...inkedIn sector FinTech Founded 2018 Partnered 2018 current Stage Venture investment stage Venture ; region India Founders Nalin Negi Bhav...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "new delhi",
+              "url": "https://en.wikipedia.org/wiki/BharatPe",
+              "excerpt": "...Available in Multilingual Founded 2018 ; 8 years ago ( 2018 ) Headquarters New Delhi , India Area served India Founders Ashneer Grover Shashvat Nakrani Bhavik..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "venture",
+              "url": "https://www.peakxv.com/companies/bharatpe",
+              "excerpt": "...inkedIn sector FinTech Founded 2018 Partnered 2018 current Stage Venture investment stage Venture ; region India Founders Nalin Negi Bhav..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/BharatPe",
+            "https://www.peakxv.com/companies/bharatpe"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/BharatPe",
+            "https://www.peakxv.com/companies/bharatpe"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "fintech",
+            "delhi",
+            "payment",
+            "unified",
+            "code"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/BharatPe",
+          "evidence_excerpt": "...Current status Active BharatPe is an Indian fintech company headquartered in New Delhi (Delhi NCR) that provides digital payment and financial services to small merchants and Grocery stores . Founded in 2018, the company offers unified QR code payment acceptance, point-of-sale (POS) devices, and merchant credit facilities. [ 2 ] History [ edit ] Ac..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/BharatPe"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/BharatPe"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "payment",
+            "unified",
+            "code",
+            "acceptance",
+            "point-of-sale"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/BharatPe",
+          "evidence_excerpt": "...New Delhi (Delhi NCR) that provides digital payment and financial services to small merchants and Grocery stores . Founded in 2018, the company offers unified QR code payment acceptance, point-of-sale (POS) devices, and merchant credit facilities. [ 2 ] History [ edit ] According to Peerzada Abrar of Business Standard , \"BharatPe was founded in 2018 by Ashneer Grover and Sh..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "mapmyindia",
+      "company": "MapmyIndia",
+      "founder": "Rakesh Verma",
+      "verified_source_urls": [
+        "https://www.mapmyindia.com",
+        "https://en.wikipedia.org/wiki/MapmyIndia"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/MapmyIndia"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/MapmyIndia"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Rakesh Verma",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/MapmyIndia",
+          "evidence_excerpt": "...mapping Founded 1995 ; 31 years ago ( 1995 ) Founder Rakesh Verma Rashmi Verma Headquarters Okhla Phase-III, N..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/MapmyIndia"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/MapmyIndia"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "new delhi",
+            "public"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/MapmyIndia",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...o ( 1995 ) Founder Rakesh Verma Rashmi Verma Headquarters Okhla Phase-III, New Delhi , India [ 1 ] Area served Indian subcontinent Key people Rakesh Verma (CMD... | [stage @ en.wikipedia.org] ...MapmyIndia Formerly C.E. Infosystems Pvt. Ltd. (1995–2021) Type Public Traded as NSE : MAPMYINDIA BSE : 543425 Industry Technology Mapp...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "new delhi",
+              "url": "https://en.wikipedia.org/wiki/MapmyIndia",
+              "excerpt": "...o ( 1995 ) Founder Rakesh Verma Rashmi Verma Headquarters Okhla Phase-III, New Delhi , India [ 1 ] Area served Indian subcontinent Key people Rakesh Verma (CMD..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "public",
+              "url": "https://en.wikipedia.org/wiki/MapmyIndia",
+              "excerpt": "...MapmyIndia Formerly C.E. Infosystems Pvt. Ltd. (1995–2021) Type Public Traded as NSE : MAPMYINDIA BSE : 543425 Industry Technology Mapp..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/MapmyIndia"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/MapmyIndia"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "iot",
+            "navigation",
+            "company",
+            "digital",
+            "data"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/MapmyIndia",
+          "evidence_excerpt": "...(CSO) Anuj Jain (CFO) Brands Mappls Services IoT, Navigation, Maps, GIS Services Owner CE Info Systems Ltd. (Cestem) Number of employees 1410 [ citation needed ] Website www .mapmyindia .com MapmyIndia is an Indian technology company that builds digital map data, telematics services, location-based SaaS and GIS AI technologies . [ 2 ] [ 3 ] The company was founded in 1995 and is headquartered at..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/MapmyIndia"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/MapmyIndia"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "mappls",
+            "navigation",
+            "gis",
+            "systems",
+            "mapmyindia"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/MapmyIndia",
+          "evidence_excerpt": "...OO) Ankeet Bhat (CSO) Anuj Jain (CFO) Brands Mappls Services IoT, Navigation, Maps, GIS Services Owner CE Info Systems Ltd. (Cestem) Number of employees 1410 [ citation needed ] Website www .mapmyindia .com MapmyIndia is an Indian technology company that builds digital map data, telematics services, location-based SaaS and GIS AI technologies . [ 2 ] [ 3 ] The company wa..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "rebel-foods",
+      "company": "Rebel Foods",
+      "founder": "Jaydeep Barman",
+      "verified_source_urls": [
+        "https://www.rebelfoods.com",
+        "https://www.peakxv.com/companies/rebel-foods",
+        "https://en.wikipedia.org/wiki/Rebel_Foods"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Rebel_Foods",
+            "https://www.peakxv.com/companies/rebel-foods"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Rebel_Foods",
+            "https://www.peakxv.com/companies/rebel-foods"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Jaydeep Barman",
+            "founded"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Rebel_Foods",
+          "evidence_excerpt": "...ion. [ 18 ] History [ edit ] Rebel Foods was founded in 2011 by Jaydeep Barman and Kallol Banerjee as a physical restaurant..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Rebel_Foods",
+            "https://www.peakxv.com/companies/rebel-foods"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Rebel_Foods",
+            "https://www.peakxv.com/companies/rebel-foods"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "mumbai",
+            "private"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Rebel_Foods",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...h Grover, Raghav Joshi, Soumyadeep Barman S [ 1 ] [ 2 ] [ 3 ] Headquarters Mumbai , Maharashtra , India [ 4 ] Area served Worldwide [ 5 ] Brands Faasos , Be... | [stage @ en.wikipedia.org] ...free encyclopedia Indian cloud kitchen company Rebel Foods Type Private Industry Restaurants Food and beverage Founded 2011 Founders Jay...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "mumbai",
+              "url": "https://en.wikipedia.org/wiki/Rebel_Foods",
+              "excerpt": "...h Grover, Raghav Joshi, Soumyadeep Barman S [ 1 ] [ 2 ] [ 3 ] Headquarters Mumbai , Maharashtra , India [ 4 ] Area served Worldwide [ 5 ] Brands Faasos , Be..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "private",
+              "url": "https://en.wikipedia.org/wiki/Rebel_Foods",
+              "excerpt": "...free encyclopedia Indian cloud kitchen company Rebel Foods Type Private Industry Restaurants Food and beverage Founded 2011 Founders Jay..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Rebel_Foods",
+            "https://www.peakxv.com/companies/rebel-foods"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Rebel_Foods",
+            "https://www.peakxv.com/companies/rebel-foods"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "biryani",
+            "restaurant",
+            "cloud",
+            "cloud kitchen",
+            "kitchen"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Rebel_Foods",
+          "evidence_excerpt": "...th, Firangi Bake, The Brooklyn Creamery, The Biryani Life [ 6 ] Revenue ₹ 1,195 crore (US$130 million) (FY23) [ 7 ] Net income ₹ −656 crore (US$−70 million) (FY23) [ 7 ] Number of employees 6,000 [ 8 ] (2020) Subsidiaries Smoor [ 9 ] Website rebelfoods .com Rebel Foods is an Indian online restaurant company which operates 11 cloud kitchen brands including Faasos , Behrouz Biryani and Oven Story . [ 10 ] It is the largest cloud kitchen restaurant chain in the world, [ 11 ] operat..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Rebel_Foods"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Rebel_Foods"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "rebel",
+            "foods",
+            "restaurant",
+            "multi-brand",
+            "cloud"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Rebel_Foods",
+          "evidence_excerpt": "...iness Standard . Retrieved 17 June 2020 . ↑ \"Rebel Foods CEO on restaurant's move from a QSR to multi-brand internet biz\" . Business Standard . ↑ \"Kitchens in the cloud: AI is restoring consumer trust in the food delivery business\" . Microsoft Stories India . Retrieved 11 March 2021 . ↑ \"City duo brings Mum-based cloud kitchen chain to Kol\" . The Times of India . Retriev..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "justdial",
+      "company": "Justdial",
+      "founder": "V. S. S. Mani",
+      "verified_source_urls": [
+        "https://www.justdial.com",
+        "https://en.wikipedia.org/wiki/Justdial"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Justdial"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Justdial"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "V. S. S. Mani",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Justdial",
+          "evidence_excerpt": "...nternet Founded 1996 ; 30 years ago ( 1996 ) Founder V. S. S. Mani Headquarters Mumbai , Maharashtra , India Ar..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Justdial"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Justdial"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "mumbai",
+            "public"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Justdial",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...et Founded 1996 ; 30 years ago ( 1996 ) Founder V. S. S. Mani Headquarters Mumbai , Maharashtra , India Area served India Key people Dinkar Ayilavarapu ( CE... | [stage @ en.wikipedia.org] ...e Limited (1993–2006) Just Dial Private Limited (2006–2011) Type Public Traded as NSE : JUSTDIAL BSE : 535648 ISIN INE599M01018 Industry...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "mumbai",
+              "url": "https://en.wikipedia.org/wiki/Justdial",
+              "excerpt": "...et Founded 1996 ; 30 years ago ( 1996 ) Founder V. S. S. Mani Headquarters Mumbai , Maharashtra , India Area served India Key people Dinkar Ayilavarapu ( CE..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "public",
+              "url": "https://en.wikipedia.org/wiki/Justdial",
+              "excerpt": "...e Limited (1993–2006) Just Dial Private Limited (2006–2011) Type Public Traded as NSE : JUSTDIAL BSE : 535648 ISIN INE599M01018 Industry..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Justdial"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Justdial"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "internet",
+            "technology",
+            "local",
+            "search",
+            "over"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Justdial",
+          "evidence_excerpt": "...ite www .justdial .com Justdial is an Indian internet technology company that provides local search for different services in India over the phone, website and mobile apps. Founded in 1996 by V. S. S. Mani, [ 6 ] [ 7 ] [ 8 ] the company is headquartered in Mumbai , India. [ 7 ] In addition to its headquarte..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Justdial"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Justdial"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "justdial",
+            "local",
+            "search",
+            "mobile",
+            "apps"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Justdial",
+          "evidence_excerpt": "...6) [ 5 ] Parent Reliance Retail Website www .justdial .com Justdial is an Indian internet technology company that provides local search for different services in India over the phone, website and mobile apps. Founded in 1996 by V. S. S. Mani, [ 6 ] [ 7 ] [ 8 ] the company is headquartered in Mumbai , India. [ 7 ] In addition to its headquarte..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "firstcry",
+      "company": "FirstCry",
+      "founder": "Supam Maheshwari",
+      "verified_source_urls": [
+        "https://www.firstcry.com",
+        "https://en.wikipedia.org/wiki/FirstCry"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/FirstCry"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/FirstCry"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Supam Maheshwari",
+            "ceo"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/FirstCry",
+          "evidence_excerpt": "...dia Area served India Middle East Key people Supam Maheshwari (CEO) Revenue ₹ 6,481 crore (US$690 million) (FY2..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/FirstCry"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/FirstCry"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "pune",
+            "public"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/FirstCry",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...ago ( 2010-11 ) Founders Supam Maheshwari Amitava Saha [ 1 ] Headquarters Pune , Maharashtra , India Area served India Middle East Key people Supam Mahes... | [stage @ en.wikipedia.org] ...a, the free encyclopedia Indian e-commerce company FirstCry Type Public Traded as NSE : FIRSTCRY BSE : 544226 Industry Consumer goods Fo...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "pune",
+              "url": "https://en.wikipedia.org/wiki/FirstCry",
+              "excerpt": "...ago ( 2010-11 ) Founders Supam Maheshwari Amitava Saha [ 1 ] Headquarters Pune , Maharashtra , India Area served India Middle East Key people Supam Mahes..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "public",
+              "url": "https://en.wikipedia.org/wiki/FirstCry",
+              "excerpt": "...a, the free encyclopedia Indian e-commerce company FirstCry Type Public Traded as NSE : FIRSTCRY BSE : 544226 Industry Consumer goods Fo..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/FirstCry"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/FirstCry"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "kids",
+            "tech"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/FirstCry",
+          "evidence_excerpt": "...2012 . Retrieved 14 August 2024 . ↑ \"Indian kids e-store FirstCry gets $15 million in fresh funding\" . Tech in Asia . Retrieved 14 August 2024 . ↑ \"Firs..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/FirstCry"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/FirstCry"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "e-commerce",
+            "firstcry",
+            "pune",
+            "middle",
+            "east"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/FirstCry",
+          "evidence_excerpt": "...From Wikipedia, the free encyclopedia Indian e-commerce company FirstCry Type Public Traded as NSE : FIRSTCRY BSE : 544226 Industry Consumer goods Founded November 2010 ; 16 years ago ( 2010-11 ) Founders Supam Maheshwari Amitava Saha [ 1 ] Headquarters Pune , Maharashtra , India Area served India Middle East Key people Supam Maheshwari (CEO) Revenue ₹..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "quick-heal",
+      "company": "Quick Heal",
+      "founder": "Kailash Katkar",
+      "verified_source_urls": [
+        "https://www.quickheal.co.in",
+        "https://en.wikipedia.org/wiki/Quick_Heal"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Quick_Heal"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Quick_Heal"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Kailash Katkar",
+            "founded"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Quick_Heal",
+          "evidence_excerpt": "...try Cybersecurity software Computer software Founded 1993 ; 33 years ago ( 1993 ) Founders Kailash Katkar Sanjay Katkar Headquarters Pune , Maharashtr..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Quick_Heal"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Quick_Heal"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "pune",
+            "public"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Quick_Heal",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...; 33 years ago ( 1993 ) Founders Kailash Katkar Sanjay Katkar Headquarters Pune , Maharashtra , India Area served Worldwide Key people Kailash Katkar (Cha... | [stage @ en.wikipedia.org] ...onal cybersecurity software company Quick Heal Technologies Type Public Traded as BSE : 539678 NSE : QUICKHEAL ISIN INE306L01010 Industr...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "pune",
+              "url": "https://en.wikipedia.org/wiki/Quick_Heal",
+              "excerpt": "...; 33 years ago ( 1993 ) Founders Kailash Katkar Sanjay Katkar Headquarters Pune , Maharashtra , India Area served Worldwide Key people Kailash Katkar (Cha..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "public",
+              "url": "https://en.wikipedia.org/wiki/Quick_Heal",
+              "excerpt": "...onal cybersecurity software company Quick Heal Technologies Type Public Traded as BSE : 539678 NSE : QUICKHEAL ISIN INE306L01010 Industr..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Quick_Heal"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Quick_Heal"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "cybersecurity",
+            "software",
+            "company",
+            "security",
+            "cloud"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Quick_Heal",
+          "evidence_excerpt": "...al.com Quick Heal is an Indian multinational cybersecurity software company, headquartered in Pune . The company develops security software for consumers, servers, cloud computing environments and small and medium enterprises. [ 2 ] [ 3 ] [ 4 ] [ 5 ] Its enterprise product offerings operate under the brand name Seqrite. [ 6 ] Quick Heal Technologies Ltd is listed on BSE [ 7 ] and NSE . [ 8 ] History [ edit ] The company was started as CAT Computer Services (P) Ltd..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Quick_Heal"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Quick_Heal"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "quick",
+            "heal",
+            "cybersecurity",
+            "software",
+            "pune"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Quick_Heal",
+          "evidence_excerpt": "...oyees 986 (2022) [ 1 ] Website quickheal.com Quick Heal is an Indian multinational cybersecurity software company, headquartered in Pune . The company develops security software for consumers, servers, cloud computing environments and small and medium..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "skyroot",
+      "company": "Skyroot Aerospace",
+      "founder": "Pawan Kumar Chandana",
+      "verified_source_urls": [
+        "https://www.skyroot.in",
+        "https://en.wikipedia.org/wiki/Skyroot_Aerospace"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Skyroot_Aerospace"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Skyroot_Aerospace"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Pawan Kumar Chandana",
+            "co-founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Skyroot_Aerospace",
+          "evidence_excerpt": "...-Q, Hyderabad , Telangana , India Key people Pawan Kumar Chandana (Co-founder, CEO & CTO ) Naga Bharath Daka (Co-founder &..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Skyroot_Aerospace"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Skyroot_Aerospace"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "hyderabad",
+            "private"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Skyroot_Aerospace",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...ceflight company Skyroot Aerospace Private Limited Skyroot headquarters in Hyderabad Type Private Industry Space Founded 12 June 2018 ; 8 years ago ( 2018-06-1... | [stage @ en.wikipedia.org] ...e free encyclopedia Indian spaceflight company Skyroot Aerospace Private Limited Skyroot headquarters in Hyderabad Type Private Industry...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "hyderabad",
+              "url": "https://en.wikipedia.org/wiki/Skyroot_Aerospace",
+              "excerpt": "...ceflight company Skyroot Aerospace Private Limited Skyroot headquarters in Hyderabad Type Private Industry Space Founded 12 June 2018 ; 8 years ago ( 2018-06-1..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "private",
+              "url": "https://en.wikipedia.org/wiki/Skyroot_Aerospace",
+              "excerpt": "...e free encyclopedia Indian spaceflight company Skyroot Aerospace Private Limited Skyroot headquarters in Hyderabad Type Private Industry..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Skyroot_Aerospace"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Skyroot_Aerospace"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "spaceflight",
+            "company",
+            "aerospace",
+            "private",
+            "hyderabad"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Skyroot_Aerospace",
+          "evidence_excerpt": "...From Wikipedia, the free encyclopedia Indian spaceflight company Skyroot Aerospace Private Limited Skyroot headquarters in Hyderabad Type Private Industry Space Founded 12 June 2018 ; 8 years ago ( 2018-06-12 ) Founders Pawan Kumar Chandana Naga Bharath Daka Headquarters MAX-Q, Hyderabad , Telangana , India Key people Pawan Kumar Chandana (Co-founder, CEO & CTO ) Naga Bharath Daka (Co-founder & COO ) Products Launch vehicles Services Launch service provider Revenue ₹ 1..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Skyroot_Aerospace"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Skyroot_Aerospace"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "spaceflight",
+            "skyroot",
+            "aerospace",
+            "private",
+            "hyderabad"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Skyroot_Aerospace",
+          "evidence_excerpt": "...From Wikipedia, the free encyclopedia Indian spaceflight company Skyroot Aerospace Private Limited Skyroot headquarters in Hyderabad Type Private Industry Space Founded 12 June 2018 ; 8 years ago ( 2018-06-12 ) Founders Pawan Kumar Chandana Naga Bharath Daka Headquarters MAX-Q, Hyderabad , Telangana , India Key people Pawan Kumar C..."
+        }
+      },
+      "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"
+    },
+    {
+      "id": "dhruva-space",
+      "company": "Dhruva Space",
+      "founder": "Sanjay Srikanth Nekkanti",
+      "verified_source_urls": [
+        "https://www.dhruvaspace.com",
+        "https://en.wikipedia.org/wiki/Dhruva_Space"
+      ],
+      "field_checks": {
+        "founder": "html_tokens_screened",
+        "stage_and_location": "html_tokens_screened",
+        "product_and_stack": "html_tokens_screened",
+        "recent_hook": "html_tokens_screened"
+      },
+      "field_evidence": {
+        "founder": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Dhruva_Space"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Dhruva_Space"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "Sanjay Srikanth Nekkanti",
+            "founder"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Dhruva_Space",
+          "evidence_excerpt": "...rospace Founded 2012 ; 14 years ago ( 2012 ) Founder Sanjay Srikanth Nekkanti Headquarters Hyderabad, Telangana , India Ke..."
+        },
+        "stage_and_location": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Dhruva_Space"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Dhruva_Space"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "hyderabad",
+            "private"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Dhruva_Space",
+          "evidence_excerpt": "[city @ en.wikipedia.org] ...2012 ; 14 years ago ( 2012 ) Founder Sanjay Srikanth Nekkanti Headquarters Hyderabad, Telangana , India Key people Sanjay Srikanth Nekkanti (CEO) Abhay Egoor (... | [stage @ en.wikipedia.org] ...dia, the free encyclopedia Indian aerospace company Dhruva Space Private Limited Type Private Industry Aerospace Founded 2012 ; 14 years...",
+          "components": {
+            "city": {
+              "matched": true,
+              "token": "hyderabad",
+              "url": "https://en.wikipedia.org/wiki/Dhruva_Space",
+              "excerpt": "...2012 ; 14 years ago ( 2012 ) Founder Sanjay Srikanth Nekkanti Headquarters Hyderabad, Telangana , India Key people Sanjay Srikanth Nekkanti (CEO) Abhay Egoor (..."
+            },
+            "stage": {
+              "matched": true,
+              "token": "private",
+              "url": "https://en.wikipedia.org/wiki/Dhruva_Space",
+              "excerpt": "...dia, the free encyclopedia Indian aerospace company Dhruva Space Private Limited Type Private Industry Aerospace Founded 2012 ; 14 years..."
+            }
+          }
+        },
+        "product_and_stack": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Dhruva_Space"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Dhruva_Space"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "small",
+            "small satellites",
+            "satellites",
+            "ground",
+            "ground stations"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Dhruva_Space",
+          "evidence_excerpt": "...O) Chaitanya Dora Surapureddy (CFO) Products Small satellites Ground stations Satellite deployers Services Aerospace Engineering Mission Design and Planning Number of employees approximately 130 Website www .dhruvaspace .com Dhruva Space Private Limited is an Indian private aerospace manufacturer headquartered in Hyderabad , Telangana . Founded in 2012 by Sanjay Srikanth Nekkanti, the company is engaged in the development of small satel..."
+        },
+        "recent_hook": {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Dhruva_Space"
+          ],
+          "http_ok_urls": [
+            "https://en.wikipedia.org/wiki/Dhruva_Space"
+          ],
+          "status": "html_tokens_screened",
+          "matched_tokens": [
+            "small",
+            "satellites",
+            "ground",
+            "satellite",
+            "deployers"
+          ],
+          "missing_components": [],
+          "evidence_url": "https://en.wikipedia.org/wiki/Dhruva_Space",
+          "evidence_excerpt": "...O) Chaitanya Dora Surapureddy (CFO) Products Small satellites Ground stations Satellite deployers Services Aerospace Engineering Mission Design and Planning Number of employees approximately 130 Website www .dhruvaspace .com Dhruva Space Private Limited is an Indian private aerospace manufacturer headquartered in Hyderabad , Telangana . Founded in 2012 by Sanjay Srik..."
         }
       },
       "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)"

@@ -229,7 +229,7 @@ def main() -> None:
         page.wait_for_url("**/#/people", timeout=20000)
         page.get_by_text("Top 5 startup founder matches").wait_for(timeout=15000)
         live_msg = page.locator('[role="status"][aria-live="polite"]').first.inner_text()
-        assert "Ranked 50" in live_msg or "people" in live_msg.lower(), f"Missing screen-reader live announcement: {live_msg!r}"
+        assert "Ranked 70" in live_msg or "people" in live_msg.lower(), f"Missing screen-reader live announcement: {live_msg!r}"
         _assert_a11y(page, "people-table")
 
         # 4. Inspect ProfileDrawer via Inspect button -> verify focus moves into dialog & closes with Escape
@@ -252,7 +252,7 @@ def main() -> None:
         page.locator('button[aria-label="Dashboard"]').click()
         page.wait_for_url("**/#/dashboard", timeout=10000)
         page.get_by_role("heading", name="Dashboard").wait_for(timeout=10000)
-        page.get_by_text("Browse all 50 matches").wait_for(timeout=10000)
+        page.get_by_text("Browse all 70 matches").wait_for(timeout=10000)
         _assert_a11y(page, "dashboard")
 
         page.locator('button[aria-label="Saved Founders"]').click()

@@ -968,8 +968,8 @@
       "https://smallest.ai",
       "https://smallest.ai/about",
       "https://github.com/smallest-inc",
-      "https://smallest.ai/blog/series-a-funding-13m-next-generation-voice-ai",
-      "https://startupmap.in/startups/smallest-ai"
+      "https://startupmap.in/startups/smallest-ai",
+      "https://smallest.ai/blog/series-a-funding-13m-next-generation-voice-ai"
     ],
     "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
     "field_sources": {
@@ -4393,8 +4393,7 @@
     "source_urls": [
       "https://www.clear.in",
       "https://www.clear.in/s/press-release-2021-10-25/",
-      "https://www.ycombinator.com/companies/cleartax",
-      "https://www.indianstartuptimes.com/startup-deep-dive/clear-deep-dive/"
+      "https://www.ycombinator.com/companies/cleartax"
     ],
     "field_sources": {
       "founder": [
@@ -5062,6 +5061,1731 @@
     },
     "last_checked": "2026-12-07",
     "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "zoho",
+    "company": "Zoho Corporation",
+    "domain": "zoho.com",
+    "website": "https://www.zoho.com",
+    "hq_city": "Chennai",
+    "india_hubs": [
+      "Chennai",
+      "Tenkasi"
+    ],
+    "remote_friendly": true,
+    "stage": "Private",
+    "sector": "Enterprise SaaS & Productivity",
+    "one_liner": "Bootstrapped global business, CRM, workplace, and internet security software suite serving over a million organisations.",
+    "why_work_here": "Large Chennai engineering hub building CRM, analytics, and internet security products independently.",
+    "tech_stack": [
+      "Java",
+      "Python",
+      "PostgreSQL",
+      "TypeScript",
+      "Linux",
+      "Microservices"
+    ],
+    "domain_tags": [
+      "Enterprise SaaS",
+      "CRM",
+      "Developer Tools",
+      "Security"
+    ],
+    "recent_hook": "Expanding Zoho software tools across sales, marketing, customer service, and internet security for over 120 million users.",
+    "source_notes": "Official zoho.com/aboutus.html and Wikipedia entry.",
+    "founder": {
+      "name": "Sridhar Vembu",
+      "role": "Founder & Chief Scientist",
+      "co_founders": [
+        "Tony Thomas",
+        "Shailesh Kumar Davey"
+      ],
+      "education": "Unverified static note (check official sources)",
+      "university_short": "Chennai",
+      "past_companies": [],
+      "bio": "Technology founder building Zoho Corporation's Chennai software suite.",
+      "interests": [
+        "Enterprise SaaS",
+        "CRM",
+        "Bootstrapped Engineering"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "s***@zoho.com",
+      "experience_timeline": [
+        {
+          "title": "Founder & Chief Scientist",
+          "org": "Zoho Corporation",
+          "period": "Present",
+          "location": "Chennai"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.zoho.com",
+      "https://www.zoho.com/aboutus.html",
+      "https://en.wikipedia.org/wiki/Zoho_Corporation"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/Zoho_Corporation"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/Zoho_Corporation"
+      ],
+      "product_and_stack": [
+        "https://en.wikipedia.org/wiki/Zoho_Corporation",
+        "https://www.zoho.com/aboutus.html"
+      ],
+      "recent_hook": [
+        "https://en.wikipedia.org/wiki/Zoho_Corporation"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "paytm",
+    "company": "Paytm",
+    "domain": "paytm.com",
+    "website": "https://paytm.com",
+    "hq_city": "Noida",
+    "india_hubs": [
+      "Noida",
+      "Bengaluru"
+    ],
+    "remote_friendly": false,
+    "stage": "Public",
+    "sector": "FinTech & Digital Payments",
+    "one_liner": "Indian financial technology and Unified Payments Interface company offering mobile payments, billing, and merchant POS systems.",
+    "why_work_here": "High-scale UPI payments, payment gateway, and financial technology systems headquartered in Noida.",
+    "tech_stack": [
+      "Java",
+      "Go",
+      "Python",
+      "MySQL",
+      "Kafka",
+      "Docker",
+      "Microservices"
+    ],
+    "domain_tags": [
+      "FinTech",
+      "UPI",
+      "Payments",
+      "Mobile Payments"
+    ],
+    "recent_hook": "Operating Paytm mobile payments, Unified Payments Interface, Paytm PG, and bill payment systems across India.",
+    "source_notes": "Official paytm.com/about-us and Wikipedia entry.",
+    "founder": {
+      "name": "Vijay Shekhar Sharma",
+      "role": "Founder & CEO",
+      "co_founders": [],
+      "education": "Unverified static note (check official sources)",
+      "university_short": "Noida",
+      "past_companies": [],
+      "bio": "Founder of Noida-headquartered payments and financial technology company Paytm.",
+      "interests": [
+        "FinTech",
+        "UPI Payments",
+        "Merchant Systems"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "v***@paytm.com",
+      "experience_timeline": [
+        {
+          "title": "Founder & CEO",
+          "org": "Paytm",
+          "period": "Present",
+          "location": "Noida"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://paytm.com",
+      "https://paytm.com/about-us",
+      "https://en.wikipedia.org/wiki/Paytm",
+      "https://github.com/paytm"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/Paytm"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/Paytm"
+      ],
+      "product_and_stack": [
+        "https://en.wikipedia.org/wiki/Paytm",
+        "https://paytm.com/about-us"
+      ],
+      "recent_hook": [
+        "https://en.wikipedia.org/wiki/Paytm"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "pine-labs",
+    "company": "Pine Labs",
+    "domain": "pinelabs.com",
+    "website": "https://www.pinelabs.com",
+    "hq_city": "Noida",
+    "india_hubs": [
+      "Noida",
+      "Gurugram"
+    ],
+    "remote_friendly": false,
+    "stage": "Public",
+    "sector": "FinTech & Merchant Payments",
+    "one_liner": "Merchant commerce fintech platform providing Android POS terminals, payment gateway APIs, issuing, and Plural infrastructure.",
+    "why_work_here": "Noida corporate engineering hub scaling POS terminals, Plural payment APIs, and card issuing infrastructure.",
+    "tech_stack": [
+      "Java",
+      "Go",
+      "Python",
+      "PostgreSQL",
+      "Kafka",
+      "Android",
+      "REST APIs"
+    ],
+    "domain_tags": [
+      "FinTech",
+      "Payments",
+      "POS Infrastructure",
+      "API"
+    ],
+    "recent_hook": "Operating Pine Labs merchant commerce infrastructure, Plural online payment systems, and digital POS networks across India.",
+    "source_notes": "Official pinelabs.com, Peak XV Partners, and Wikipedia entry.",
+    "founder": {
+      "name": "Lokvir Kapoor",
+      "role": "Founder & Executive Chairman",
+      "co_founders": [
+        "Rajul Garg",
+        "Amrish Rau"
+      ],
+      "education": "Unverified static note (check official sources)",
+      "university_short": "Noida",
+      "past_companies": [],
+      "bio": "Co-founder and chairman of Pine Labs merchant commerce technology.",
+      "interests": [
+        "FinTech",
+        "Merchant Payments",
+        "POS Systems"
+      ],
+      "email_pattern": "{first}.{last}@{domain}",
+      "masked_email": "l***.k***@pinelabs.com",
+      "experience_timeline": [
+        {
+          "title": "Founder & Executive Chairman",
+          "org": "Pine Labs",
+          "period": "Present",
+          "location": "Noida"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.pinelabs.com",
+      "https://en.wikipedia.org/wiki/Pine_Labs",
+      "https://www.peakxv.com/companies/pine-labs",
+      "https://github.com/Pine-Labs"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/Pine_Labs"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/Pine_Labs",
+        "https://www.peakxv.com/companies/pine-labs"
+      ],
+      "product_and_stack": [
+        "https://en.wikipedia.org/wiki/Pine_Labs",
+        "https://www.peakxv.com/companies/pine-labs"
+      ],
+      "recent_hook": [
+        "https://www.peakxv.com/companies/pine-labs",
+        "https://en.wikipedia.org/wiki/Pine_Labs"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "indiamart",
+    "company": "IndiaMART",
+    "domain": "indiamart.com",
+    "website": "https://www.indiamart.com",
+    "hq_city": "Noida",
+    "india_hubs": [
+      "Noida"
+    ],
+    "remote_friendly": false,
+    "stage": "Public",
+    "sector": "B2B Marketplace & Commerce",
+    "one_liner": "India's largest online B2B marketplace platform connecting enterprise buyers and SMB suppliers with cloud discovery tools.",
+    "why_work_here": "Search, matchmaking, and SMB catalog engineering in Noida operating one of India's earliest profitable internet platforms.",
+    "tech_stack": [
+      "Python",
+      "Java",
+      "PHP",
+      "MySQL",
+      "Elasticsearch",
+      "React.js",
+      "Docker"
+    ],
+    "domain_tags": [
+      "B2B Marketplace",
+      "Search",
+      "E-Commerce",
+      "SaaS"
+    ],
+    "recent_hook": "Scaling IndiaMART online B2B marketplace search and supplier discovery workflows across India.",
+    "source_notes": "Official corporate.indiamart.com/about-us and Wikipedia entry.",
+    "founder": {
+      "name": "Dinesh Agarwal",
+      "role": "Founder & CEO",
+      "co_founders": [
+        "Brijesh Agrawal"
+      ],
+      "education": "Unverified static note (check official sources)",
+      "university_short": "Noida",
+      "past_companies": [],
+      "bio": "Co-founder leading IndiaMART B2B marketplace in Noida.",
+      "interests": [
+        "B2B Commerce",
+        "Search Relevance",
+        "Scale Systems"
+      ],
+      "email_pattern": "{first}.{last}@{domain}",
+      "masked_email": "d***.a***@indiamart.com",
+      "experience_timeline": [
+        {
+          "title": "Founder & CEO",
+          "org": "IndiaMART",
+          "period": "Present",
+          "location": "Noida"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.indiamart.com",
+      "https://corporate.indiamart.com/about-us/",
+      "https://en.wikipedia.org/wiki/IndiaMART"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/IndiaMART"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/IndiaMART"
+      ],
+      "product_and_stack": [
+        "https://en.wikipedia.org/wiki/IndiaMART",
+        "https://corporate.indiamart.com/about-us/"
+      ],
+      "recent_hook": [
+        "https://en.wikipedia.org/wiki/IndiaMART"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "physics-wallah",
+    "company": "PhysicsWallah",
+    "domain": "pw.live",
+    "website": "https://www.pw.live",
+    "hq_city": "Noida",
+    "india_hubs": [
+      "Noida"
+    ],
+    "remote_friendly": false,
+    "stage": "Public",
+    "sector": "EdTech & AI Learning Systems",
+    "one_liner": "Educational technology company in Noida building scalable digital learning, adaptive testing, and multilingual course platforms.",
+    "why_work_here": "Large engineering and product org in Noida building scalable video, assessment, and hybrid classroom tech.",
+    "tech_stack": [
+      "JavaScript",
+      "TypeScript",
+      "React.js",
+      "Node.js",
+      "Python",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "domain_tags": [
+      "EdTech",
+      "Video Streaming",
+      "Assessment AI",
+      "Consumer Tech"
+    ],
+    "recent_hook": "Expanding Physics Wallah JEE, NEET, and CBSE education platforms alongside PW Skills from Noida.",
+    "source_notes": "Official pw.live/about-us and Wikipedia entry.",
+    "founder": {
+      "name": "Alakh Pandey",
+      "role": "Founder & CEO",
+      "co_founders": [
+        "Prateek Maheshwari"
+      ],
+      "education": "Unverified static note (check official sources)",
+      "university_short": "Noida",
+      "past_companies": [],
+      "bio": "Founder of Noida-headquartered edtech platform PhysicsWallah.",
+      "interests": [
+        "EdTech",
+        "Multilingual AI",
+        "Assessment Systems"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "a***@pw.live",
+      "experience_timeline": [
+        {
+          "title": "Founder & CEO",
+          "org": "PhysicsWallah",
+          "period": "Present",
+          "location": "Noida"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.pw.live",
+      "https://www.pw.live/about-us",
+      "https://en.wikipedia.org/wiki/Physics_Wallah"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/Physics_Wallah"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/Physics_Wallah"
+      ],
+      "product_and_stack": [
+        "https://en.wikipedia.org/wiki/Physics_Wallah",
+        "https://www.pw.live/about-us"
+      ],
+      "recent_hook": [
+        "https://en.wikipedia.org/wiki/Physics_Wallah"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "delhivery",
+    "company": "Delhivery",
+    "domain": "delhivery.com",
+    "website": "https://www.delhivery.com",
+    "hq_city": "Gurugram",
+    "india_hubs": [
+      "Gurugram",
+      "Bengaluru"
+    ],
+    "remote_friendly": false,
+    "stage": "Public",
+    "sector": "Logistics & Supply-Chain Tech",
+    "one_liner": "Integrated logistics, express parcel delivery, and supply chain intelligence software network headquartered in Gurugram.",
+    "why_work_here": "Real-time routing, warehouse automation, and supply-chain data platforms out of Gurugram.",
+    "tech_stack": [
+      "Python",
+      "Go",
+      "Java",
+      "PostgreSQL",
+      "Kafka",
+      "Kubernetes",
+      "Docker"
+    ],
+    "domain_tags": [
+      "Logistics",
+      "Supply Chain",
+      "Routing Systems",
+      "Data Engineering"
+    ],
+    "recent_hook": "Operating Delhivery integrated logistics, express parcel delivery, freight forwarding, and supply chain systems across India.",
+    "source_notes": "Wikipedia entry and official delhivery.com.",
+    "founder": {
+      "name": "Sahil Barua",
+      "role": "Co-Founder, MD & CEO",
+      "co_founders": [
+        "Mohit Tandon",
+        "Kapil Bharati",
+        "Suraj Saharan",
+        "Bhavesh Manglani"
+      ],
+      "education": "Unverified static note (check official sources)",
+      "university_short": "Gurugram",
+      "past_companies": [],
+      "bio": "Co-founder and CEO of Gurugram logistics platform Delhivery.",
+      "interests": [
+        "Logistics Systems",
+        "Distributed Backend",
+        "Routing Optimization"
+      ],
+      "email_pattern": "{first}.{last}@{domain}",
+      "masked_email": "s***.b***@delhivery.com",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder, MD & CEO",
+          "org": "Delhivery",
+          "period": "Present",
+          "location": "Gurugram"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.delhivery.com",
+      "https://en.wikipedia.org/wiki/Delhivery"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/Delhivery"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/Delhivery"
+      ],
+      "product_and_stack": [
+        "https://en.wikipedia.org/wiki/Delhivery"
+      ],
+      "recent_hook": [
+        "https://en.wikipedia.org/wiki/Delhivery"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "urban-company",
+    "company": "Urban Company",
+    "domain": "urbancompany.com",
+    "website": "https://www.urbancompany.com",
+    "hq_city": "Gurugram",
+    "india_hubs": [
+      "Gurugram"
+    ],
+    "remote_friendly": false,
+    "stage": "Public",
+    "sector": "Marketplace & Consumer Tech",
+    "one_liner": "Technology marketplace connecting consumers with vetted home services, handyman specialists, and home appliances.",
+    "why_work_here": "Full-stack marketplace engineering, dispatch algorithms, and supply-demand matching in Gurugram.",
+    "tech_stack": [
+      "TypeScript",
+      "React.js",
+      "Node.js",
+      "Python",
+      "Go",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "domain_tags": [
+      "Consumer Marketplace",
+      "Dispatch",
+      "Full-Stack"
+    ],
+    "recent_hook": "Expanding Urban Company home services marketplace, beauty salon, and home appliances operations across India.",
+    "source_notes": "Wikipedia entry and official urbancompany.com.",
+    "founder": {
+      "name": "Abhiraj Singh Bhal",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Varun Khaitan",
+        "Raghav Chandra"
+      ],
+      "education": "Unverified static note (check official sources)",
+      "university_short": "Gurugram",
+      "past_companies": [],
+      "bio": "Co-founder and CEO building Urban Company in Gurugram.",
+      "interests": [
+        "Marketplace Matching",
+        "Consumer Product",
+        "Operations Tech"
+      ],
+      "email_pattern": "{first}.{last}@{domain}",
+      "masked_email": "a***.b***@urbancompany.com",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Urban Company",
+          "period": "Present",
+          "location": "Gurugram"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.urbancompany.com",
+      "https://en.wikipedia.org/wiki/Urban_Company"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/Urban_Company"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/Urban_Company"
+      ],
+      "product_and_stack": [
+        "https://en.wikipedia.org/wiki/Urban_Company"
+      ],
+      "recent_hook": [
+        "https://en.wikipedia.org/wiki/Urban_Company"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "policybazaar",
+    "company": "Policybazaar",
+    "domain": "policybazaar.com",
+    "website": "https://www.policybazaar.com",
+    "hq_city": "Gurugram",
+    "india_hubs": [
+      "Gurugram"
+    ],
+    "remote_friendly": false,
+    "stage": "Public",
+    "sector": "FinTech & InsurTech",
+    "one_liner": "India's largest digital insurance aggregator and broking platform comparing health, life, motor, and travel policies.",
+    "why_work_here": "High-volume fintech underwriting pipelines, comparison funnels, and Gurugram product engineering.",
+    "tech_stack": [
+      "Java",
+      "Python",
+      "TypeScript",
+      "React.js",
+      "MySQL",
+      "Kafka",
+      "REST APIs"
+    ],
+    "domain_tags": [
+      "FinTech",
+      "InsurTech",
+      "Insurance",
+      "Consumer Tech"
+    ],
+    "recent_hook": "Scaling Policybazaar digital insurance aggregation and policy comparison tools across India and the UAE.",
+    "source_notes": "Official policybazaar.com/about-us and Wikipedia entry.",
+    "founder": {
+      "name": "Yashish Dahiya",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Alok Bansal",
+        "Avaneesh Nirjar"
+      ],
+      "education": "Unverified static note (check official sources)",
+      "university_short": "Gurugram",
+      "past_companies": [],
+      "bio": "Co-founder of Gurugram insurtech platform Policybazaar.",
+      "interests": [
+        "InsurTech",
+        "FinTech",
+        "Underwriting Tech"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "y***@policybazaar.com",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Policybazaar",
+          "period": "Present",
+          "location": "Gurugram"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.policybazaar.com",
+      "https://www.policybazaar.com/about-us/",
+      "https://en.wikipedia.org/wiki/Policybazaar"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/Policybazaar"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/Policybazaar"
+      ],
+      "product_and_stack": [
+        "https://en.wikipedia.org/wiki/Policybazaar",
+        "https://www.policybazaar.com/about-us/"
+      ],
+      "recent_hook": [
+        "https://en.wikipedia.org/wiki/Policybazaar"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "mobikwik",
+    "company": "MobiKwik",
+    "domain": "mobikwik.com",
+    "website": "https://www.mobikwik.com",
+    "hq_city": "Gurugram",
+    "india_hubs": [
+      "Gurugram"
+    ],
+    "remote_friendly": false,
+    "stage": "Public",
+    "sector": "FinTech & Payments",
+    "one_liner": "Indian financial technology company providing digital wallets, UPI payments, merchant credit, and e-commerce billing systems.",
+    "why_work_here": "Core fintech payments and credit risk engineering team headquartered in Gurugram.",
+    "tech_stack": [
+      "Java",
+      "Python",
+      "Go",
+      "MySQL",
+      "Kafka",
+      "React.js",
+      "REST APIs"
+    ],
+    "domain_tags": [
+      "FinTech",
+      "Digital Wallets",
+      "Payments",
+      "UPI"
+    ],
+    "recent_hook": "Operating MobiKwik digital wallets and e-commerce payment systems across Indian consumers and merchants.",
+    "source_notes": "Official mobikwik.com and Wikipedia entry.",
+    "founder": {
+      "name": "Bipin Preet Singh",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Upasana Taku"
+      ],
+      "education": "Unverified static note (check official sources)",
+      "university_short": "Gurugram",
+      "past_companies": [],
+      "bio": "Co-founder of Gurugram fintech company MobiKwik.",
+      "interests": [
+        "FinTech",
+        "Payments",
+        "Consumer Finance"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "b***@mobikwik.com",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "MobiKwik",
+          "period": "Present",
+          "location": "Gurugram"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.mobikwik.com",
+      "https://en.wikipedia.org/wiki/MobiKwik"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/MobiKwik"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/MobiKwik"
+      ],
+      "product_and_stack": [
+        "https://en.wikipedia.org/wiki/MobiKwik"
+      ],
+      "recent_hook": [
+        "https://en.wikipedia.org/wiki/MobiKwik"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "zomato",
+    "company": "Zomato",
+    "domain": "zomato.com",
+    "website": "https://www.zomato.com",
+    "hq_city": "Gurugram",
+    "india_hubs": [
+      "Gurugram",
+      "Bengaluru"
+    ],
+    "remote_friendly": false,
+    "stage": "IPO",
+    "sector": "Consumer Tech & Delivery Logistics",
+    "one_liner": "Large-scale food delivery, dining search, and dispatch optimization platform (within Eternal Limited) in Gurugram.",
+    "why_work_here": "Massive-concurrency consumer food delivery, real-time ETA routing, and ML personalization in Gurugram.",
+    "tech_stack": [
+      "Go",
+      "Python",
+      "TypeScript",
+      "React.js",
+      "Kafka",
+      "PostgreSQL",
+      "Kubernetes"
+    ],
+    "domain_tags": [
+      "Consumer Tech",
+      "Food Delivery",
+      "Logistics",
+      "Applied ML"
+    ],
+    "recent_hook": "Operating Zomato food delivery, dining search, and partner operations within Eternal across India.",
+    "source_notes": "Wikipedia entry, Peak XV Partners, and official zomato.com.",
+    "founder": {
+      "name": "Deepinder Goyal",
+      "role": "Co-Founder, MD & CEO",
+      "co_founders": [
+        "Pankaj Chaddah"
+      ],
+      "education": "Unverified static note (check official sources)",
+      "university_short": "Gurugram",
+      "past_companies": [],
+      "bio": "Co-founder and CEO of Gurugram food-tech company Zomato.",
+      "interests": [
+        "Consumer Scale",
+        "Delivery Routing",
+        "Applied ML"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "d***@zomato.com",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder, MD & CEO",
+          "org": "Zomato",
+          "period": "Present",
+          "location": "Gurugram"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.zomato.com",
+      "https://en.wikipedia.org/wiki/Zomato",
+      "https://www.peakxv.com/companies/zomato"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/Zomato",
+        "https://www.peakxv.com/companies/zomato"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/Zomato",
+        "https://www.peakxv.com/companies/zomato"
+      ],
+      "product_and_stack": [
+        "https://en.wikipedia.org/wiki/Zomato",
+        "https://www.peakxv.com/companies/zomato"
+      ],
+      "recent_hook": [
+        "https://www.peakxv.com/companies/zomato",
+        "https://en.wikipedia.org/wiki/Zomato"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "cars24",
+    "company": "CARS24",
+    "domain": "cars24.com",
+    "website": "https://www.cars24.com",
+    "hq_city": "Gurugram",
+    "india_hubs": [
+      "Gurugram",
+      "Bengaluru"
+    ],
+    "remote_friendly": false,
+    "stage": "Growth",
+    "sector": "Marketplace & AutoFinTech",
+    "one_liner": "Auto-tech e-commerce platform using pricing ML, inspection automation, and vehicle financing across India, UAE, and Australia.",
+    "why_work_here": "Applied pricing ML, underwriting fintech, and used-car marketplace systems based in Gurugram.",
+    "tech_stack": [
+      "Python",
+      "Go",
+      "TypeScript",
+      "React.js",
+      "PostgreSQL",
+      "Kubernetes",
+      "Docker"
+    ],
+    "domain_tags": [
+      "AutoTech",
+      "FinTech",
+      "Marketplace",
+      "Applied ML"
+    ],
+    "recent_hook": "Scaling CARS24 used car marketplace, vehicle financing, and resale infrastructure from Gurugram.",
+    "source_notes": "Wikipedia entry, Peak XV Partners, and official cars24.com.",
+    "founder": {
+      "name": "Vikram Chopra",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Mehul Agrawal",
+        "Gajendra Jangid",
+        "Ruchit Agarwal"
+      ],
+      "education": "Unverified static note (check official sources)",
+      "university_short": "Gurugram",
+      "past_companies": [],
+      "bio": "Co-founder and CEO of Gurugram auto-tech company CARS24.",
+      "interests": [
+        "Marketplace Systems",
+        "Applied ML",
+        "Auto Finance"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "v***@cars24.com",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "CARS24",
+          "period": "Present",
+          "location": "Gurugram"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.cars24.com",
+      "https://en.wikipedia.org/wiki/CARS24",
+      "https://www.peakxv.com/companies/cars24"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/CARS24",
+        "https://www.peakxv.com/companies/cars24"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/CARS24",
+        "https://www.peakxv.com/companies/cars24"
+      ],
+      "product_and_stack": [
+        "https://en.wikipedia.org/wiki/CARS24",
+        "https://www.peakxv.com/companies/cars24"
+      ],
+      "recent_hook": [
+        "https://en.wikipedia.org/wiki/CARS24",
+        "https://www.peakxv.com/companies/cars24"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "ixigo",
+    "company": "ixigo",
+    "domain": "ixigo.com",
+    "website": "https://www.ixigo.com",
+    "hq_city": "Gurugram",
+    "india_hubs": [
+      "Gurugram"
+    ],
+    "remote_friendly": false,
+    "stage": "Public",
+    "sector": "Consumer Travel & Applied AI",
+    "one_liner": "Gurugram-based online travel technology platform automating flight, train, bus, and cab price predictions across India.",
+    "why_work_here": "Travel pricing ML, NLP support automation, and high-concurrency rail/flight search in Gurugram.",
+    "tech_stack": [
+      "Java",
+      "Python",
+      "TypeScript",
+      "React.js",
+      "PostgreSQL",
+      "Kafka",
+      "Docker"
+    ],
+    "domain_tags": [
+      "Travel Tech",
+      "Applied AI",
+      "Consumer Tech",
+      "Pricing"
+    ],
+    "recent_hook": "Powering ixigo flight, train, and bus travel search platforms (alongside AbhiBus and Confirmtkt) from Gurugram.",
+    "source_notes": "Official investors.ixigo.com/about and Wikipedia entry.",
+    "founder": {
+      "name": "Aloke Bajpai",
+      "role": "Co-Founder, Chairman & Group CEO",
+      "co_founders": [
+        "Rajnish Kumar"
+      ],
+      "education": "Unverified static note (check official sources)",
+      "university_short": "Gurugram",
+      "past_companies": [],
+      "bio": "Co-founder and Group CEO of Gurugram travel platform ixigo.",
+      "interests": [
+        "Travel Tech",
+        "Applied AI",
+        "High-Scale Search"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "a***@ixigo.com",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder, Chairman & Group CEO",
+          "org": "ixigo",
+          "period": "Present",
+          "location": "Gurugram"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.ixigo.com",
+      "https://investors.ixigo.com/about/",
+      "https://en.wikipedia.org/wiki/Ixigo"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/Ixigo"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/Ixigo"
+      ],
+      "product_and_stack": [
+        "https://en.wikipedia.org/wiki/Ixigo",
+        "https://investors.ixigo.com/about/"
+      ],
+      "recent_hook": [
+        "https://en.wikipedia.org/wiki/Ixigo"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "bharatpe",
+    "company": "BharatPe",
+    "domain": "bharatpe.com",
+    "website": "https://bharatpe.com",
+    "hq_city": "New Delhi",
+    "india_hubs": [
+      "New Delhi",
+      "Gurugram"
+    ],
+    "remote_friendly": false,
+    "stage": "Venture",
+    "sector": "FinTech & Merchant Payments",
+    "one_liner": "New Delhi fintech platform enabling unified UPI QR code payment acceptance, POS devices, and merchant lending.",
+    "why_work_here": "High-throughput QR/UPI acquiring rails, POS firmware, and credit underwriting headquartered in New Delhi.",
+    "tech_stack": [
+      "Java",
+      "Go",
+      "Python",
+      "MySQL",
+      "Kafka",
+      "REST APIs",
+      "Microservices"
+    ],
+    "domain_tags": [
+      "FinTech",
+      "UPI",
+      "Payments",
+      "Merchant Lending"
+    ],
+    "recent_hook": "Scaling BharatPe unified QR code payment acceptance, point-of-sale POS devices, and merchant credit in India.",
+    "source_notes": "Official bharatpe.com, Peak XV Partners, and Wikipedia entry.",
+    "founder": {
+      "name": "Shashvat Nakrani",
+      "role": "Co-Founder",
+      "co_founders": [
+        "Bhavik Koladiya",
+        "Nalin Negi"
+      ],
+      "education": "Unverified static note (check official sources)",
+      "university_short": "New Delhi",
+      "past_companies": [],
+      "bio": "Co-founder of New Delhi fintech platform BharatPe.",
+      "interests": [
+        "FinTech",
+        "UPI Payments",
+        "Merchant Credit"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "s***@bharatpe.com",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder",
+          "org": "BharatPe",
+          "period": "Present",
+          "location": "New Delhi"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://bharatpe.com",
+      "https://www.peakxv.com/companies/bharatpe",
+      "https://en.wikipedia.org/wiki/BharatPe"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/BharatPe"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/BharatPe",
+        "https://www.peakxv.com/companies/bharatpe"
+      ],
+      "product_and_stack": [
+        "https://en.wikipedia.org/wiki/BharatPe",
+        "https://www.peakxv.com/companies/bharatpe"
+      ],
+      "recent_hook": [
+        "https://en.wikipedia.org/wiki/BharatPe"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "mapmyindia",
+    "company": "MapmyIndia",
+    "domain": "mapmyindia.com",
+    "website": "https://www.mapmyindia.com",
+    "hq_city": "New Delhi",
+    "india_hubs": [
+      "New Delhi",
+      "Mumbai"
+    ],
+    "remote_friendly": false,
+    "stage": "Public",
+    "sector": "Geospatial AI & Mapping SaaS",
+    "one_liner": "Indigenous Indian geospatial company building digital map data, telematics IoT, GPS navigation, and location SaaS APIs.",
+    "why_work_here": "Geospatial routing, telematics IoT, and Mappls navigation APIs headquartered in New Delhi.",
+    "tech_stack": [
+      "C++",
+      "Python",
+      "Java",
+      "TypeScript",
+      "PostgreSQL",
+      "PostGIS",
+      "REST APIs"
+    ],
+    "domain_tags": [
+      "Geospatial AI",
+      "Mapping",
+      "IoT",
+      "Location SaaS"
+    ],
+    "recent_hook": "Building MapmyIndia digital map data, Mappls navigation systems, telematics, and GIS AI technologies in New Delhi.",
+    "source_notes": "Official mapmyindia.com and Wikipedia entry.",
+    "founder": {
+      "name": "Rakesh Verma",
+      "role": "Co-Founder & CMD",
+      "co_founders": [
+        "Rashmi Verma",
+        "Rohan Verma"
+      ],
+      "education": "Unverified static note (check official sources)",
+      "university_short": "New Delhi",
+      "past_companies": [],
+      "bio": "Co-founder of New Delhi mapping technology company MapmyIndia.",
+      "interests": [
+        "Geospatial Tech",
+        "Navigation APIs",
+        "Telematics"
+      ],
+      "email_pattern": "{first}.{last}@{domain}",
+      "masked_email": "r***.v***@mapmyindia.com",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CMD",
+          "org": "MapmyIndia",
+          "period": "Present",
+          "location": "New Delhi"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.mapmyindia.com",
+      "https://en.wikipedia.org/wiki/MapmyIndia"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/MapmyIndia"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/MapmyIndia"
+      ],
+      "product_and_stack": [
+        "https://en.wikipedia.org/wiki/MapmyIndia"
+      ],
+      "recent_hook": [
+        "https://en.wikipedia.org/wiki/MapmyIndia"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "rebel-foods",
+    "company": "Rebel Foods",
+    "domain": "rebelfoods.com",
+    "website": "https://www.rebelfoods.com",
+    "hq_city": "Mumbai",
+    "india_hubs": [
+      "Mumbai"
+    ],
+    "remote_friendly": false,
+    "stage": "Private",
+    "sector": "Consumer & Kitchen OS Tech",
+    "one_liner": "Mumbai-headquartered internet restaurant and cloud kitchen technology network powering Faasos, Behrouz Biryani, and Oven Story.",
+    "why_work_here": "Full-stack kitchen operating system, demand forecasting, and supply orchestration headquartered in Mumbai.",
+    "tech_stack": [
+      "Python",
+      "Java",
+      "TypeScript",
+      "React.js",
+      "PostgreSQL",
+      "Docker",
+      "Microservices"
+    ],
+    "domain_tags": [
+      "Cloud Kitchen",
+      "Consumer Tech",
+      "Supply Chain"
+    ],
+    "recent_hook": "Scaling Rebel Foods cloud kitchen technology and multi-brand internet-first restaurant operations from Mumbai.",
+    "source_notes": "Official rebelfoods.com, Peak XV Partners, and Wikipedia entry.",
+    "founder": {
+      "name": "Jaydeep Barman",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Kallol Banerjee"
+      ],
+      "education": "Unverified static note (check official sources)",
+      "university_short": "Mumbai",
+      "past_companies": [],
+      "bio": "Co-founder of Mumbai cloud kitchen company Rebel Foods.",
+      "interests": [
+        "Operations Tech",
+        "Supply Optimization",
+        "Consumer Systems"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "j***@rebelfoods.com",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "Rebel Foods",
+          "period": "Present",
+          "location": "Mumbai"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.rebelfoods.com",
+      "https://www.peakxv.com/companies/rebel-foods",
+      "https://en.wikipedia.org/wiki/Rebel_Foods"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/Rebel_Foods",
+        "https://www.peakxv.com/companies/rebel-foods"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/Rebel_Foods",
+        "https://www.peakxv.com/companies/rebel-foods"
+      ],
+      "product_and_stack": [
+        "https://en.wikipedia.org/wiki/Rebel_Foods",
+        "https://www.peakxv.com/companies/rebel-foods"
+      ],
+      "recent_hook": [
+        "https://en.wikipedia.org/wiki/Rebel_Foods"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "justdial",
+    "company": "Justdial",
+    "domain": "justdial.com",
+    "website": "https://www.justdial.com",
+    "hq_city": "Mumbai",
+    "india_hubs": [
+      "Mumbai",
+      "Bengaluru"
+    ],
+    "remote_friendly": false,
+    "stage": "Public",
+    "sector": "Local Search & Marketplace Tech",
+    "one_liner": "Mumbai internet technology platform operating India-wide local business discovery over web, mobile apps, and voice search.",
+    "why_work_here": "High-throughput local discovery search, geo-indexing, and SMB marketplace systems headquartered in Mumbai.",
+    "tech_stack": [
+      "Python",
+      "Java",
+      "Go",
+      "MySQL",
+      "Elasticsearch",
+      "React.js",
+      "Linux"
+    ],
+    "domain_tags": [
+      "Search",
+      "Local Discovery",
+      "Consumer Tech",
+      "Marketplace"
+    ],
+    "recent_hook": "Running Justdial local search engines across websites, mobile apps, and SMB discovery categories from Mumbai.",
+    "source_notes": "Official justdial.com and Wikipedia entry.",
+    "founder": {
+      "name": "V. S. S. Mani",
+      "role": "Founder",
+      "co_founders": [],
+      "education": "Unverified static note (check official sources)",
+      "university_short": "Mumbai",
+      "past_companies": [],
+      "bio": "Founder of Mumbai local search company Justdial.",
+      "interests": [
+        "Search Systems",
+        "Geo-Indexing",
+        "Marketplace"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "v***@justdial.com",
+      "experience_timeline": [
+        {
+          "title": "Founder",
+          "org": "Justdial",
+          "period": "Present",
+          "location": "Mumbai"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.justdial.com",
+      "https://en.wikipedia.org/wiki/Justdial"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/Justdial"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/Justdial"
+      ],
+      "product_and_stack": [
+        "https://en.wikipedia.org/wiki/Justdial"
+      ],
+      "recent_hook": [
+        "https://en.wikipedia.org/wiki/Justdial"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "firstcry",
+    "company": "FirstCry",
+    "domain": "firstcry.com",
+    "website": "https://www.firstcry.com",
+    "hq_city": "Pune",
+    "india_hubs": [
+      "Pune"
+    ],
+    "remote_friendly": false,
+    "stage": "Public",
+    "sector": "E-Commerce & Omnichannel Tech",
+    "one_liner": "Pune-headquartered omnichannel baby and kids e-commerce platform combining personalization, catalog tech, and warehouse logistics.",
+    "why_work_here": "Omnichannel retail systems, fulfillment orchestration, and personalization engineering based in Pune.",
+    "tech_stack": [
+      "Python",
+      "Java",
+      "TypeScript",
+      "React.js",
+      "PostgreSQL",
+      "Docker",
+      "Microservices"
+    ],
+    "domain_tags": [
+      "E-Commerce",
+      "Omnichannel",
+      "Logistics Tech"
+    ],
+    "recent_hook": "Expanding FirstCry omnichannel e-commerce and distribution operations across India and the Middle East from Pune.",
+    "source_notes": "Official firstcry.com and Wikipedia entry.",
+    "founder": {
+      "name": "Supam Maheshwari",
+      "role": "Co-Founder & CEO",
+      "co_founders": [
+        "Amitava Saha"
+      ],
+      "education": "Unverified static note (check official sources)",
+      "university_short": "Pune",
+      "past_companies": [],
+      "bio": "Co-founder and CEO of Pune e-commerce company FirstCry.",
+      "interests": [
+        "E-Commerce Systems",
+        "Omnichannel Supply",
+        "Personalization"
+      ],
+      "email_pattern": "{first}.{last}@{domain}",
+      "masked_email": "s***.m***@firstcry.com",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder & CEO",
+          "org": "FirstCry",
+          "period": "Present",
+          "location": "Pune"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.firstcry.com",
+      "https://en.wikipedia.org/wiki/FirstCry"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/FirstCry"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/FirstCry"
+      ],
+      "product_and_stack": [
+        "https://en.wikipedia.org/wiki/FirstCry"
+      ],
+      "recent_hook": [
+        "https://en.wikipedia.org/wiki/FirstCry"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "quick-heal",
+    "company": "Quick Heal",
+    "domain": "quickheal.co.in",
+    "website": "https://www.quickheal.co.in",
+    "hq_city": "Pune",
+    "india_hubs": [
+      "Pune"
+    ],
+    "remote_friendly": false,
+    "stage": "Public",
+    "sector": "Cybersecurity & Endpoint Security",
+    "one_liner": "Pune-headquartered cybersecurity software company developing endpoint, server, cloud, and enterprise Seqrite defense suites.",
+    "why_work_here": "Malware telemetry analysis, endpoint security engines, and Seqrite enterprise defense systems built in Pune.",
+    "tech_stack": [
+      "C++",
+      "Python",
+      "Go",
+      "PostgreSQL",
+      "Docker",
+      "Linux",
+      "Security"
+    ],
+    "domain_tags": [
+      "Cybersecurity",
+      "Cloud Security",
+      "Threat Intelligence"
+    ],
+    "recent_hook": "Building Quick Heal cybersecurity software and Seqrite enterprise cloud and endpoint security tools in Pune.",
+    "source_notes": "Official quickheal.co.in and Wikipedia entry.",
+    "founder": {
+      "name": "Kailash Katkar",
+      "role": "Founder, Chairman & MD",
+      "co_founders": [
+        "Sanjay Katkar"
+      ],
+      "education": "Unverified static note (check official sources)",
+      "university_short": "Pune",
+      "past_companies": [],
+      "bio": "Co-founder leading Pune cybersecurity firm Quick Heal Technologies.",
+      "interests": [
+        "Cybersecurity",
+        "Endpoint Defense",
+        "Threat Telemetry"
+      ],
+      "email_pattern": "{first}.{last}@{domain}",
+      "masked_email": "k***.k***@quickheal.co.in",
+      "experience_timeline": [
+        {
+          "title": "Founder, Chairman & MD",
+          "org": "Quick Heal",
+          "period": "Present",
+          "location": "Pune"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.quickheal.co.in",
+      "https://en.wikipedia.org/wiki/Quick_Heal"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/Quick_Heal"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/Quick_Heal"
+      ],
+      "product_and_stack": [
+        "https://en.wikipedia.org/wiki/Quick_Heal"
+      ],
+      "recent_hook": [
+        "https://en.wikipedia.org/wiki/Quick_Heal"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "skyroot",
+    "company": "Skyroot Aerospace",
+    "domain": "skyroot.in",
+    "website": "https://www.skyroot.in",
+    "hq_city": "Hyderabad",
+    "india_hubs": [
+      "Hyderabad"
+    ],
+    "remote_friendly": false,
+    "stage": "Private",
+    "sector": "Aerospace & Launch Systems",
+    "one_liner": "Private Indian spaceflight engineering company in Hyderabad building Vikram orbital launch vehicles and propulsion avionics.",
+    "why_work_here": "Rocket propulsion telemetry, flight-software GNC simulation, and avionics engineering in Hyderabad.",
+    "tech_stack": [
+      "C++",
+      "Python",
+      "Rust",
+      "Linux",
+      "Docker",
+      "Embedded Systems"
+    ],
+    "domain_tags": [
+      "DeepTech",
+      "Aerospace",
+      "Flight Software",
+      "Telemetry"
+    ],
+    "recent_hook": "Developing Skyroot Aerospace private launch vehicles and orbital spaceflight capabilities from MAX-Q in Hyderabad.",
+    "source_notes": "Official skyroot.in and Wikipedia entry.",
+    "founder": {
+      "name": "Pawan Kumar Chandana",
+      "role": "Co-Founder, CEO & CTO",
+      "co_founders": [
+        "Naga Bharath Daka"
+      ],
+      "education": "Unverified static note (check official sources)",
+      "university_short": "Hyderabad",
+      "past_companies": [],
+      "bio": "Co-founder, CEO and CTO leading Hyderabad aerospace startup Skyroot.",
+      "interests": [
+        "Launch Vehicles",
+        "Flight Software",
+        "Propulsion Telemetry"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "p***@skyroot.in",
+      "experience_timeline": [
+        {
+          "title": "Co-Founder, CEO & CTO",
+          "org": "Skyroot Aerospace",
+          "period": "Present",
+          "location": "Hyderabad"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.skyroot.in",
+      "https://en.wikipedia.org/wiki/Skyroot_Aerospace"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/Skyroot_Aerospace"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/Skyroot_Aerospace"
+      ],
+      "product_and_stack": [
+        "https://en.wikipedia.org/wiki/Skyroot_Aerospace"
+      ],
+      "recent_hook": [
+        "https://en.wikipedia.org/wiki/Skyroot_Aerospace"
+      ]
+    },
+    "last_checked": "2026-12-07",
+    "field_checks": {
+      "founder": "html_tokens_screened",
+      "stage_and_location": "html_tokens_screened",
+      "product_and_stack": "html_tokens_screened",
+      "recent_hook": "html_tokens_screened"
+    }
+  },
+  {
+    "id": "dhruva-space",
+    "company": "Dhruva Space",
+    "domain": "dhruvaspace.com",
+    "website": "https://www.dhruvaspace.com",
+    "hq_city": "Hyderabad",
+    "india_hubs": [
+      "Hyderabad"
+    ],
+    "remote_friendly": false,
+    "stage": "Private",
+    "sector": "Aerospace & Satellite Systems",
+    "one_liner": "Hyderabad private space engineering company building small satellites, orbital deployers, and ground stations.",
+    "why_work_here": "Full-stack space engineering across onboard satellite avionics, RF ground stations, and mission telemetry in Hyderabad.",
+    "tech_stack": [
+      "C++",
+      "Python",
+      "Linux",
+      "Docker",
+      "Embedded Systems",
+      "RF Telemetry"
+    ],
+    "domain_tags": [
+      "DeepTech",
+      "Aerospace",
+      "Small Satellites",
+      "Ground Stations"
+    ],
+    "recent_hook": "Shipping Dhruva Space small satellites, satellite deployers, and ground station systems out of Hyderabad.",
+    "source_notes": "Official dhruvaspace.com and Wikipedia entry.",
+    "founder": {
+      "name": "Sanjay Srikanth Nekkanti",
+      "role": "Founder & CEO",
+      "co_founders": [
+        "Abhay Egoor",
+        "Krishna Teja Penamakuru"
+      ],
+      "education": "Unverified static note (check official sources)",
+      "university_short": "Hyderabad",
+      "past_companies": [],
+      "bio": "Founder and CEO of Hyderabad aerospace startup Dhruva Space.",
+      "interests": [
+        "Satellites",
+        "Ground Stations",
+        "Mission Software"
+      ],
+      "email_pattern": "{first}@{domain}",
+      "masked_email": "s***@dhruvaspace.com",
+      "experience_timeline": [
+        {
+          "title": "Founder & CEO",
+          "org": "Dhruva Space",
+          "period": "Present",
+          "location": "Hyderabad"
+        }
+      ]
+    },
+    "source_urls": [
+      "https://www.dhruvaspace.com",
+      "https://en.wikipedia.org/wiki/Dhruva_Space"
+    ],
+    "last_verified": "Automated HTML screening: 4/4 fields (founder+role co-located; 2026-12-07)",
+    "field_sources": {
+      "founder": [
+        "https://en.wikipedia.org/wiki/Dhruva_Space"
+      ],
+      "stage_and_location": [
+        "https://en.wikipedia.org/wiki/Dhruva_Space"
+      ],
+      "product_and_stack": [
+        "https://en.wikipedia.org/wiki/Dhruva_Space"
+      ],
+      "recent_hook": [
+        "https://en.wikipedia.org/wiki/Dhruva_Space"
+      ]
+    },
+    "last_checked": "2026-12-07",
     "field_checks": {
       "founder": "html_tokens_screened",
       "stage_and_location": "html_tokens_screened",

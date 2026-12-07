@@ -38,11 +38,11 @@ export function EmailLabView({ dataScope }: EmailLabViewProps = {}) {
   const totalCurated =
     dataScope?.total_startups ??
     researchSample?.live_oss_coverage?.curated_startups_count ??
-    50;
+    70;
   const ossIndexedCount =
     dataScope?.oss_indexed_count ??
     researchSample?.live_oss_coverage?.oss_indexed_count ??
-    18;
+    24;
   const unsupportedOssCount = Math.max(0, totalCurated - ossIndexedCount);
   const ossDomainsList =
     dataScope?.oss_indexed_domains ??
@@ -92,10 +92,10 @@ export function EmailLabView({ dataScope }: EmailLabViewProps = {}) {
             Founder Email Discovery & Cost Lab
           </h1>
           <p className="text-xs text-slate-600 mt-0.5 break-words">
-            Live discovery runs DNS MX/SPF/DMARC, homepage/security.txt, and real-time PyPI/npm/GitHub
-            lookups only across our curated OSS subset ({ossIndexedCount}/{totalCurated} startups).
-            Closed-source domains fall back to pattern guesses without live OSINT, and neither DNS nor
-            SMTP 250 proves inbox delivery.
+            Live discovery runs DNS MX/SPF/DMARC plus official <code>/.well-known/security.txt</code>{" "}
+            and homepage <code>mailto:</code> checks across all {totalCurated} curated domains, alongside
+            real-time PyPI/npm/GitHub authorship across {ossIndexedCount} OSS-indexed startups. Non-curated
+            or unindexed domains fall back cleanly, and neither DNS nor SMTP 250 proves inbox delivery.
           </p>
         </div>
 
@@ -115,11 +115,11 @@ export function EmailLabView({ dataScope }: EmailLabViewProps = {}) {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs min-w-0">
             <div className="rounded-xl border border-emerald-200 bg-emerald-50/60 p-3 space-y-1 min-w-0 max-w-full">
               <div className="text-[11px] font-semibold uppercase tracking-wide text-emerald-900 break-words">
-                1. Publicly Found ({ossIndexedCount}/{totalCurated} OSS)
+                1. Publicly Found ({ossIndexedCount}/{totalCurated} OSS + Site)
               </div>
               <p className="text-slate-700 leading-relaxed break-words">
                 Live HTTPS queries against PyPI JSON, npm maintainers, and GitHub commits matching
-                founder identity (inbox delivery still unverified).
+                founder identity, plus corporate role aliases separated strictly (inbox delivery unverified).
               </p>
             </div>
             <div className="rounded-xl border border-amber-200 bg-amber-50/60 p-3 space-y-1 min-w-0 max-w-full">
@@ -127,25 +127,25 @@ export function EmailLabView({ dataScope }: EmailLabViewProps = {}) {
                 2. Pattern-Based Guess
               </div>
               <p className="text-slate-700 leading-relaxed break-words">
-                Format guesses or inference from 1 teammate&apos;s public OSS address (e.g., Razorpay).
+                Format guesses or inference from teammate public OSS commits/maintainers (e.g., Razorpay, DevRev).
                 Never treated as founder verification.
               </p>
             </div>
             <div className="rounded-xl border border-slate-200 bg-slate-50 p-3 space-y-1 min-w-0 max-w-full">
               <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-800 break-words">
-                3. Unsupported ({unsupportedOssCount}/{totalCurated} Closed-Source)
+                3. Non-OSS Curated ({unsupportedOssCount}/{totalCurated} Site + DNS Only)
               </div>
               <p className="text-slate-700 leading-relaxed break-words">
-                Non-OSS domains do not crawl arbitrary web pages here; they show{" "}
-                <strong>Pattern &amp; DNS Only</strong> honestly.
+                Remaining curated startups check DNS + official <code>security.txt</code> / <code>mailto:</code>{" "}
+                only; arbitrary external domains stay <strong>Pattern &amp; DNS Only</strong>.
               </p>
             </div>
             <div className="rounded-xl border border-[#DBE6FE] bg-[#EEF3FF]/60 p-3 space-y-1 min-w-0 max-w-full">
               <div className="text-[11px] font-semibold uppercase tracking-wide text-[#1D4ED8] break-words">
-                4. Actually Checked vs. Unconfirmed
+                4. Actually Checked vs. Delivery Unconfirmed
               </div>
               <p className="text-slate-700 leading-relaxed break-words">
-                MX, SPF, DMARC &amp; mailto run live here. Outbound port 25 is blocked on AWS EC2
+                MX, SPF, DMARC &amp; security.txt/mailto run live on all {totalCurated}. Port 25 is blocked on AWS EC2
                 (<code>probe_blocked</code>); even offline SMTP 250 never proves delivery.
               </p>
             </div>
@@ -282,6 +282,9 @@ export function EmailLabView({ dataScope }: EmailLabViewProps = {}) {
               ["Neha Gupta", "keploy.io"],
               ["Pranav Raj", "chatwoot.com"],
               ["Harshil Mathur", "razorpay.com"],
+              ["Dheeraj Pandey", "devrev.ai"],
+              ["Akash Sinha", "cashfree.com"],
+              ["Sridhar Vembu", "zoho.com"],
               ["Rohit Agarwal", "portkey.ai"],
               ["Karan Vaidya", "composio.dev"],
               ["Ankit Nayan", "signoz.io"],
@@ -356,6 +359,8 @@ export function EmailLabView({ dataScope }: EmailLabViewProps = {}) {
                     ? "Publicly Found (OSS Matched)"
                     : result.discovery_status === "inferred_from_team_oss"
                     ? "Team-Pattern Guess Only (Founder Undisclosed)"
+                    : result.discovery_status === "public_role_alias"
+                    ? "Public Role / Company Alias Found (Founder Undisclosed)"
                     : result.discovery_status === "inconclusive"
                     ? "Inconclusive (OSS Network Error)"
                     : "Unsupported by Live OSINT (Pattern & DNS Only)"}

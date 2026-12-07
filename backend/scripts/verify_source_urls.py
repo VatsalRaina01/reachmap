@@ -274,6 +274,8 @@ def _check_field_against_pages(
         city_aliases = [city] if city else []
         if city == "bengaluru":
             city_aliases.append("bangalore")
+        elif city == "gurugram":
+            city_aliases.append("gurgaon")
         stage = s.get("stage", "").lower()
         if stage == "growth":
             stage_aliases = ["growth stage", "stage growth", "series d", "series e", "series f", "series g", "late stage", "unicorn"]

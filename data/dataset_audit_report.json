@@ -1,17 +1,18 @@
 {
-  "audited_at": "2026-12-07T06:29:56.972824+00:00",
-  "total_startups": 50,
-  "http_reachable_2xx_3xx": 47,
+  "audited_at": "2026-12-07T08:33:41.201899+00:00",
+  "total_startups": 70,
+  "http_reachable_2xx_3xx": 67,
   "redirect_host_changed_count": 0,
-  "mx_valid_domains": 50,
-  "spf_present_domains": 50,
-  "dmarc_present_domains": 50,
-  "public_mailto_on_homepage": 5,
+  "mx_valid_domains": 70,
+  "spf_present_domains": 70,
+  "dmarc_present_domains": 70,
+  "public_mailto_on_homepage": 9,
   "mail_provider_breakdown": {
-    "Google Workspace": 43,
+    "Google Workspace": 57,
     "Proofpoint / Enterprise": 1,
-    "Microsoft 365": 4,
-    "Custom / Other MX": 2
+    "Microsoft 365": 8,
+    "Custom / Other MX": 3,
+    "Zoho Mail": 1
   },
   "note": "DNS MX/SPF/DMARC confirms domain-level mail infrastructure only; it does NOT confirm individual founder mailbox existence or catch-all status.",
   "records": [
@@ -829,8 +830,8 @@
       "http_status": 200,
       "mx_valid": true,
       "mx_hosts": [
-        "aspmx.l.google.com",
         "smtp.google.com",
+        "aspmx.l.google.com",
         "alt1.aspmx.l.google.com",
         "alt2.aspmx.l.google.com"
       ],
@@ -986,6 +987,404 @@
       "has_spf": true,
       "has_dmarc": true,
       "public_mailto_found": []
+    },
+    {
+      "id": "zoho",
+      "company": "Zoho Corporation",
+      "domain": "zoho.com",
+      "website": "https://www.zoho.com",
+      "final_url": "https://www.zoho.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "smtpin.zoho.com",
+        "smtpin2.zoho.com",
+        "smtpin3.zoho.com"
+      ],
+      "inferred_provider": "Zoho Mail",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "paytm",
+      "company": "Paytm",
+      "domain": "paytm.com",
+      "website": "https://paytm.com",
+      "final_url": "https://paytm.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx2.googlemail.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "pine-labs",
+      "company": "Pine Labs",
+      "domain": "pinelabs.com",
+      "website": "https://www.pinelabs.com",
+      "final_url": "https://www.pinelabs.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "pinelabs.in.tmes-in.trendmicro.com",
+        "pinelabs-com.mail.protection.outlook.com"
+      ],
+      "inferred_provider": "Microsoft 365",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "indiamart",
+      "company": "IndiaMART",
+      "domain": "indiamart.com",
+      "website": "https://www.indiamart.com",
+      "final_url": "https://www.indiamart.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx2.googlemail.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": [
+        "customercare@indiamart.com"
+      ]
+    },
+    {
+      "id": "physics-wallah",
+      "company": "PhysicsWallah",
+      "domain": "pw.live",
+      "website": "https://www.pw.live",
+      "final_url": "https://www.pw.live",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "delhivery",
+      "company": "Delhivery",
+      "domain": "delhivery.com",
+      "website": "https://www.delhivery.com",
+      "final_url": "https://www.delhivery.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "urban-company",
+      "company": "Urban Company",
+      "domain": "urbancompany.com",
+      "website": "https://www.urbancompany.com",
+      "final_url": "https://www.urbancompany.com/bangalore",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx2.googlemail.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "policybazaar",
+      "company": "Policybazaar",
+      "domain": "policybazaar.com",
+      "website": "https://www.policybazaar.com",
+      "final_url": "https://www.policybazaar.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "pbpartner.in.tmes-in.trendmicro.com",
+        "aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "mobikwik",
+      "company": "MobiKwik",
+      "domain": "mobikwik.com",
+      "website": "https://www.mobikwik.com",
+      "final_url": "https://www.mobikwik.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "zomato",
+      "company": "Zomato",
+      "domain": "zomato.com",
+      "website": "https://www.zomato.com",
+      "final_url": "https://www.zomato.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "cars24",
+      "company": "CARS24",
+      "domain": "cars24.com",
+      "website": "https://www.cars24.com",
+      "final_url": "https://www.cars24.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "ixigo",
+      "company": "ixigo",
+      "domain": "ixigo.com",
+      "website": "https://www.ixigo.com",
+      "final_url": "https://www.ixigo.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "bharatpe",
+      "company": "BharatPe",
+      "domain": "bharatpe.com",
+      "website": "https://bharatpe.com",
+      "final_url": "https://bharatpe.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "mapmyindia",
+      "company": "MapmyIndia",
+      "domain": "mapmyindia.com",
+      "website": "https://www.mapmyindia.com",
+      "final_url": "https://www.mapmyindia.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": [
+        "contact@mapmyindia.com"
+      ]
+    },
+    {
+      "id": "rebel-foods",
+      "company": "Rebel Foods",
+      "domain": "rebelfoods.com",
+      "website": "https://www.rebelfoods.com",
+      "final_url": "https://www.rebelfoods.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": [
+        "careers@rebelfoods.com",
+        "info@rebelfoods.com"
+      ]
+    },
+    {
+      "id": "justdial",
+      "company": "Justdial",
+      "domain": "justdial.com",
+      "website": "https://www.justdial.com",
+      "final_url": "https://www.justdial.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "mx5.justdial.com",
+        "mx3.justdial.com",
+        "mx6.justdial.com",
+        "mx7.justdial.com"
+      ],
+      "inferred_provider": "Custom / Other MX",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "firstcry",
+      "company": "FirstCry",
+      "domain": "firstcry.com",
+      "website": "https://www.firstcry.com",
+      "final_url": "https://www.firstcry.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "firstcry-com.mail.protection.outlook.com"
+      ],
+      "inferred_provider": "Microsoft 365",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "quick-heal",
+      "company": "Quick Heal",
+      "domain": "quickheal.co.in",
+      "website": "https://www.quickheal.co.in",
+      "final_url": "https://www.quickheal.co.in",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "quickheal-co-in.mail.protection.outlook.com"
+      ],
+      "inferred_provider": "Microsoft 365",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "skyroot",
+      "company": "Skyroot Aerospace",
+      "domain": "skyroot.in",
+      "website": "https://www.skyroot.in",
+      "final_url": "https://www.skyroot.in",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "skyroot-in-1.fortimailcloud.com",
+        "skyroot-in-2.fortimailcloud.com",
+        "skyroot-in.mail.protection.outlook.com"
+      ],
+      "inferred_provider": "Microsoft 365",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": []
+    },
+    {
+      "id": "dhruva-space",
+      "company": "Dhruva Space",
+      "domain": "dhruvaspace.com",
+      "website": "https://www.dhruvaspace.com",
+      "final_url": "https://www.dhruvaspace.com",
+      "redirect_host_changed": false,
+      "http_status": 200,
+      "mx_valid": true,
+      "mx_hosts": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "inferred_provider": "Google Workspace",
+      "has_spf": true,
+      "has_dmarc": true,
+      "public_mailto_found": [
+        "info@dhruvaspace.com"
+      ]
     }
   ]
 }

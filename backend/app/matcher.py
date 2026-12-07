@@ -54,11 +54,43 @@ def _tokenize(text: str) -> list[str]:
     return re.findall(r"[a-z0-9+#.]+", text.lower())
 
 
+def _stem_token(tok: str) -> str:
+    """Lightweight plural normalization for domain/skill co-occurrence matching."""
+    t = tok.lower().strip()
+    if len(t) > 4 and t.endswith("ies"):
+        return t[:-3] + "y"
+    if len(t) > 3 and t.endswith("s") and not t.endswith(("ss", "us", "is", "js", "ts")):
+        return t[:-1]
+    return t
+
+
+# Domain-intent equivalence clusters for sector & thematic matching (never hardcoded to company names).
+_DOMAIN_CLUSTERS: dict[str, set[str]] = {
+    "fintech": {"fintech", "payment", "payments", "upi", "banking", "ledger", "credit", "wealth", "lending", "checkout", "insurtech", "tax", "compliance"},
+    "observability": {"observability", "opentelemetry", "telemetry", "monitoring", "apm", "tracing", "clickhouse", "metrics", "logs"},
+    "voice_ai": {"voice", "audio", "speech", "asr", "tts", "webrtc", "conversational", "indic", "call"},
+    "ai_evals": {"eval", "evals", "evaluation", "guardrail", "guardrails", "agent", "agents", "rag", "llm", "llms", "gateway"},
+    "security": {"security", "cybersecurity", "soc2", "iso27001", "backup", "resilience", "compliance", "audit", "iam"},
+    "devtools": {"devtools", "testing", "qa", "playwright", "postman", "low-code", "lowcode", "kanban", "graphql", "self-hosted", "open-source"},
+    "healthtech": {"healthtech", "healthcare", "clinical", "medical", "radiology", "hospital", "health"},
+}
+
+
+def _extract_domain_clusters(text: str) -> set[str]:
+    toks = {_stem_token(t) for t in _tokenize(text)} | set(_tokenize(text))
+    found: set[str] = set()
+    for cluster, vocab in _DOMAIN_CLUSTERS.items():
+        if toks & vocab:
+            found.add(cluster)
+    return found
+
+
 def _startup_to_doc(s: StartupRecord) -> str:
     # Unverified founder.education, past_companies, bio, and interests are omitted from ranking vectors until source-audited.
     return " ".join(
         [
             s.company,
+            s.sector,
             s.sector,
             s.stage,
             s.hq_city,
@@ -68,6 +100,7 @@ def _startup_to_doc(s: StartupRecord) -> str:
             s.why_work_here,
             s.recent_hook,
             " ".join(s.tech_stack),
+            " ".join(s.domain_tags),
             " ".join(s.domain_tags),
             s.founder.name,
             s.founder.role,
@@ -79,15 +112,17 @@ def _profile_to_query(profile: UserProfile) -> str:
     ex = profile.extracted
     return " ".join(
         [
-            " ".join(ex.skills),
             " ".join(ex.interests),
+            " ".join(ex.interests),
+            profile.interests_answer,
+            profile.interests_answer,
             " ".join(ex.target_roles),
+            " ".join(ex.skills),
             " ".join(ex.projects),
             " ".join(ex.companies),
             " ".join(ex.education),
             " ".join(ex.preferred_locations),
             profile.shipped_answer,
-            profile.interests_answer,
             profile.cv_text[:1800],
         ]
     ).strip()
@@ -114,6 +149,15 @@ class HybridStartupMatcher:
         self._idf: dict[str, float] = {}
         self._tfidf_docs: list[dict[str, float]] = []
         self._init_tfidf()
+
+        n_startups = max(1, len(self.startups))
+        tech_df: Counter[str] = Counter()
+        for s in self.startups:
+            tech_df.update({t.lower() for t in s.tech_stack})
+        self._tech_weights: dict[str, float] = {
+            t: min(1.35, max(0.50, 0.55 + 0.35 * math.log((1.0 + n_startups) / (1.0 + freq))))
+            for t, freq in tech_df.items()
+        }
 
         self._embed_model = None
         self._startup_embeddings = None
@@ -230,8 +274,22 @@ class HybridStartupMatcher:
         interests_lower = profile.interests_answer.lower()
         cv_and_answers_lower = f"{evidenced_lower}\n{interests_lower}"
 
+        evidenced_stems = {_stem_token(t) for t in _tokenize(evidenced_lower)}
+        cand_all_stems = {_stem_token(t) for t in _tokenize(cv_and_answers_lower)}
+        cand_interest_clusters = _extract_domain_clusters(
+            f"{' '.join(ex.interests)} {interests_lower}"
+        )
+        cand_evidenced_clusters = _extract_domain_clusters(evidenced_lower)
+        cand_all_clusters = cand_evidenced_clusters | cand_interest_clusters
+        startup_domain_text = f"{startup.sector} {' '.join(startup.domain_tags)} {startup.one_liner}"
+        startup_clusters = _extract_domain_clusters(startup_domain_text)
+        sector_overlap_clusters = cand_all_clusters & startup_clusters
+        evidenced_sector_clusters = cand_evidenced_clusters & startup_clusters
+        interest_sector_clusters = cand_interest_clusters & startup_clusters
+
         shared_skills: list[str] = []
         shared_themes: list[str] = []
+        weighted_skill_sum = 0.0
         for tech in startup.tech_stack:
             t_low = tech.lower()
             in_evidenced = (
@@ -241,6 +299,7 @@ class HybridStartupMatcher:
             if in_evidenced:
                 if tech not in shared_skills:
                     shared_skills.append(tech)
+                    weighted_skill_sum += 0.095 * self._tech_weights.get(t_low, 1.0)
             elif re.search(rf"(?<![a-z0-9]){re.escape(t_low)}(?![a-z0-9])", interests_lower):
                 label = f"Interest: {tech}"
                 if label not in shared_themes:
@@ -248,10 +307,21 @@ class HybridStartupMatcher:
 
         for tag in startup.domain_tags:
             tag_low = tag.lower()
-            tokens = [t for t in _tokenize(tag_low) if len(t) > 2]
-            if tag_low in cv_and_answers_lower or (tokens and all(t in cv_and_answers_lower for t in tokens)):
+            tokens = [_stem_token(t) for t in _tokenize(tag_low) if len(t) > 2]
+            if tag_low in cv_and_answers_lower or (tokens and all(t in cand_all_stems for t in tokens)):
                 if tag not in shared_themes:
                     shared_themes.append(tag)
+
+        # Sector & domain-intent alignment (prevents generic CRUD stack from drowning domain fit)
+        sector_tokens = {
+            _stem_token(t)
+            for t in _tokenize(startup.sector)
+            if len(t) > 2 and t not in {"and", "the", "for", "with", "infrastructure", "tools", "platform", "software", "saas"}
+        }
+        sector_token_hits = sector_tokens & cand_all_stems
+        sector_matched = bool(sector_overlap_clusters or sector_token_hits)
+        if sector_matched and not shared_themes:
+            shared_themes.append(startup.sector)
 
         # Open-source builder signal (strictly from CV/shipped text, not generic interest text)
         if any("open source" in t.lower() or "open-source" in t.lower() for t in startup.domain_tags + startup.tech_stack):
@@ -269,12 +339,27 @@ class HybridStartupMatcher:
         # Stage affinity
         stage_bonus = 0.08 if startup.stage in {"Seed", "Series A"} and "early" in cv_and_answers_lower else 0.0
 
-        raw_affinity = (
-            min(0.55, len(shared_skills) * 0.11)
-            + min(0.25, len(shared_themes) * 0.09)
-            + (0.12 if city_match else 0.0)
-            + (0.08 if remote_match else 0.0)
-            + stage_bonus
+        vertical_clusters = {"fintech", "observability", "voice_ai", "ai_evals", "security", "healthtech"}
+        sector_bonus = 0.0
+        for cl in sector_overlap_clusters:
+            if cl in vertical_clusters:
+                sector_bonus += 0.14 if cl in interest_sector_clusters else 0.08
+                if cl in evidenced_sector_clusters:
+                    sector_bonus += 0.10
+            else:
+                sector_bonus += 0.07
+        sector_bonus = min(0.36, sector_bonus)
+        if not sector_matched and cand_interest_clusters - {"devtools"} and "open source" not in (cand_all_stems | evidenced_stems):
+            sector_bonus -= 0.05
+
+        raw_affinity = max(
+            0.0,
+            min(0.36, weighted_skill_sum)
+            + min(0.20, len(shared_themes) * 0.07)
+            + sector_bonus
+            + (0.11 if city_match else 0.0)
+            + (0.07 if remote_match else 0.0)
+            + stage_bonus,
         )
 
         # Build Mapped-style concise Connection Pills (max 4)

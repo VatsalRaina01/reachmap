@@ -229,7 +229,7 @@ def test_dataset_auditable_sources_field_sources_and_nuplay() -> None:
     from app.matcher import HybridStartupMatcher
 
     matcher = HybridStartupMatcher()
-    assert len(matcher.startups) == 50
+    assert len(matcher.startups) == 70
     for s in matcher.startups:
         assert len(s.source_urls) >= 1, f"{s.company} missing clickable source_urls"
         assert s.last_verified or s.last_checked
@@ -244,6 +244,7 @@ def test_dataset_auditable_sources_field_sources_and_nuplay() -> None:
         "raga-ai", "signoz", "appsmith", "smallest-ai", "limechat",
         "sprinto", "gushwork", "nurix-ai", "scapia", "postman", "devrev",
         "chatwoot", "keploy", "frappe", "plane", "zerodha", "cashfree",
+        "zoho", "paytm", "delhivery", "zomato", "quick-heal", "skyroot",
     ):
         rec = matcher.by_id[top_id]
         assert rec.field_sources, f"{top_id} missing per-field citations"
@@ -254,10 +255,10 @@ def test_dataset_auditable_sources_field_sources_and_nuplay() -> None:
     audit_path = ROOT_DIR / "data" / "source_content_audit.json"
     assert audit_path.exists()
     audit_data = json.loads(audit_path.read_text(encoding="utf-8"))
-    assert audit_data["total_startups"] == 50
-    assert audit_data["records_with_field_sources"] >= 49
-    assert audit_data["founder_html_tokens_screened_count"] >= 48
-    assert audit_data["all_four_fields_html_tokens_screened_count"] >= 43
+    assert audit_data["total_startups"] == 70
+    assert audit_data["records_with_field_sources"] >= 69
+    assert audit_data["founder_html_tokens_screened_count"] >= 68
+    assert audit_data["all_four_fields_html_tokens_screened_count"] >= 64
     assert audit_data.get("human_reviewed_count") == 0
     # Verify "India" alone never validates stage_and_location (NuPlay AI stays non-screened while SigNoz & Convin pass)
     audit_by_id = {r["id"]: r for r in audit_data["records"]}
@@ -480,7 +481,7 @@ def test_multi_cv_layouts_project_picker_and_uncited_hook_guard() -> None:
         created_at="2026-12-06T00:00:00Z",
     )
     ranked1 = matcher.rank(prof1)
-    assert len(ranked1) == 50
+    assert len(ranked1) == 70
 
     # Test noisy CV without city where an Experience title shares tokens vs a Projects entry
     noisy_cv = (
@@ -580,11 +581,13 @@ def test_end_to_end_api_flow_and_simulated_followup_copy(tmp_path: Path) -> None
     client = _make_client(tmp_path, public_demo_mode=True, embedding_mode="auto")
 
     health = client.get("/api/health").json()
-    assert health["startups_count"] == 50
+    assert health["startups_count"] == 70
     assert health["public_demo_mode"] is True
     assert health["smtp_self_enabled"] is False
-    assert health["data_scope"]["total_startups"] == 50
-    assert health["data_scope"]["oss_indexed_count"] >= 17
+    assert health["data_scope"]["total_startups"] == 70
+    assert health["data_scope"]["oss_indexed_count"] >= 24
+    assert health["data_scope"]["bengaluru_share_pct"] < 60.0
+    assert len(health["data_scope"]["city_counts"]) >= 8
     assert health["data_scope"]["human_reviewed_count"] == 0
 
     samples = client.get("/api/sample-profiles").json()
@@ -598,7 +601,7 @@ def test_end_to_end_api_flow_and_simulated_followup_copy(tmp_path: Path) -> None
     ).json()["id"]
 
     matches = client.post("/api/matches", json={"profile_id": pid}).json()
-    assert len(matches) == 50
+    assert len(matches) == 70
     assert "pool-relative" in matches[0]["score_note"].lower()
 
     drafts = client.post(
@@ -1379,7 +1382,7 @@ def test_check_hosted_health_asserts_embedding_mode_and_blind_eval_kappa(monkeyp
         "status": "ok",
         "public_demo_mode": True,
         "smtp_self_enabled": False,
-        "startups_count": 50,
+        "startups_count": 70,
         "deployed_commit": "abc1234",
         "embedding_mode": "tfidf-cosine",
     }
@@ -1430,7 +1433,101 @@ def test_export_blind_eval_packet_contains_unfilled_held_out_pairs(tmp_path) -> 
     assert payload["human_rated_count"] == 0
     assert payload["status"] == "awaiting_independent_human_raters"
     assert payload["cv_count"] == 6
-    assert payload["dataset_startup_count"] == 50
+    assert payload["dataset_startup_count"] == 70
     assert len(payload["ratings"]) >= 30
     assert all(r["rater_a"] is None and r["rater_b"] is None for r in payload["ratings"])
     assert "awaiting_independent_human_raters" in md_path.read_text(encoding="utf-8")
+
+
+def test_role_alias_isolation_devrev_oss_and_fintech_intent_ranking(monkeypatch, tmp_path: Path) -> None:
+    import app.email_finder as email_finder_mod
+    from app.cv_parser import parse_profile_facts
+    from app.matcher import HybridStartupMatcher
+    from app.schemas import UserProfile
+
+    # 1. Generic role aliases (developers@, security@) must never promote founder patterns or actionable_email
+    with email_finder_mod._LIVE_DISCOVERY_LOCK:
+        email_finder_mod._LIVE_DISCOVERY_CACHE.clear()
+
+    class _FakeResp:
+        def __init__(self, status_code: int, payload=None, text: str = "") -> None:
+            self.status_code = status_code
+            self._payload = payload
+            self.text = text
+            self.extensions = {}
+
+        def json(self):
+            return self._payload
+
+    class _FakeClient:
+        def __init__(self, *args, **kwargs) -> None:
+            pass
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *args) -> None:
+            pass
+
+        def get(self, url: str):
+            if "pypi.org/pypi/cashfree-pg/json" in url:
+                return _FakeResp(200, {"info": {"author": "Cashfree Payments", "author_email": "developers@cashfree.com"}})
+            if "zomato.com/.well-known/security.txt" in url:
+                return _FakeResp(200, text="Contact: mailto:security@zomato.com\n")
+            if "api.github.com/repos/devrev/enterprise-bench/commits" in url:
+                return _FakeResp(
+                    200,
+                    [
+                        {
+                            "html_url": "https://github.com/devrev/enterprise-bench/commit/abc1",
+                            "author": {"login": "jhon"},
+                            "commit": {"author": {"name": "Jhon Mark Acopiado", "email": "jhon.acopiado@devrev.ai"}},
+                        }
+                    ],
+                )
+            return _FakeResp(404, {})
+
+    monkeypatch.setattr(email_finder_mod, "_assert_public_routable_host", lambda host: {"93.184.216.34"})
+    monkeypatch.setattr(email_finder_mod, "lookup_domain_dns", lambda dom: {
+        "mx_valid": True,
+        "mx_hosts": ["aspmx.l.google.com"],
+        "inferred_provider": "Google Workspace",
+        "has_spf": True,
+        "has_dmarc": True,
+        "catch_all_risk": "High",
+        "error_note": "",
+    })
+    monkeypatch.setattr(email_finder_mod, "lookup_public_mailto", lambda dom: [])
+    monkeypatch.setattr(email_finder_mod.httpx, "Client", _FakeClient)
+
+    cashfree_res = email_finder_mod.verify_email_pattern("Akash Sinha", "cashfree.com", run_live_dns=True)
+    assert cashfree_res.discovery_status == "public_role_alias"
+    assert cashfree_res.actionable_email == ""
+    assert cashfree_res.live_discoveries[0].evidence_tier == "Public Role / Company Alias"
+    assert cashfree_res.live_discoveries[0].candidate_pattern == "developers@cashfree.com"
+
+    zomato_res = email_finder_mod.verify_email_pattern("Deepinder Goyal", "zomato.com", run_live_dns=True)
+    assert zomato_res.discovery_status == "public_role_alias"
+    assert zomato_res.actionable_email == ""
+    assert any(d.disclosed_email == "security@zomato.com" for d in zomato_res.live_discoveries)
+
+    devrev_res = email_finder_mod.verify_email_pattern("Dheeraj Pandey", "devrev.ai", run_live_dns=True)
+    assert devrev_res.discovery_status == "inferred_from_team_oss"
+    assert devrev_res.actionable_email == "dheeraj.pandey@devrev.ai"
+    assert devrev_res.actionable_kind == "pattern_guess"
+
+    # 2. Sample 2 FinTech + Infra profile places FinTech startups in Top 5 alongside observability
+    samples = json.loads((ROOT_DIR / "data" / "sample_profiles.json").read_text(encoding="utf-8"))
+    s2 = samples[1]
+    matcher = HybridStartupMatcher(auto_download_embeddings=False)
+    prof2 = UserProfile(
+        id="p_s2",
+        cv_text=s2["cv_text"],
+        shipped_answer=s2["shipped_answer"],
+        interests_answer=s2["interests_answer"],
+        extracted=parse_profile_facts(s2["cv_text"], s2["shipped_answer"], s2["interests_answer"]),
+        created_at="2026-12-07T00:00:00Z",
+    )
+    top5_ids = {m.startup.id for m in matcher.rank(prof2)[:5]}
+    fintech_ids = {"setu", "cashfree", "razorpay", "paytm", "pine-labs", "mobikwik", "bharatpe"}
+    assert len(top5_ids & fintech_ids) >= 2, f"Expected >=2 FinTech startups in Top 5, got {top5_ids}"

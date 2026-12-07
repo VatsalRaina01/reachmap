@@ -246,7 +246,7 @@ def main() -> None:
         "",
         "## Paired Failure & Contrast Analysis (Observed Per-Fixture Behavior)",
         "",
-        "Each fixture below prints live measured ranker behavior on the 50-startup pool rather than tuning heuristics away from failure cases:",
+        f"Each fixture below prints live measured ranker behavior on the {len(hybrid_minilm.startups)}-startup pool rather than tuning heuristics away from failure cases:",
         "",
     ])
 
@@ -262,10 +262,10 @@ def main() -> None:
 
     lines.extend([
         "",
-        "### Root Causes Observed in Multi-Variant Contrasts",
-        "1. **Generic Full-Stack Stack Density Dilutes FinTech Intent (`Profile #2`, Mixed Full-Stack + FinTech):** When a candidate combines high-frequency general stack tokens (`Python`, `TypeScript`, `React.js`, `PostgreSQL`, `Docker`, `REST APIs`, `Open Source`) with one FinTech keyword, dense MiniLM embeddings and BM25/TF-IDF both elevate open-source developer tools (`Appsmith`, `ToolJet`, `Frappe`, `Keploy`) above dedicated FinTech companies (`Setu`, `Razorpay`, `Zerodha`, `Cashfree`). TF-IDF still surfaces `Last9` alongside `SigNoz` when exact telemetry tokens (`OpenTelemetry`, `ClickHouse`, `Go`) match cleanly.",
-        "2. **Dense Concept Matching Helps Paraphrased Cybersecurity & Conversational Voice Fit (`Profiles #3 & #4`):** `all-MiniLM-L6-v2` elevates `Druva` (`semantic=0.616`) to `#1` for Cloud Security/Compliance (`Profile #4`) over pure token matching, and places voice-synthesis/conversational specialists (`Murf AI`, `Uniphore`) inside Top-5 ahead of general WebRTC SDKs (`100ms`, where TF-IDF token frequency alone lifts `100ms`).",
-        "3. **BM25-Only Underperforms Both Hybrid Variants:** Dropping semantic similarity and structured location/role affinity causes pure lexical BM25 to drop sharply whenever phrasing varies (`P@5` drops most visibly on semantic AI evaluation and OSS builder terminology).",
+        "### Engineering Takeaways & Remaining Boundaries",
+        "1. **IDF Skill Weighting + Domain-Intent Clusters Mitigated FinTech Dilution (`Profile #2`):** Weighting rare vertical signals (`FinTech`, `UPI`, `Payments`, `OpenTelemetry`, `ClickHouse`) above ubiquitous full-stack tools (`React.js`, `PostgreSQL`, `Docker`) moved FinTech API/payment teams (`Setu`, `Cashfree Payments`, `Razorpay`) up beside observability (`SigNoz`, `Last9`), though mixed-interest CVs still occasionally surface strong OSS/SaaS overlap in slots #4–#5.",
+        "2. **Hybrid MiniLM vs. TF-IDF Remains Close on Small Targeted Fixtures (`n=5`):** On clean lexical profiles (`Profile #2` telemetry/payments or `Profile #4` Go/OpenTelemetry), TF-IDF matches or tracks dense MiniLM closely; MiniLM adds edge on paraphrased/concept queries (`Profile #5` React/GraphQL/API tools and `Druva` cloud security). Neither constitutes blind human proof without independent ratings (`BLIND_EVAL_PACKET.md`).",
+        "3. **BM25-Only Underperforms Both Hybrid Variants:** Dropping semantic similarity and structured location/sector affinity consistently hurts lexical-only `BM25` whenever candidate phrasing differs from catalog wording.",
     ])
 
     REPORT_PATH.write_text("\n".join(lines) + "\n", encoding="utf-8")

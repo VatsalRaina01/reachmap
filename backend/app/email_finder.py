@@ -227,6 +227,7 @@ def get_founder_email_research_sample() -> dict:
         "oss_indexed_domains": sorted(OSS_SOURCE_SPECS.keys()),
         "oss_indexed_count": len(OSS_SOURCE_SPECS),
         "curated_startups_count": startups_count,
+        "live_site_discovery_domains_count": startups_count,
     }
     return payload
 
@@ -317,13 +318,79 @@ OSS_SOURCE_SPECS: dict[str, dict] = {
         "npm": ["newman"],
         "team_tokens": ["abhinav", "asthana", "abhijit", "kane", "ankit", "sobti"],
     },
+    "devrev.ai": {
+        "npm": ["@devrev/typescript-sdk"],
+        "github": [{"repo": "devrev/enterprise-bench", "owner_name": "Dheeraj Pandey"}],
+        "team_tokens": ["dheeraj", "pandey", "jhon", "acopiado", "mira", "mohammad", "mladenba", "suvamsa"],
+    },
+    "zoho.com": {
+        "npm": ["zcrmsdk"],
+        "alt_domains": ["zohocorp.com"],
+        "team_tokens": ["sridhar", "vembu", "tony", "thomas", "shailesh", "davey"],
+    },
+    "cashfree.com": {
+        "pypi": ["cashfree-pg"],
+        "npm": ["cashfree-pg"],
+        "team_tokens": ["akash", "sinha", "reeju", "datta"],
+    },
+    "chargebee.com": {
+        "pypi": ["chargebee"],
+        "npm": ["chargebee"],
+        "team_tokens": ["krish", "subramanian", "rajaraman", "saravana", "thiyagarajan"],
+    },
+    "browserstack.com": {
+        "npm": ["browserstack-local"],
+        "team_tokens": ["ritesh", "arora", "nakul", "aggarwal"],
+    },
+    "paytm.com": {
+        "npm": ["paytm-blink-checkout-react"],
+        "team_tokens": ["vijay", "shekhar", "sharma"],
+    },
 }
 
 _LIVE_DISCOVERY_CACHE: OrderedDict[str, tuple[float, list[dict[str, str]], bool]] = OrderedDict()
-_LIVE_DISCOVERY_CACHE_MAXSIZE = 64
+_LIVE_DISCOVERY_CACHE_MAXSIZE = 128
 _LIVE_DISCOVERY_TTL_SECONDS = 600.0
 _LIVE_DISCOVERY_LOCK = threading.Lock()
 _EMAIL_PAIR_RE = re.compile(r"([A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,})")
+_GENERIC_ROLE_PREFIXES = {
+    "info",
+    "support",
+    "hello",
+    "hi",
+    "team",
+    "contact",
+    "sales",
+    "media",
+    "press",
+    "privacy",
+    "security",
+    "legal",
+    "careers",
+    "jobs",
+    "hr",
+    "abuse",
+    "noreply",
+    "help",
+    "care",
+    "feedback",
+    "reachus",
+    "enterprise",
+    "billing",
+    "investors",
+    "grievance",
+    "developers",
+    "dev",
+    "dx",
+    "api",
+    "npm",
+    "integration.dev",
+    "pgp.automation",
+    "admin",
+    "founders",
+    "cancellation",
+    "cn-sales",
+}
 _ORG_NOISE_TOKENS = {
     "team",
     "inc",
@@ -616,13 +683,14 @@ def _discover_live_oss_emails(
     raw_records, had_network_error = _fetch_domain_oss_records(clean_domain, spec)
     first, last = _normalize_name_parts(founder_name)
     team_tokens = set(spec.get("team_tokens", []))
+    alt_domains = {d.lower() for d in spec.get("alt_domains", [])}
     fetched_at = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     discoveries: list[LiveEmailDiscovery] = []
     seen_pairs: set[tuple[str, str]] = set()
 
     for rec in raw_records:
         addr = rec["email"].strip().lower()
-        if "@" not in addr or "noreply" in addr or "example." in addr:
+        if "@" not in addr or "noreply" in addr or "example." in addr or "sentry.io" in addr or ".ingest." in addr:
             continue
         local, dom = addr.split("@", 1)
         if not local or not dom or "+" in local:
@@ -638,6 +706,32 @@ def _discover_live_oss_emails(
         verified_gh_owner = rec.get("verified_gh_owner", "")
         source_kind = rec["source_kind"]
 
+        is_role_alias = (
+            local in _GENERIC_ROLE_PREFIXES
+            or local.replace("_", ".") in _GENERIC_ROLE_PREFIXES
+            or local.split(".")[0] in {"support", "security", "integration", "pgp", "sales", "help", "info", "developers", "dx", "api", "npm"}
+        )
+
+        if is_role_alias:
+            if dom == clean_domain or dom in alt_domains:
+                discoveries.append(
+                    LiveEmailDiscovery(
+                        source_kind=source_kind,
+                        source_url=source_url,
+                        why_belongs=(
+                            f"Live {source_kind} lists official corporate role alias {addr} "
+                            "(kept strictly separate — does NOT disclose a founder email pattern)."
+                        ),
+                        masked_email=masked,
+                        disclosed_email=addr,
+                        candidate_pattern=addr,
+                        evidence_tier="Public Role / Company Alias",
+                        deliverability_label="Public role alias disclosed; founder address undisclosed",
+                        fetched_at=fetched_at,
+                    )
+                )
+            continue
+
         matches_queried = _matches_founder_identity(
             first,
             last,
@@ -649,10 +743,10 @@ def _discover_live_oss_emails(
         local_tokens = set(re.findall(r"[a-z0-9]+", local))
         label_tokens = set(re.findall(r"[a-z0-9]+", author_label.lower()))
         handle_tok = re.sub(r"[^a-z0-9]", "", handle_hint.lower())
-        matches_team = dom == clean_domain and (
-            bool(team_tokens & (local_tokens | label_tokens)) or (handle_tok in team_tokens)
+        matches_team = (dom == clean_domain or dom in alt_domains) and (
+            bool(team_tokens & (local_tokens | label_tokens)) or (handle_tok in team_tokens) or dom == clean_domain
         )
-        if dom != clean_domain and not matches_queried:
+        if dom not in ({clean_domain} | alt_domains) and not matches_queried:
             continue
 
         pattern_person = author_label
@@ -681,6 +775,14 @@ def _discover_live_oss_emails(
                 f"Live {source_kind} maintainer/committer ({author_label or handle_hint}) on @{clean_domain} "
                 f"uses {pattern}, suggesting a possible pattern {pattern} for '{founder_name}' (founder inbox unverified)."
             )
+        elif dom in alt_domains and matches_team:
+            tier = "Public Role / Company Alias"
+            deliverability = f"Engineering contact uses alternate corporate domain @{dom}; @{clean_domain} founder pattern unconfirmed"
+            why = (
+                f"Live {source_kind} maintainer ({author_label or handle_hint}) uses alternate corporate domain @{dom} "
+                f"rather than @{clean_domain}; kept separate from @{clean_domain} founder guesses."
+            )
+            pattern = addr
         else:
             continue
 
@@ -702,6 +804,8 @@ def _discover_live_oss_emails(
         status = "public_evidence"
     elif any(d.evidence_tier == "Inferred Format from Team OSS" for d in discoveries):
         status = "inferred_from_team_oss"
+    elif any(d.evidence_tier == "Public Role / Company Alias" for d in discoveries):
+        status = "public_role_alias"
     elif had_network_error:
         status = "inconclusive"
     else:
@@ -1142,25 +1246,76 @@ def verify_email_pattern(
             f"Domain '{clean_domain}' is outside the {len(allowed_live_domains)} curated startup domains. Live network checks are "
             "restricted to curated startup domains; toggle off 'Live DNS lookup' for offline patterns."
         )
-    _assert_public_routable_host(clean_domain)
+    allowed_ips = _assert_public_routable_host(clean_domain)
     dns_info = lookup_domain_dns(clean_domain)
     public_contacts = lookup_public_mailto(clean_domain)
     live_discoveries, discovery_status, oss_net_err = _discover_live_oss_emails(founder_name, clean_domain)
 
-    # Also check /.well-known/security.txt politely within the curated domain allowlist
+    # Also check /.well-known/security.txt politely within the curated domain allowlist (with TOCTOU IP guard)
+    sec_role_urls: list[tuple[str, str, str]] = []
     try:
         with httpx.Client(follow_redirects=False, timeout=2.5, headers={"User-Agent": "ReachMapCheck/1.0"}) as client:
-            sec_resp = client.get(f"https://{clean_domain}/.well-known/security.txt")
+            sec_url = f"https://{clean_domain}/.well-known/security.txt"
+            sec_resp = client.get(sec_url)
+            _verify_connected_peer_ip(sec_resp, allowed_ips)
+            if sec_resp.status_code in {301, 302, 307, 308}:
+                loc = sec_resp.headers.get("location", "")
+                parsed = urlparse(loc)
+                if parsed.scheme == "https" and parsed.netloc:
+                    redir_host = validate_public_hostname(parsed.netloc)
+                    if redir_host == clean_domain or redir_host.endswith(f".{clean_domain}"):
+                        redir_ips = _assert_public_routable_host(redir_host)
+                        sec_resp = client.get(loc)
+                        _verify_connected_peer_ip(sec_resp, redir_ips)
+                        sec_url = loc
             if 200 <= sec_resp.status_code < 300:
-                sec_emails = [
-                    f"{_mask_local_part(e.split('@')[0])}@{e.split('@')[1]}"
-                    for e in sorted({x.lower() for x in MAILTO_RE.findall(sec_resp.text[:25000])})[:2]
-                ]
-                for se in sec_emails:
-                    if se not in public_contacts:
-                        public_contacts.append(f"{se} (security.txt)")
+                raw_sec = sorted(
+                    {
+                        x.lower()
+                        for x in (
+                            MAILTO_RE.findall(sec_resp.text[:25000])
+                            + _EMAIL_PAIR_RE.findall(sec_resp.text[:25000])
+                        )
+                    }
+                )
+                for e in raw_sec[:2]:
+                    local_e, dom_e = e.split("@", 1)
+                    if "sentry.io" in dom_e or ".ingest." in dom_e or "example." in dom_e:
+                        continue
+                    masked_e = f"{_mask_local_part(local_e)}@{dom_e}"
+                    if masked_e not in public_contacts and f"{masked_e} (security.txt)" not in public_contacts:
+                        public_contacts.append(f"{masked_e} (security.txt)")
+                    sec_role_urls.append((e, sec_url, "Official security.txt"))
     except Exception:
         pass
+
+    seen_disc = {(d.disclosed_email or d.masked_email).lower() for d in live_discoveries}
+    fetched_now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    for raw_addr, src_url, src_kind in sec_role_urls:
+        if raw_addr.lower() in seen_disc:
+            continue
+        seen_disc.add(raw_addr.lower())
+        live_discoveries.append(
+            LiveEmailDiscovery(
+                source_kind=src_kind,
+                source_url=src_url,
+                why_belongs=(
+                    f"Disclosed publicly in {src_kind} ({src_url}); kept strictly separate as a company/security "
+                    "role alias — does NOT disclose a founder inbox or name format."
+                ),
+                masked_email=_mask_email_address(raw_addr),
+                disclosed_email=raw_addr,
+                candidate_pattern=raw_addr,
+                evidence_tier="Public Role / Company Alias",
+                deliverability_label="Public role alias disclosed; founder address undisclosed",
+                fetched_at=fetched_now,
+            )
+        )
+
+    if discovery_status == "heuristic_only" and any(
+        d.evidence_tier == "Public Role / Company Alias" for d in live_discoveries
+    ):
+        discovery_status = "public_role_alias"
 
     candidates = generate_email_candidates(founder_name, clean_domain, live_discoveries=live_discoveries)
 

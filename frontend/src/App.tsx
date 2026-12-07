@@ -376,7 +376,7 @@ export default function App() {
           {tab === "onboarding" && (
             <OnboardingView
               samples={samples}
-              startupsCount={health?.startups_count || 50}
+              startupsCount={health?.startups_count || 70}
               dataScope={health?.data_scope}
               currentProfile={profile}
               publicDemoMode={Boolean(health?.public_demo_mode)}

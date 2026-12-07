@@ -267,8 +267,11 @@ export interface DataScopeStats {
   founder_role_colocated: number;
   records_url_only: number;
   human_reviewed_count: number;
+  city_counts?: Record<string, number>;
+  bengaluru_share_pct?: number;
   oss_indexed_count: number;
   oss_indexed_domains: string[];
+  live_site_discovery_domains_count?: number;
   pattern_dns_only_count: number;
 }
 
@@ -290,6 +293,7 @@ export interface EmailResearchSample {
     oss_indexed_domains: string[];
     oss_indexed_count: number;
     curated_startups_count: number;
+    live_site_discovery_domains_count?: number;
   };
   records: EmailResearchRecord[];
 }

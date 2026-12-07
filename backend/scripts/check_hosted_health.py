@@ -46,8 +46,8 @@ def check_health(
     assert payload.get("public_demo_mode") is True, f"public_demo_mode must be True: {payload}"
     assert payload.get("smtp_self_enabled") is False, f"smtp_self_enabled must be False: {payload}"
     startups_count = payload.get("startups_count")
-    assert isinstance(startups_count, int) and startups_count >= 50, (
-        f"Expected >= 50 startups: {payload}"
+    assert isinstance(startups_count, int) and startups_count >= 70, (
+        f"Expected >= 70 startups: {payload}"
     )
     if expect_commit:
         actual = str(payload.get("deployed_commit", ""))

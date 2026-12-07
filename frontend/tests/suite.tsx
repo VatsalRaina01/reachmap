@@ -257,7 +257,7 @@ export async function runSuiteTests(
     const html = renderToStaticMarkup(
       React.createElement(OnboardingView, {
         samples: [],
-        startupsCount: 50,
+        startupsCount: 70,
         currentProfile: sampleProfile,
         publicDemoMode: true,
         profileTtlHours: 24,
@@ -379,12 +379,17 @@ export async function runSuiteTests(
   test("EmailLabView exposes safe SMTP canary option, 4-bucket coverage map, and direct cost summary", () => {
     const html = renderToStaticMarkup(React.createElement(EmailLabView));
     assert.match(html, /OSS Authorship &amp; Non-Sending SMTP Canary Lab/);
-    assert.match(html, /Discovery &amp; Verification Coverage/);
+    assert.match(html, /Discovery &amp; Verification Coverage \(70 Curated Indian Startups\)/);
+    assert.match(html, /1\. Publicly Found \(24\/70 OSS \+ Site\)/);
     assert.match(html, /Direct Summary: Cost per 1,000 Founders/);
     assert.match(html, /Pattern-Based Guess/);
-    assert.match(html, /Unsupported \(/);
+    assert.match(html, /3\. Non-OSS Curated \(46\/70 Site \+ DNS Only\)/);
+    assert.match(html, /even offline SMTP 250 never proves delivery/);
     assert.match(html, /Safe SMTP canary probe/);
     assert.match(html, /truefoundry\.com/);
+    assert.match(html, /devrev\.ai/);
+    assert.match(html, /cashfree\.com/);
+    assert.match(html, /zoho\.com/);
     assert.match(html, /keploy\.io/);
     assert.match(html, /raga\.ai/);
     assert.ok(!/Mailbox Verified/i.test(html), "Must not overstate RCPT acceptance as Mailbox Verified");

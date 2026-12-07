@@ -227,6 +227,10 @@ def create_app(settings: Optional[Settings] = None) -> FastAPI:
             except Exception:
                 human_reviewed = 0
         oss_domains = sorted(d for d in OSS_SOURCE_SPECS if d in blocked_domains)
+        city_counts: dict[str, int] = {}
+        for s in matcher.startups:
+            city_counts[s.hq_city] = city_counts.get(s.hq_city, 0) + 1
+        blr_count = city_counts.get("Bengaluru", 0)
         return {
             "total_startups": total,
             "records_with_field_sources": len(with_sources),
@@ -234,8 +238,11 @@ def create_app(settings: Optional[Settings] = None) -> FastAPI:
             "founder_role_colocated": founder_coloc,
             "records_url_only": total - len(with_sources),
             "human_reviewed_count": human_reviewed,
+            "city_counts": dict(sorted(city_counts.items(), key=lambda kv: (-kv[1], kv[0]))),
+            "bengaluru_share_pct": round((100.0 * blr_count / total), 1) if total else 0.0,
             "oss_indexed_count": len(oss_domains),
             "oss_indexed_domains": oss_domains,
+            "live_site_discovery_domains_count": total,
             "pattern_dns_only_count": total - len(oss_domains),
         }
 
