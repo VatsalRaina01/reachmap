@@ -1,66 +1,92 @@
 # ReachMap — Curated Founder Outreach Studio for Indian Startups
 
-**Start Here — Deliverables & Links:**
-- **Public GitHub Repo:** https://github.com/VatsalRaina01/reachmap
-- **Methodology Google Doc:** https://docs.google.com/document/d/16CQyPbWs2XP8qSUDf-9r2GiBOMNxKmQT0omsM9LgpRU/edit *(all 9 required headings formatted; link sharing enabled by owner)*
-- **Live Hosted Demo URL:** https://vatsal-reachmap.13-205-173-135.sslip.io *(AWS EC2 `ap-south-1` Elastic IP Docker + Caddy Let's Encrypt HTTPS; verified via `/api/health` including `deployed_commit`, `public_demo_mode: true`, `smtp_self_enabled: false`, `embedding_mode: "all-MiniLM-L6-v2"`, `startups_count: 70` across `9` cities)*
-- **Fastest 60-second Local Walkthrough:** Run `uvicorn backend.app.main:app --port 7860` inside `reachmap/`, open `http://localhost:7860`, upload a PDF or click **Quick try** on Sample 1 (`Aarav Mehta` synthetic profile — `Full-Stack & AI Systems Grad`), inspect **People -> Dossier / Drawer -> Citations** (`Unverified bio note · omitted from ranking & drafts` pills on Experience/Education and explicit `Curated 70-startup dataset` + `Automated HTML screening` notices), visit **`Email Lab`** to review the **4-bucket Discovery & Verification Coverage**, **Direct Summary: Cost per 1,000 Founders**, live DNS + `/.well-known/security.txt` + homepage `mailto:` checks across all `70` curated startups, and **real-time HTTPS PyPI/npm/GitHub OSS discovery** across **24 curated OSS domains** (alongside the **10-startup non-sending RCPT canary benchmark**), generate deterministic template outreach via **`Start Template Drafts`** / **`Messages`** (`Template mode · grounded-nlg`, `ollama_reachable: false` on hosted demo), log a **`Simulated Outbox`** send in **`Tracker`**, and test **`Delete My Data`**.
+ReachMap is an open-source, zero-API-key candidate-to-founder matching and cold-emailing prototype built for reaching out to a **curated dataset of 70 Indian startups across 9 cities**.
 
-ReachMap is an open-source, zero-API-key cold-emailing and founder-matching prototype inspired by [mpped.com](https://mpped.com) and Proofr's UI craft for candidates reaching out to a **curated dataset of 70 Indian startups across 9 cities**.
+- **Live Hosted Demo:** https://vatsal-reachmap.13-205-173-135.sslip.io *(AWS EC2 `ap-south-1`, Docker + Caddy HTTPS; `/api/health` exposes live `deployed_commit`, `embedding_mode`, and `startups_count: 70`)*
+- **GitHub Repository:** https://github.com/VatsalRaina01/reachmap
+- **Methodology Google Doc:** https://docs.google.com/document/d/16CQyPbWs2XP8qSUDf-9r2GiBOMNxKmQT0omsM9LgpRU/edit *(public view link; 9 structured sections synced with the repo)*
 
-- **Zero API keys required:** Built on open-source local tooling (`pdfplumber`, `all-MiniLM-L6-v2` with true IDF-weighted TF-IDF cosine fallback, `rank-bm25`, `dnspython`, deterministic `grounded-nlg` template synthesis, optional local `Ollama`, and narrow skill + unit-bound numeric grounding checks).
-- **Hardened demo security & session boundaries (no login required):**
-  - Unique per-browser `X-ReachMap-Session` token (`localStorage` -> `sessionStorage` -> unique per-tab memory fallback, never a shared fallback ID). **Session tokens isolate visitor browser workspaces and are NOT user authentication.**
-  - Lightweight in-memory per-IP + per-session rate limiting (`429`) ignoring untrusted `X-Forwarded-For` unless `TRUST_PROXY_HEADERS=1`, plus peer-IP TOCTOU socket verification and strict curated-domain restriction (`SSRF` protection) for live DNS/HTTP checks.
-  - Indexed SQLite `profiles(created_at, session_id)` enforcing continuous `24h` TTL expiry on reads/writes + explicit session-wide `DELETE /api/session` (alongside `DELETE /api/profile/{id}`), pre-multipart `Content-Length` + streaming 64 KB `413` PDF limits, and server SMTP locked behind both `REACHMAP_PUBLIC_DEMO_MODE=0` and opt-in `ALLOW_LOCAL_SMTP_SELF=1` + `TEST_RECIPIENT_ALLOWLIST` + domain/subdomain blocks.
-- **Explicit honesty boundaries:**
-  - Heuristic CV parser (`"Suggested Facts (Confirm or Edit)"`) never assumes a default city when omitted and separates demonstrated CV/project skills (`cv_text + shipped_answer`) from stated future interests (`interests_answer`); unverified founder `education`, `past_companies`, `bio`, and `interests` are omitted from both draft prose and matcher ranking vectors until source-audited.
-  - Pool-relative prototype rank index (`56–97`) is not calibrated hiring probability; default drafts use **deterministic templates (`grounded-nlg`)**, not a live LLM call; pattern orderings omit unsupported probabilities; follow-ups on Simulated Outbox entries generate `[Simulated Follow-Up Template]` previews rather than claiming real delivery; and `human_reviewed_count = 0` is surfaced explicitly alongside automated HTML co-occurrence counts.
+---
+
+## 60-Second Walkthrough (`Quick try -> rank -> inspect evidence -> draft -> track`)
+
+Run locally with `uvicorn backend.app.main:app --port 7860` inside `reachmap/` (or open the live hosted demo):
+
+1. **Quick try:** Upload a PDF resume or load synthetic **Sample 1** (`Aarav Mehta`).
+2. **Rank:** View ranked startup founders in **People** (`Pool Index 56–97`, combining `all-MiniLM-L6-v2` + `BM25` + stack/city affinity).
+3. **Inspect evidence:** Check **Dossier / Drawer -> Citations** (`4/4` automated HTML screening vs. unverified bio notices) and open **Email Lab** (`24` live OSS domains + `70` curated DNS/`security.txt` checks).
+4. **Draft:** Generate deterministic outreach copy via **Start Template Drafts** / **Messages** (`Template mode · grounded-nlg`, `ollama_reachable: false` on hosted EC2).
+5. **Track:** Log a simulated send in **Tracker** (`Simulated Outbox`) and clear workspace data with **Delete My Data**.
+
+---
+
+## What Is Built Today (Scope, Discovery & Safety Boundaries)
+
+- **Curated 70-startup dataset across 9 cities (`data/indian_startups.json`):** Bengaluru (`37`, `52.9%` — down from `74.0%`), Gurugram (`7`), Mumbai (`6`), Pune (`5`), Hyderabad (`4`), Noida (`4`), New Delhi (`3`), Chennai (`3`), and Thrissur (`1`).
+- **Two-stage live email discovery (`backend/app/email_finder.py`):**
+  - **24 OSS-indexed curated domains:** Live HTTPS queries against **PyPI JSON**, **npm registry maintainers**, and **GitHub commit author headers** (filtering `noreply` and Sentry `.ingest.` strings, bounded `128`-domain LRU+TTL cache).
+  - **All 70 curated startups:** Live `dnspython` `MX`/`SPF`/`DMARC` plus peer-IP TOCTOU-checked `/.well-known/security.txt` and homepage `mailto:` lookups. Non-OSS curated startups (`46/70`) run site + DNS checks only; arbitrary external domains stay **`Pattern & DNS Only`**.
+  - **Strict label isolation:** Separates **`Publicly Found Corporate`** (`public_disclosed`), **`Publicly Found Personal`** (`public_disclosed_personal`), **`Public Role / Company Alias`** (`public_role_alias`, e.g., `developers@cashfree.com` — never promoted to founder guesses), and **`Pattern-Based Guess`** (`pattern_guess`, founder address undisclosed).
+- **Honesty & security boundaries:**
+  - Heuristic CV parser labels extracted facts as **`"Suggested Facts (Confirm or Edit)"`**, leaves omitted cities blank, separates demonstrated skills from future interests, and omits unverified founder `bio`/`education`/`past_companies`/`interests` from ranking and drafts.
+  - Default drafts use explicit deterministic templates (**`Template mode · grounded-nlg`**), not a live LLM call; simulated follow-ups are clearly marked `[Simulated Follow-Up Template]`.
+  - Browser isolation uses per-visitor **`X-ReachMap-Session`** tokens (not user authentication) with `24h` SQLite TTL, `DELETE /api/session`, per-IP/session rate limits (`429`), `10 MB` streaming PDF caps (`413`), SSRF domain allowlisting, and disabled server SMTP on public demo hosts (`REACHMAP_PUBLIC_DEMO_MODE=1`).
 
 ---
 
 ## Direct Summary: Cost per 1,000 Founders
 
-- **What runs free in this prototype today (`$0` API fee):** Curated **24 OSS-indexed domains** (live HTTPS PyPI/npm/GitHub commit-author lookup) + live `dnspython` MX/SPF/DMARC and `/.well-known/security.txt` / homepage `mailto:` checks across all **70 curated startups** + local non-sending port-25 `RCPT TO` canary checks where port 25 is open (~`1.8s/domain`). **Does NOT scale free to 1,000 arbitrary startups**, because closed-source companies lack OSS packages, ~half of tested startups use catch-all MX, hosted cloud VMs (like EC2) block outbound port `25`, and neither DNS nor offline SMTP `250` confirms inbox delivery.
-- **Infrastructure cost:** Hosted on AWS EC2 `ap-south-1` `t3.micro` + EBS + attached Elastic IP (`~$7–$9/month` On-Demand outside Free Tier/credits).
-- **Unautomated human research labor:** Cross-checking founder identity manually against packages/commits took **`~3.5 minutes/founder`** across our 10-startup study (**~58 human-hours per 1,000 closed-source/non-indexed leads** unless automated).
-- **Proposed paid scaling path (`1` pattern checked per founder; `k` patterns scales `k×`; vendor pricing verified HTTP 200 on `2026-12-06`, not executed live):**
-  - **Hybrid Waterfall (Reoon PAYG):** Prune invalid-MX and non-catch-all domains free via DNS/canary, then verify an assumption-bound `35%` catch-all slice (`$11.90`/10k non-expiring credits) ≈ **`~$0.42/1k` marginal** (`$11.90` upfront pack).
-  - **Full Bulk Verification:** **MillionVerifier** `$3.90/1k` (`$39`/10k upfront) or **NeverBounce** `$5.00/1k` (`$50`/10k upfront, `12-mo` expiry); **Hunter.io Starter** `$49/mo` (`2,000` credits = `$24.50/1k` searches).
+- **What runs free today (`$0` API fee):** Covers only the **`24` OSS-indexed curated startups + live DNS/`security.txt`/`mailto:` across the `70` curated startups** (`~1.8s/domain`). It **does not scale free to `1,000` arbitrary external leads**: closed-source companies lack OSS packages, hosted EC2 blocks outbound port `25` (`probe_blocked`), unautomated manual OSINT checks averaged **`~3.5 min/founder`** (~`58` human-hours per `1,000` leads), and even offline SMTP `250 OK` never proves inbox delivery.
+- **Hosting infrastructure:** **`~$7–$9/month`** On-Demand AWS EC2 `ap-south-1` `t3.micro` + EBS + Elastic IP (outside Free Tier/credits).
+- **Proposed commercial scaling options** *(not executed live; vendor pricing checked HTTP `200` on `2026-12-06`; assumes `1` address pattern checked per founder — checking `k` patterns scales credit usage `k×`)*:
+
+| Option | Minimum Upfront Pack | Est. Credits Used / 1,000 Founders | Notes & Assumptions | Source |
+|---|---|---|---|---|
+| **Hybrid Waterfall (Reoon PAYG)** | **$11.90** (`10,000` non-expiring credits) | **~$0.42** (`~350` credits) | Prunes bad MX + non-catch-all free via DNS/canary first, then verifies an **assumed `35%`** catch-all slice *(assumption only; our pilot sample was `10` startups where `5/10` offline MX were catch-all)*. | [Reoon](https://emailverifier.reoon.com/) |
+| **MillionVerifier (Full Bulk Verify)** | **$39.00** (`10,000` non-expiring credits) | **$3.90** (`1,000` credits) | Bulk-verifies all `1,000` candidates (`$3.90/1k`) without free pre-filtering. | [MillionVerifier](https://www.millionverifier.com/why-millionverifier/best-email-verification-prices/) |
+| **NeverBounce (Full Bulk Verify)** | **$50.00** (`10,000` credits, `12-mo` expiry) | **$5.00** (`1,000` credits) | Commercial PAYG verification at `$5.00/1k`. | [NeverBounce](https://www.neverbounce.com/pricing) |
+| **Hunter.io Starter (Finder + Verify)** | **$49.00/mo** (`2,000` monthly credits) | **$24.50** (`1,000` search credits) | Contact discovery + verification (`1` credit/search, `0.5`/verify); search credits are **not directly comparable** to verification-only packs above. | [Hunter.io](https://hunter.io/pricing/) |
 
 ---
 
-## Reproducible Evidence & Scripts
+## Reproducible Evidence & Internal Diagnostics
 
-- **Live 24-Domain OSS + 70-Domain `security.txt`/DNS Discovery, Role-Alias Isolation & 10-Startup Canary Benchmark (`backend/app/email_finder.py` & `data/founder_email_research.json`):** For **24 curated OSS Indian startup domains** (`truefoundry.com`, `portkey.ai`, `composio.dev`, `signoz.io`, `getmaxim.ai`, `appsmith.com`, `hoppscotch.io`, `hasura.io`, `raga.ai`, `100ms.live`, `chatwoot.com`, `keploy.io`, `frappe.io`, `plane.so`, `tooljet.com`, `zerodha.com`, `razorpay.com`, `postman.com`, `devrev.ai`, `zoho.com`, `cashfree.com`, `chargebee.com`, `browserstack.com`, `paytm.com`), `Email Lab` queries live HTTPS **PyPI JSON**, **npm registry**, and **GitHub commit author headers** (filtering `noreply`/Sentry `.ingest.` strings and supporting prefix author-handle attribution such as `nehagup -> Neha Gupta` on `keploy.io`), alongside peer-IP TOCTOU-protected single-hop `/.well-known/security.txt` + homepage `mailto:` + `dnspython` MX/SPF/DMARC across all **70 curated startups**, backed by a bounded `128`-domain LRU+TTL (`600s`) cache. Role aliases (e.g., `developers@cashfree.com`, `security@zomato.com`, `dx@chargebee.com`) are isolated cleanly into **`public_role_alias`** (`Public Role / Company Alias`) so they are never promoted to founder mailboxes or `{first}@` pattern guesses, preserving four explicit buckets: **`public_disclosed`** (`Publicly Found Corporate`), **`public_disclosed_personal`**, **`public_role_alias`**, and **`pattern_guess`** (`Pattern-Based Guess`, founder address not disclosed). Non-OSS curated startups (`46/70`) report Site + DNS Only and arbitrary external domains fall back to `"Pattern & DNS Only"`. Separately, our pre-recorded **10-startup canary benchmark** tests `EHLO` + `MAIL FROM:<>` + `RCPT TO` (`NEVER calling DATA`): offline non-blocked port-25 runs saw **4 non-catch-all domains** accept `5` founder addresses (`250 OK` at probe time — delivery unconfirmed; wrong guesses `550`), **5 catch-all domains** (`250`), and **1** public Gmail; hosted AWS EC2 reports `probe_blocked` cleanly.
-- **70-Startup Source URL & Excerpt-Verified HTML Screening (`backend/scripts/verify_source_urls.py` -> `data/source_content_audit.json`):** Filters `403`/`404`/redirect mismatches, enforces brand context and strips `"Related Startup Deep Dives"` / `"Similar startups"` recommendation tails as well as VC-office footers, stores separate per-component URL+excerpt metadata for city/stage, and enforces `100%` token-in-excerpt alignment across **70 curated startups** spanning **`9` cities** (Bengaluru drops from `74.0%` [`37/50`] to **`52.9%` [`37/70`]**, plus Gurugram `7`, Mumbai `6`, Pune `5`, Hyderabad `4`, Noida `4`, New Delhi `3`, Chennai `3`, Thrissur `1`): **`69 / 70` records map `field_sources`** (`69 / 69` pass founder+role co-location; **`66 / 70`** pass full **`4/4`** HTML screening, including `20 / 20` of the non-Bengaluru expansions; **`3 / 70`** pass partial **`3/4`** [`Murf AI`, `Hoppscotch`, `NuPlay AI (formerly Nurix AI)`]; **`1 / 70`** remains intentional URL-only control [`Neysa`]; **`human_reviewed_count = 0`**). Screening confirms HTML keyword co-occurrence only, not factual proof of every qualitative claim.
-- **Dataset Audit (`backend/scripts/audit_dataset.py` -> `data/dataset_audit_report.json`):** Measured HTTP `2xx/3xx` homepage reachability on **`67 / 70`** startups (`Sprinto` `403`, `Scapia` `403`, `DevRev` `429` use HTTP-200 investor/GitHub/docs URLs), **`0`** host redirect mismatches, DNS `MX`/`SPF`/`DMARC` valid on **`70 / 70`** domains (`57` Google Workspace, `8` Microsoft 365, `3` Custom / Other MX, `1` Proofpoint / Enterprise, `1` Zoho Mail), and **`9 / 70`** homepages exposing public team `mailto:` aliases (`Plum`, `Jar`, `Dukaan`, `ToolJet`, `smallcase`, `IndiaMART`, `MapmyIndia`, `Rebel Foods`, `Dhruva Space`).
-- **Walkthrough, Multi-CV Error Analysis, Blind Eval Export & Live Ollama Diagnostics (`run_sample_walkthrough.py`, `evaluate_ranking_profiles.py`, `export_blind_eval_packet.py`, `score_blind_eval.py`, `run_ollama_smoke.py`):**
-  - `RANKING_EVAL_REPORT.md` reports self-authored internal diagnostics across `6` archetypes (`5` constrained + `1` sparse control) on all **`70`** startups: corpus IDF skill weighting + stemmed vertical intent clusters raise **FinTech/Infra Profile #2** from `1/5 (NDCG 0.34)` to **`3/5 (NDCG 0.65)`** (`#1 SigNoz`, `#3 Setu`, `#4 Cashfree Payments`, beating `TF-IDF 2/5 [0.55]` and `BM25 3/5 [0.49]`), yielding **Hybrid MiniLM mean `P@5 0.80 / NDCG 0.85`** vs. `TF-IDF` `0.80 / 0.86` vs. `BM25-only` `0.52 / 0.51`, with full **Paired Failure & Contrast Analysis** documented openly.
-  - `BLIND_EVAL_PACKET.md` + `data/blind_eval_template.json` ship **`6` held-out anonymized CVs (`32` hash-shuffled pooled startup pairs)** awaiting two independent human raters (`human_rated_count = 0`), scored reproducibly via `backend/scripts/score_blind_eval.py`.
-  - `OLLAMA_SMOKE_REPORT.md` logs local CPU-only smoke checks (`1 / 3` accepted / `1 / 2` under extended `120s` headroom; hosted EC2 demo defaults to deterministic `grounded-nlg` template drafting with `ollama_reachable: false`).
+- **Dataset Reachability & DNS Audit ([`backend/scripts/audit_dataset.py`](backend/scripts/audit_dataset.py) -> `data/dataset_audit_report.json`):**
+  - `67 / 70` company homepages returned HTTP `2xx/3xx` (`Sprinto` `403`, `Scapia` `403`, and `DevRev` `429` use HTTP-200 investor, GitHub, and docs URLs); `0` redirect host mismatches.
+  - `70 / 70` domains have valid DNS `MX`, `SPF`, and `DMARC` (`57` Google Workspace, `8` Microsoft 365, `3` Custom/Other MX, `1` Proofpoint, `1` Zoho Mail); `9 / 70` homepages expose public team `mailto:` aliases.
+- **Automated Source Passage Screening ([`backend/scripts/verify_source_urls.py`](backend/scripts/verify_source_urls.py) -> `data/source_content_audit.json`):**
+  - `69 / 70` startups map per-field `field_sources` (`69 / 69` pass `<=250`-char founder+role co-location; **`66 / 70`** pass all **`4/4`** automated HTML keyword checks, including `20 / 20` non-Bengaluru additions; `3 / 70` pass `3/4` [`Murf AI`, `Hoppscotch`, `NuPlay AI`]; `1 / 70` [`Neysa`] remains intentional URL-only fallback).
+  - **`human_reviewed_count = 0`** *(automated HTML screening checks keyword co-occurrence only, not manual factual review)*.
+- **10-Startup Non-Sending ESMTP Canary Study (`data/founder_email_research.json`):**
+  - Offline port-25 `EHLO` + `MAIL FROM:<>` + synthetic canary + target `RCPT TO` (`no DATA sent`) saw `4 / 10` non-catch-all domains reject the canary (`550`) and accept `5` founder addresses (`250 OK` at probe time, delivery unconfirmed), `5 / 10` catch-all domains (`canary=250`), and `1 / 10` public personal Gmail (`Hoppscotch`). Hosted AWS EC2 blocks port `25` cleanly (`probe_blocked`).
+- **Internal Ranking Diagnostics vs. Blind Human Evaluation ([`RANKING_EVAL_REPORT.md`](RANKING_EVAL_REPORT.md) & [`BLIND_EVAL_PACKET.md`](BLIND_EVAL_PACKET.md)):**
+  - Across `6` self-authored internal CV fixtures (`5` constrained + `1` sparse control) on all `70` startups, **mean `Precision@5` / `NDCG@5`** is **`0.80 / 0.85` for Hybrid (`all-MiniLM-L6-v2`)**, **`0.80 / 0.86` for `TF-IDF`**, and **`0.52 / 0.51` for `BM25-only`**.
+  - **Cautious interpretation:** These numbers are **internal diagnostics only**, not blind human proof (`human_rated_count = 0`). Overall, `TF-IDF` (`NDCG 0.86`) matches or slightly edges `Hybrid` (`0.85`) on clean lexical profiles, while `Hybrid` raises mixed FinTech/Infra Profile #2 (`3/5` `NDCG 0.65` vs. `TF-IDF` `2/5` `0.55`).
+  - [`backend/scripts/export_blind_eval_packet.py`](backend/scripts/export_blind_eval_packet.py) exports **`6` held-out anonymized CVs (`32` hash-shuffled pairs)** in `BLIND_EVAL_PACKET.md` + `data/blind_eval_template.json` awaiting two independent raters via [`backend/scripts/score_blind_eval.py`](backend/scripts/score_blind_eval.py).
+- **Experimental Local Ollama (`OLLAMA_SMOKE_REPORT.md`):**
+  - Local CPU-only `mistral:latest` smoke runs passed `1 / 3` (`1 / 2` accepted under `120s` cap; `45s` interactive cap triggers deterministic fallback cleanly). Hosted EC2 defaults to deterministic `grounded-nlg` (`ollama_reachable: false`).
 
 ---
 
 ## AI Coding Assistants Used
 
-- Built iteratively using **Antigravity** (primary implementation & audit assistant) and **OpenAI Codex** (independent technical review, edge-case identification, and submission-readiness audits).
+- **Antigravity:** Primary implementation, API/security hardening, Playwright E2E + `axe-core` accessibility automation, and AWS EC2/Docker deployment scripts.
+- **OpenAI Codex:** Independent technical reviews, email-discovery edge cases, ranking validation analysis, and submission audits.
 
 ---
 
-## Quick Start & Tests
+## Quick Start, Tests & Deployment
 
-### Local Dev
-1. `cd backend && pip install -r requirements.txt && cd .. && uvicorn backend.app.main:app --reload --port 8000`
-   - **Fast offline/cold startup:** Loads `all-MiniLM-L6-v2` only when cached locally (`HF_HOME`), else falls back cleanly to `tfidf-cosine` with zero download retries.
-2. `cd frontend && npm ci && npm run build` (uses `vite.config.cjs` + `tsc --noEmit`) or `npm run dev`
-3. Backend tests: `pytest -v backend/tests/test_reachmap.py` (**27 tests**)
-4. Frontend tests & type-check: `cd frontend && npm run lint && npm test` (**`tsc --noEmit` + 8 Node tests**)
+### Local Development
+1. Backend: `cd backend && pip install -r requirements.txt && cd .. && uvicorn backend.app.main:app --reload --port 8000`
+   *(Loads `all-MiniLM-L6-v2` only if cached under `HF_HOME`; otherwise falls back cleanly to `tfidf-cosine` with zero download retries.)*
+2. Frontend: `cd frontend && npm ci && npm run build` (or `npm run dev`)
+3. Backend tests (`27` tests): `python -m pytest -v backend/tests/test_reachmap.py`
+4. Frontend lint & unit tests (`8` tests): `cd frontend && npm run lint && npm test`
 
-### Docker, Reverse Proxy & CI (`REACHMAP_PUBLIC_DEMO_MODE=1`, non-root `appuser`)
+### Docker, Reverse Proxy & CI
 ```bash
 ./deploy/deploy_prod.sh
 ```
-- [deploy/deploy_prod.sh](deploy/deploy_prod.sh) builds with `REACHMAP_GIT_SHA=$(git rev-parse --short HEAD)` and runs `check_hosted_health.py` against **both** `http://127.0.0.1:7860` **and** the public HTTPS URL `https://vatsal-reachmap.13-205-173-135.sslip.io` (`--expect-commit`, `--expect-embedding-mode all-MiniLM-L6-v2`, `--verify-rank` calling `POST /api/matches`, and `--verify-live-oss`).
-- Binds strictly to `127.0.0.1:7860:7860` behind [deploy/Caddyfile](deploy/Caddyfile).
-- [`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs offline `pytest`, `npm run lint`, `npm test`, `npm run build`, Playwright E2E + **automated WCAG 2.0/2.1 Level A/AA (`axe-core`) and keyboard focus checks** across desktop and `390×844` / `320×568` mobile viewports, `docker build` + live container MiniLM smoke test, plus `hosted-health-smoke` on `push` to `main`, `workflow_dispatch`, and daily schedule: `hosted-health-smoke` uses **pinned EC2 SSH host-key verification** (`StrictHostKeyChecking=yes` + explicit `known_hosts`, optional `secrets.EC2_SSH_KEY` deploy) and **strictly enforces `--expect-commit "${TARGET_SHA::7}"`** so CI fails if live `/api/health` lags `HEAD`. Automated `axe-core` + keyboard checks do **not** replace full manual/screen-reader WCAG conformance audits.
+- [`deploy/deploy_prod.sh`](deploy/deploy_prod.sh) binds `127.0.0.1:7860:7860` behind [`deploy/Caddyfile`](deploy/Caddyfile), reclaims stale image/cache layers on `20 GB` EBS hosts, stamps `REACHMAP_GIT_SHA`, and runs [`check_hosted_health.py`](backend/scripts/check_hosted_health.py) against both localhost and public HTTPS.
+- [`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs `pytest`, `npm run lint`, `npm test`, `npm run build`, Playwright E2E + `axe-core` WCAG 2.0/2.1 A/AA & mobile (`390×844` / `320×568`) checks, Docker MiniLM smoke (`all-MiniLM-L6-v2` + `POST /api/matches`), and `hosted-health-smoke` (pinned EC2 SSH host-key verification + strict `--expect-commit`). Automated `axe-core` + keyboard checks do **not** replace full manual or screen-reader WCAG audits.
