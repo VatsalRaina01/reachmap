@@ -20,6 +20,38 @@ Run locally with `uvicorn backend.app.main:app --port 7860` inside `reachmap/` (
 
 ---
 
+## Architecture
+
+```mermaid
+flowchart LR
+    subgraph Input["1. Onboarding and Session Guard"]
+        A["PDF Resume or Sample Profile"] --> B["CV Parser (Skills vs. Interests, 10 MB Cap)"]
+        S["X-ReachMap-Session (24h SQLite TTL)"] -. isolates .-> B
+    end
+
+    subgraph Match["2. Matching and Source Screening"]
+        D["70 Curated Startups (9 Cities, 52.9% Bengaluru)"] --> R["3-Signal Hybrid Ranker (MiniLM/TF-IDF + BM25 + Affinity, RRF k=60)"]
+        B --> R
+        C["Source Audit (66/70 4/4 HTML-Screened, human_reviewed_count=0)"] -. attaches citations .-> R
+    end
+
+    subgraph Email["3. Email Lab (Zero Outbound Sent)"]
+        E1["24 OSS Domains (PyPI, npm, GitHub Commits)"]
+        E2["All 70 Curated (MX/SPF/DMARC, security.txt, mailto:)"]
+        E1 --> L["Strict Labels: Disclosed vs. Role Alias vs. Pattern Guess"]
+        E2 --> L
+        L --> P["Canary Probe (EC2 Port-25 probe_blocked; SMTP 250 != Delivery)"]
+    end
+
+    subgraph Outreach["4. Drafting and Tracking"]
+        R --> M["Messages (Template Mode: grounded-nlg; Optional Local Ollama)"]
+        L -. attaches contact status .-> M
+        M --> T["Tracker (Simulated Outbox, Kanban, Delete My Data)"]
+    end
+```
+
+---
+
 ## What Is Built Today (Scope, Discovery & Safety Boundaries)
 
 - **Curated 70-startup dataset across 9 cities (`data/indian_startups.json`):** Bengaluru (`37`, `52.9%` — down from `74.0%`), Gurugram (`7`), Mumbai (`6`), Pune (`5`), Hyderabad (`4`), Noida (`4`), New Delhi (`3`), Chennai (`3`), and Thrissur (`1`).
