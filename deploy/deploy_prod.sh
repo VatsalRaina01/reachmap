@@ -10,6 +10,7 @@ fi
 
 export REACHMAP_GIT_SHA="$SHORT_SHA"
 echo "Deploying ReachMap with REACHMAP_GIT_SHA=${REACHMAP_GIT_SHA}"
+docker rm -f reachmap >/dev/null 2>&1 || true
 docker compose up -d --build
 for i in $(seq 1 30); do
   if curl -fsS http://127.0.0.1:7860/api/health; then
