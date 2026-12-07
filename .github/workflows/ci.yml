@@ -98,17 +98,59 @@ jobs:
             --verify-rank
 
   hosted-health-smoke:
-    if: github.event_name == 'workflow_dispatch' || github.event_name == 'schedule'
+    if: github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
+    needs: [test-and-build]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
-      - name: Verify live hosted demo /api/health, MiniLM ranker, and live OSS lookup
+      - name: Auto-deploy EC2 demo (when EC2_SSH_KEY secret is configured)
+        id: autodeploy
+        env:
+          HAS_SSH_KEY: ${{ secrets.EC2_SSH_KEY != '' }}
+          EC2_HOST: ${{ secrets.EC2_HOST || '13.205.173.135' }}
+          EC2_USER: ${{ secrets.EC2_USER || 'ubuntu' }}
         run: |
+          if [ "$HAS_SSH_KEY" = "true" ]; then
+            mkdir -p ~/.ssh
+            printf '%s\n' "${{ secrets.EC2_SSH_KEY }}" > ~/.ssh/deploy_key
+            chmod 600 ~/.ssh/deploy_key
+            ssh -o StrictHostKeyChecking=no -i ~/.ssh/deploy_key "${EC2_USER}@${EC2_HOST}" \
+              "cd ~/reachmap && git fetch origin main && git checkout -B main origin/main && bash deploy/deploy_prod.sh"
+            rm -f ~/.ssh/deploy_key
+            echo "deployed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "EC2_SSH_KEY secret not set; skipping remote SSH pull and verifying public HTTPS state."
+            echo "deployed=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Verify live hosted demo /api/health, MiniLM ranker, and live OSS lookup
+        env:
+          INPUT_COMMIT: ${{ inputs.expect_commit }}
+          AUTO_DEPLOYED: ${{ steps.autodeploy.outputs.deployed }}
+          ENFORCE_VAR: ${{ vars.ENFORCE_DEPLOYED_SHA }}
+          TARGET_SHA: ${{ github.sha }}
+        run: |
+          python -m pip install --upgrade pip >/dev/null
+          COMMIT_ARG=""
+          if [ -n "$INPUT_COMMIT" ]; then
+            COMMIT_ARG="--expect-commit ${INPUT_COMMIT::7}"
+          elif [ "$AUTO_DEPLOYED" = "true" ] || [ "$ENFORCE_VAR" = "true" ]; then
+            COMMIT_ARG="--expect-commit ${TARGET_SHA::7}"
+          fi
           python backend/scripts/check_hosted_health.py https://vatsal-reachmap.13-205-173-135.sslip.io \
-            ${{ inputs.expect_commit && format('--expect-commit {0}', inputs.expect_commit) || '' }} \
+            $COMMIT_ARG \
             --expect-embedding-mode "${{ inputs.expect_embedding_mode || 'all-MiniLM-L6-v2' }}" \
             --verify-rank \
             --verify-live-oss
+          python - <<'PY'
+          import json, os, urllib.request
+          h = json.loads(urllib.request.urlopen("https://vatsal-reachmap.13-205-173-135.sslip.io/api/health", timeout=15).read())
+          head_short = os.environ["TARGET_SHA"][:7]
+          deployed = str(h.get("deployed_commit", "unknown"))
+          if deployed != head_short:
+              print(f"::warning::Live demo deployed_commit={deployed} lags repo HEAD={head_short}. Run deploy/deploy_prod.sh on EC2 and re-verify.")
+          else:
+              print(f"Live demo deployed_commit={deployed} matches repo HEAD={head_short}.")
+          PY
